@@ -33,7 +33,8 @@
 ### Próximos passos
 - [x] Registrar o post de inspiração.
 - [x] Incluir o Grok.
-- [ ] Revisar os pares com um falante nativo (PT e EN).
+- [x] Declaração de uso de IA adicionada ao final do artigo.
+- [ ] Revisar os pares com um falante nativo (PT e EN) — em andamento, por Oliver.
 - [ ] (Opcional) Ampliar o corpus (ex.: 100+ pares).
 - [ ] Revisão final do artigo e publicação no site da MintisLab.
 - [ ] Futuro, se houver chave de API: Claude, Gemini e tokens de saída.

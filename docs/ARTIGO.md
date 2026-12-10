@@ -79,5 +79,45 @@ pontos percentuais.
 - Medimos tokens, não reais: o custo final depende do preço de cada modelo, do uso de
   cache e da proporção entre entrada e saída.
 
+## Declaração de uso de IA
+
+Esta pesquisa foi feita com uso intenso de inteligência artificial. Para ser
+transparente, descrevemos abaixo o que a IA fez e o que ficou com a pessoa
+responsável.
+
+**Ferramenta usada:** Claude (Anthropic), por meio do Claude Code, um assistente de
+programação que executa código num ambiente na nuvem.
+
+**O que a IA fez:**
+
+- Desenhou a metodologia (hipóteses, métricas, categorias e tamanhos dos prompts).
+- Escreveu os 31 pares de prompts nos dois idiomas, em português e em inglês.
+- Escolheu os tokenizadores testados e escreveu todo o código de contagem, análise e
+  gráficos.
+- Executou as medições e gerou as tabelas e os gráficos.
+- Redigiu este artigo, o plano de pesquisa e o diário de bordo.
+
+**Como os números foram obtidos:** nenhum número deste artigo foi estimado ou
+"respondido" pela IA. Todas as contagens vêm da execução direta dos tokenizadores
+públicos de cada modelo sobre o texto dos prompts, um processo determinístico: o
+mesmo texto gera sempre a mesma contagem. O código e os dados brutos estão no
+repositório para qualquer pessoa conferir e reproduzir.
+
+**Correções feitas durante o processo:** na primeira versão do texto, a IA citou
+como exemplos palavras ("você", "não", "informações") que, ao serem conferidas no
+tokenizador, não se quebravam em vários tokens. Os exemplos foram trocados por
+palavras verificadas antes da publicação.
+
+**Papel de Oliver Reinis (MintisLab):**
+
+- Teve a ideia da pesquisa, a partir de um post no X sobre o tema.
+- Definiu o escopo: uma pesquisa simples, só com tokenizadores públicos, sem uso de
+  APIs pagas, para publicação no site da MintisLab.
+- Acompanhou e direcionou o trabalho ao longo do processo e criou o repositório do
+  projeto.
+- Revisou os 31 pares de prompts, como falante nativo de português, para garantir
+  que os dois idiomas dizem a mesma coisa de forma natural.
+- Revisou o artigo e é responsável pelo conteúdo publicado.
+
 ---
 *Metodologia completa: [PLANO.md](PLANO.md). Dados brutos: [token_counts.csv](../results/token_counts.csv).*
