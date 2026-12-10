@@ -30,8 +30,10 @@ mais novos e com vocabulário maior (o200k da OpenAI e Gemma 3), a diferença ca
 **2. O português não é mais longo; o tokenizador é que é menos eficiente.** Nossos
 textos em PT têm só **3% mais caracteres** e **1% mais palavras** que os em inglês.
 Mesmo assim, cada token "carrega" menos texto em português: no cl100k, 3,8 caracteres
-por token em PT contra 4,9 em EN. Palavras como "você", "não", "informações" e
-flexões verbais acabam quebradas em mais pedaços.
+por token em PT contra 4,9 em EN. No cl100k, "desempenho", "satisfação" e "negócios"
+viram 4 tokens cada, e "equilíbrio" vira 5, enquanto "performance" e "subscription"
+são 1 token só. No o200k, mais novo, essas mesmas palavras já são 1 token, e por isso
+a penalidade cai tanto.
 
 **3. Varia com o tipo de texto.** Conversas do dia a dia foram as mais baratas em PT
 (de +1% a +27%). Textos de negócios e educação, com vocabulário mais formal e
