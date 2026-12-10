@@ -2,9 +2,11 @@
 
 ## 2026-12-10 — Fase 1 concluída (tokenizadores abertos)
 
-- Projeto criado a partir de um post no X (@Galo2027) sobre gasto de tokens em PT vs EN.
-  *Pendente: colar aqui o texto/afirmação do post, que não foi possível abrir no
-  ambiente (x.com bloqueado), para comparar com nossos números.*
+- Projeto inspirado num post no X (@Galo2027, 10/12/2026; print em
+  `docs/img/post-inspiracao.jpg`). O post não é uma pesquisa, serviu só de ponto de
+  partida. Ele pergunta se o mesmo prompt em PT e EN consome os mesmos tokens no
+  Claude, no Codex e no Grok, e se vale dar instruções em inglês e pedir respostas em
+  português. A resposta do Grok no fio fala em "20-50% a mais", sem dados.
 - Criado o corpus com 31 pares PT/EN (`data/build_prompts.py`): 6 categorias
   (code, writing, analysis, business, education, casual) × curto/médio/longo.
 - Contados 7 tokenizadores. Testados e descartados por duplicidade: gpt-oss
@@ -16,7 +18,10 @@
   penalidade, e os longos em geral a menor (diferença pequena: poucos pontos).
 
 ### Próximos passos
-- [ ] Colar o conteúdo do post original e comparar.
+- [x] Registrar o post de inspiração.
+- [ ] Incluir o Grok (verificar se o tokenizador da xAI é público no Hugging Face; senão, usar a API).
+- [ ] Testar o cenário do post: instruções em EN + resposta em PT vs tudo em PT (fase 3).
+- [ ] Simular o custo mensal de um dev usando agentes 8h/dia (tokens/dia × preço × overhead medido).
 - [ ] Revisar os pares com um falante nativo (PT e EN).
 - [ ] Fase 2: rodar `src/count_api.py` com chaves da Anthropic e do Google (Claude e Gemini).
 - [ ] Fase 3: experimento de tokens de saída (respostas em PT vs EN).

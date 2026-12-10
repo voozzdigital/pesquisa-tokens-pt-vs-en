@@ -1,5 +1,11 @@
 # Plano de pesquisa
 
+## Origem
+
+Inspirado num post no X ([print](img/post-inspiracao.jpg)) que perguntava se
+brasileiros gastam mais com IA por escreverem em português, citando Claude, Codex e
+Grok e o uso de agentes por 8h/dia. O post não traz dados; esta pesquisa busca medir.
+
 ## Pergunta
 
 Escrever prompts em português, em vez de inglês, aumenta o consumo de tokens (e
