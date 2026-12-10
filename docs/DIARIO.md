@@ -17,13 +17,23 @@
 - Em todos os tokenizadores, os prompts médios (1 parágrafo) tiveram a maior
   penalidade, e os longos em geral a menor (diferença pequena: poucos pontos).
 
+## 2026-12-10 — Escopo definido e Grok incluído
+
+- Decisão: pesquisa simples, para o site da MintisLab, **só com tokenizadores
+  públicos** (sem chave de API). Claude, Gemini e tokens de saída ficam fora por
+  enquanto; `src/count_api.py` fica no repositório para uso futuro.
+- Incluídos **Grok 1** (conversão comunitária Xenova do tokenizador oficial) e
+  **Grok 2** (`xai-org/grok-2/tokenizer.tok.json`, formato próprio da xAI, carregado
+  com tiktoken; verificado que decode(encode(x)) == x).
+- Novo resultado com 9 tokenizadores: **+10% (Gemma 3) a +37% (Grok 1)**. Grok 2: +26%.
+- Artigo atualizado (v0.2), incluindo a observação de que, em agentes de
+  programação, a maior parte do contexto é código e saídas de ferramentas, que não
+  dependem do idioma (inferência, não medida).
+
 ### Próximos passos
 - [x] Registrar o post de inspiração.
-- [ ] Incluir o Grok (verificar se o tokenizador da xAI é público no Hugging Face; senão, usar a API).
-- [ ] Testar o cenário do post: instruções em EN + resposta em PT vs tudo em PT (fase 3).
-- [ ] Simular o custo mensal de um dev usando agentes 8h/dia (tokens/dia × preço × overhead medido).
+- [x] Incluir o Grok.
 - [ ] Revisar os pares com um falante nativo (PT e EN).
-- [ ] Fase 2: rodar `src/count_api.py` com chaves da Anthropic e do Google (Claude e Gemini).
-- [ ] Fase 3: experimento de tokens de saída (respostas em PT vs EN).
-- [ ] Ampliar o corpus (ex.: 100+ pares) para dar mais robustez estatística.
-- [ ] Finalizar o artigo e publicar.
+- [ ] (Opcional) Ampliar o corpus (ex.: 100+ pares).
+- [ ] Revisão final do artigo e publicação no site da MintisLab.
+- [ ] Futuro, se houver chave de API: Claude, Gemini e tokens de saída.

@@ -1,435 +1,559 @@
 pair_id,category,size,lang,chars,words,tokenizer,tokens
 code-01,code,short,pt,73,13,OpenAI o200k (GPT-4o/4.1/o-series),20
 code-01,code,short,pt,73,13,OpenAI cl100k (GPT-4/3.5),20
+code-01,code,short,pt,73,13,Grok 2,20
 code-01,code,short,pt,73,13,Llama 3.3,20
 code-01,code,short,pt,73,13,Gemma 3,19
 code-01,code,short,pt,73,13,Qwen 3,20
 code-01,code,short,pt,73,13,DeepSeek V3,20
 code-01,code,short,pt,73,13,Mistral Nemo,19
+code-01,code,short,pt,73,13,Grok 1,20
 code-01,code,short,en,69,12,OpenAI o200k (GPT-4o/4.1/o-series),13
 code-01,code,short,en,69,12,OpenAI cl100k (GPT-4/3.5),13
+code-01,code,short,en,69,12,Grok 2,14
 code-01,code,short,en,69,12,Llama 3.3,13
 code-01,code,short,en,69,12,Gemma 3,13
 code-01,code,short,en,69,12,Qwen 3,13
 code-01,code,short,en,69,12,DeepSeek V3,13
 code-01,code,short,en,69,12,Mistral Nemo,14
+code-01,code,short,en,69,12,Grok 1,14
 code-02,code,short,pt,56,11,OpenAI o200k (GPT-4o/4.1/o-series),12
 code-02,code,short,pt,56,11,OpenAI cl100k (GPT-4/3.5),16
+code-02,code,short,pt,56,11,Grok 2,13
 code-02,code,short,pt,56,11,Llama 3.3,15
 code-02,code,short,pt,56,11,Gemma 3,12
 code-02,code,short,pt,56,11,Qwen 3,13
 code-02,code,short,pt,56,11,DeepSeek V3,12
 code-02,code,short,pt,56,11,Mistral Nemo,13
+code-02,code,short,pt,56,11,Grok 1,15
 code-02,code,short,en,53,11,OpenAI o200k (GPT-4o/4.1/o-series),12
 code-02,code,short,en,53,11,OpenAI cl100k (GPT-4/3.5),12
+code-02,code,short,en,53,11,Grok 2,12
 code-02,code,short,en,53,11,Llama 3.3,12
 code-02,code,short,en,53,11,Gemma 3,12
 code-02,code,short,en,53,11,Qwen 3,12
 code-02,code,short,en,53,11,DeepSeek V3,12
 code-02,code,short,en,53,11,Mistral Nemo,12
+code-02,code,short,en,53,11,Grok 1,12
 code-03,code,medium,pt,249,42,OpenAI o200k (GPT-4o/4.1/o-series),52
 code-03,code,medium,pt,249,42,OpenAI cl100k (GPT-4/3.5),62
+code-03,code,medium,pt,249,42,Grok 2,58
 code-03,code,medium,pt,249,42,Llama 3.3,62
 code-03,code,medium,pt,249,42,Gemma 3,52
 code-03,code,medium,pt,249,42,Qwen 3,62
 code-03,code,medium,pt,249,42,DeepSeek V3,60
 code-03,code,medium,pt,249,42,Mistral Nemo,55
+code-03,code,medium,pt,249,42,Grok 1,62
 code-03,code,medium,en,222,42,OpenAI o200k (GPT-4o/4.1/o-series),48
 code-03,code,medium,en,222,42,OpenAI cl100k (GPT-4/3.5),47
+code-03,code,medium,en,222,42,Grok 2,47
 code-03,code,medium,en,222,42,Llama 3.3,47
 code-03,code,medium,en,222,42,Gemma 3,48
 code-03,code,medium,en,222,42,Qwen 3,47
 code-03,code,medium,en,222,42,DeepSeek V3,47
 code-03,code,medium,en,222,42,Mistral Nemo,48
+code-03,code,medium,en,222,42,Grok 1,48
 code-04,code,medium,pt,151,24,OpenAI o200k (GPT-4o/4.1/o-series),29
 code-04,code,medium,pt,151,24,OpenAI cl100k (GPT-4/3.5),35
+code-04,code,medium,pt,151,24,Grok 2,32
 code-04,code,medium,pt,151,24,Llama 3.3,35
 code-04,code,medium,pt,151,24,Gemma 3,30
 code-04,code,medium,pt,151,24,Qwen 3,34
 code-04,code,medium,pt,151,24,DeepSeek V3,33
 code-04,code,medium,pt,151,24,Mistral Nemo,29
+code-04,code,medium,pt,151,24,Grok 1,37
 code-04,code,medium,en,136,23,OpenAI o200k (GPT-4o/4.1/o-series),27
 code-04,code,medium,en,136,23,OpenAI cl100k (GPT-4/3.5),27
+code-04,code,medium,en,136,23,Grok 2,27
 code-04,code,medium,en,136,23,Llama 3.3,27
 code-04,code,medium,en,136,23,Gemma 3,27
 code-04,code,medium,en,136,23,Qwen 3,27
 code-04,code,medium,en,136,23,DeepSeek V3,27
 code-04,code,medium,en,136,23,Mistral Nemo,27
+code-04,code,medium,en,136,23,Grok 1,26
 code-05,code,long,pt,519,85,OpenAI o200k (GPT-4o/4.1/o-series),117
 code-05,code,long,pt,519,85,OpenAI cl100k (GPT-4/3.5),141
+code-05,code,long,pt,519,85,Grok 2,134
 code-05,code,long,pt,519,85,Llama 3.3,141
 code-05,code,long,pt,519,85,Gemma 3,119
 code-05,code,long,pt,519,85,Qwen 3,139
 code-05,code,long,pt,519,85,DeepSeek V3,139
 code-05,code,long,pt,519,85,Mistral Nemo,124
+code-05,code,long,pt,519,85,Grok 1,145
 code-05,code,long,en,511,85,OpenAI o200k (GPT-4o/4.1/o-series),105
 code-05,code,long,en,511,85,OpenAI cl100k (GPT-4/3.5),107
+code-05,code,long,en,511,85,Grok 2,106
 code-05,code,long,en,511,85,Llama 3.3,107
 code-05,code,long,en,511,85,Gemma 3,109
 code-05,code,long,en,511,85,Qwen 3,107
 code-05,code,long,en,511,85,DeepSeek V3,106
 code-05,code,long,en,511,85,Mistral Nemo,107
+code-05,code,long,en,511,85,Grok 1,108
 code-06,code,long,pt,483,83,OpenAI o200k (GPT-4o/4.1/o-series),114
 code-06,code,long,pt,483,83,OpenAI cl100k (GPT-4/3.5),126
+code-06,code,long,pt,483,83,Grok 2,126
 code-06,code,long,pt,483,83,Llama 3.3,126
 code-06,code,long,pt,483,83,Gemma 3,115
 code-06,code,long,pt,483,83,Qwen 3,126
 code-06,code,long,pt,483,83,DeepSeek V3,129
 code-06,code,long,pt,483,83,Mistral Nemo,122
+code-06,code,long,pt,483,83,Grok 1,130
 code-06,code,long,en,491,86,OpenAI o200k (GPT-4o/4.1/o-series),106
 code-06,code,long,en,491,86,OpenAI cl100k (GPT-4/3.5),106
+code-06,code,long,en,491,86,Grok 2,104
 code-06,code,long,en,491,86,Llama 3.3,106
 code-06,code,long,en,491,86,Gemma 3,107
 code-06,code,long,en,491,86,Qwen 3,106
 code-06,code,long,en,491,86,DeepSeek V3,109
 code-06,code,long,en,491,86,Mistral Nemo,108
+code-06,code,long,en,491,86,Grok 1,106
 writing-07,writing,short,pt,80,13,OpenAI o200k (GPT-4o/4.1/o-series),15
 writing-07,writing,short,pt,80,13,OpenAI cl100k (GPT-4/3.5),20
+writing-07,writing,short,pt,80,13,Grok 2,20
 writing-07,writing,short,pt,80,13,Llama 3.3,20
 writing-07,writing,short,pt,80,13,Gemma 3,16
 writing-07,writing,short,pt,80,13,Qwen 3,20
 writing-07,writing,short,pt,80,13,DeepSeek V3,19
 writing-07,writing,short,pt,80,13,Mistral Nemo,18
+writing-07,writing,short,pt,80,13,Grok 1,19
 writing-07,writing,short,en,84,14,OpenAI o200k (GPT-4o/4.1/o-series),15
 writing-07,writing,short,en,84,14,OpenAI cl100k (GPT-4/3.5),15
+writing-07,writing,short,en,84,14,Grok 2,15
 writing-07,writing,short,en,84,14,Llama 3.3,15
 writing-07,writing,short,en,84,14,Gemma 3,15
 writing-07,writing,short,en,84,14,Qwen 3,15
 writing-07,writing,short,en,84,14,DeepSeek V3,15
 writing-07,writing,short,en,84,14,Mistral Nemo,15
+writing-07,writing,short,en,84,14,Grok 1,15
 writing-08,writing,short,pt,47,8,OpenAI o200k (GPT-4o/4.1/o-series),13
 writing-08,writing,short,pt,47,8,OpenAI cl100k (GPT-4/3.5),15
+writing-08,writing,short,pt,47,8,Grok 2,14
 writing-08,writing,short,pt,47,8,Llama 3.3,15
 writing-08,writing,short,pt,47,8,Gemma 3,13
 writing-08,writing,short,pt,47,8,Qwen 3,15
 writing-08,writing,short,pt,47,8,DeepSeek V3,14
 writing-08,writing,short,pt,47,8,Mistral Nemo,14
+writing-08,writing,short,pt,47,8,Grok 1,13
 writing-08,writing,short,en,45,8,OpenAI o200k (GPT-4o/4.1/o-series),9
 writing-08,writing,short,en,45,8,OpenAI cl100k (GPT-4/3.5),10
+writing-08,writing,short,en,45,8,Grok 2,9
 writing-08,writing,short,en,45,8,Llama 3.3,10
 writing-08,writing,short,en,45,8,Gemma 3,9
 writing-08,writing,short,en,45,8,Qwen 3,10
 writing-08,writing,short,en,45,8,DeepSeek V3,9
 writing-08,writing,short,en,45,8,Mistral Nemo,9
+writing-08,writing,short,en,45,8,Grok 1,9
 writing-09,writing,medium,pt,256,43,OpenAI o200k (GPT-4o/4.1/o-series),55
 writing-09,writing,medium,pt,256,43,OpenAI cl100k (GPT-4/3.5),67
+writing-09,writing,medium,pt,256,43,Grok 2,64
 writing-09,writing,medium,pt,256,43,Llama 3.3,67
 writing-09,writing,medium,pt,256,43,Gemma 3,57
 writing-09,writing,medium,pt,256,43,Qwen 3,67
 writing-09,writing,medium,pt,256,43,DeepSeek V3,68
 writing-09,writing,medium,pt,256,43,Mistral Nemo,62
+writing-09,writing,medium,pt,256,43,Grok 1,73
 writing-09,writing,medium,en,225,43,OpenAI o200k (GPT-4o/4.1/o-series),49
 writing-09,writing,medium,en,225,43,OpenAI cl100k (GPT-4/3.5),50
+writing-09,writing,medium,en,225,43,Grok 2,50
 writing-09,writing,medium,en,225,43,Llama 3.3,50
 writing-09,writing,medium,en,225,43,Gemma 3,51
 writing-09,writing,medium,en,225,43,Qwen 3,50
 writing-09,writing,medium,en,225,43,DeepSeek V3,50
 writing-09,writing,medium,en,225,43,Mistral Nemo,50
+writing-09,writing,medium,en,225,43,Grok 1,50
 writing-10,writing,medium,pt,257,43,OpenAI o200k (GPT-4o/4.1/o-series),52
 writing-10,writing,medium,pt,257,43,OpenAI cl100k (GPT-4/3.5),62
+writing-10,writing,medium,pt,257,43,Grok 2,58
 writing-10,writing,medium,pt,257,43,Llama 3.3,61
 writing-10,writing,medium,pt,257,43,Gemma 3,51
 writing-10,writing,medium,pt,257,43,Qwen 3,62
 writing-10,writing,medium,pt,257,43,DeepSeek V3,61
 writing-10,writing,medium,pt,257,43,Mistral Nemo,55
+writing-10,writing,medium,pt,257,43,Grok 1,66
 writing-10,writing,medium,en,241,41,OpenAI o200k (GPT-4o/4.1/o-series),46
 writing-10,writing,medium,en,241,41,OpenAI cl100k (GPT-4/3.5),46
+writing-10,writing,medium,en,241,41,Grok 2,46
 writing-10,writing,medium,en,241,41,Llama 3.3,46
 writing-10,writing,medium,en,241,41,Gemma 3,46
 writing-10,writing,medium,en,241,41,Qwen 3,46
 writing-10,writing,medium,en,241,41,DeepSeek V3,47
 writing-10,writing,medium,en,241,41,Mistral Nemo,47
+writing-10,writing,medium,en,241,41,Grok 1,46
 writing-11,writing,long,pt,484,85,OpenAI o200k (GPT-4o/4.1/o-series),112
 writing-11,writing,long,pt,484,85,OpenAI cl100k (GPT-4/3.5),133
+writing-11,writing,long,pt,484,85,Grok 2,131
 writing-11,writing,long,pt,484,85,Llama 3.3,133
 writing-11,writing,long,pt,484,85,Gemma 3,121
 writing-11,writing,long,pt,484,85,Qwen 3,137
 writing-11,writing,long,pt,484,85,DeepSeek V3,131
 writing-11,writing,long,pt,484,85,Mistral Nemo,129
+writing-11,writing,long,pt,484,85,Grok 1,141
 writing-11,writing,long,en,476,82,OpenAI o200k (GPT-4o/4.1/o-series),102
 writing-11,writing,long,en,476,82,OpenAI cl100k (GPT-4/3.5),106
+writing-11,writing,long,en,476,82,Grok 2,107
 writing-11,writing,long,en,476,82,Llama 3.3,106
 writing-11,writing,long,en,476,82,Gemma 3,108
 writing-11,writing,long,en,476,82,Qwen 3,110
 writing-11,writing,long,en,476,82,DeepSeek V3,105
 writing-11,writing,long,en,476,82,Mistral Nemo,112
+writing-11,writing,long,en,476,82,Grok 1,107
 analysis-12,analysis,short,pt,55,8,OpenAI o200k (GPT-4o/4.1/o-series),11
 analysis-12,analysis,short,pt,55,8,OpenAI cl100k (GPT-4/3.5),15
+analysis-12,analysis,short,pt,55,8,Grok 2,14
 analysis-12,analysis,short,pt,55,8,Llama 3.3,15
 analysis-12,analysis,short,pt,55,8,Gemma 3,11
 analysis-12,analysis,short,pt,55,8,Qwen 3,15
 analysis-12,analysis,short,pt,55,8,DeepSeek V3,13
 analysis-12,analysis,short,pt,55,8,Mistral Nemo,13
+analysis-12,analysis,short,pt,55,8,Grok 1,17
 analysis-12,analysis,short,en,57,10,OpenAI o200k (GPT-4o/4.1/o-series),13
 analysis-12,analysis,short,en,57,10,OpenAI cl100k (GPT-4/3.5),13
+analysis-12,analysis,short,en,57,10,Grok 2,12
 analysis-12,analysis,short,en,57,10,Llama 3.3,13
 analysis-12,analysis,short,en,57,10,Gemma 3,12
 analysis-12,analysis,short,en,57,10,Qwen 3,13
 analysis-12,analysis,short,en,57,10,DeepSeek V3,12
 analysis-12,analysis,short,en,57,10,Mistral Nemo,13
+analysis-12,analysis,short,en,57,10,Grok 1,12
 analysis-13,analysis,short,pt,65,13,OpenAI o200k (GPT-4o/4.1/o-series),16
 analysis-13,analysis,short,pt,65,13,OpenAI cl100k (GPT-4/3.5),19
+analysis-13,analysis,short,pt,65,13,Grok 2,17
 analysis-13,analysis,short,pt,65,13,Llama 3.3,19
 analysis-13,analysis,short,pt,65,13,Gemma 3,15
 analysis-13,analysis,short,pt,65,13,Qwen 3,17
 analysis-13,analysis,short,pt,65,13,DeepSeek V3,17
 analysis-13,analysis,short,pt,65,13,Mistral Nemo,15
+analysis-13,analysis,short,pt,65,13,Grok 1,18
 analysis-13,analysis,short,en,84,15,OpenAI o200k (GPT-4o/4.1/o-series),17
 analysis-13,analysis,short,en,84,15,OpenAI cl100k (GPT-4/3.5),18
+analysis-13,analysis,short,en,84,15,Grok 2,18
 analysis-13,analysis,short,en,84,15,Llama 3.3,18
 analysis-13,analysis,short,en,84,15,Gemma 3,19
 analysis-13,analysis,short,en,84,15,Qwen 3,18
 analysis-13,analysis,short,en,84,15,DeepSeek V3,18
 analysis-13,analysis,short,en,84,15,Mistral Nemo,18
+analysis-13,analysis,short,en,84,15,Grok 1,19
 analysis-14,analysis,medium,pt,255,36,OpenAI o200k (GPT-4o/4.1/o-series),52
 analysis-14,analysis,medium,pt,255,36,OpenAI cl100k (GPT-4/3.5),66
+analysis-14,analysis,medium,pt,255,36,Grok 2,62
 analysis-14,analysis,medium,pt,255,36,Llama 3.3,66
 analysis-14,analysis,medium,pt,255,36,Gemma 3,56
 analysis-14,analysis,medium,pt,255,36,Qwen 3,66
 analysis-14,analysis,medium,pt,255,36,DeepSeek V3,67
 analysis-14,analysis,medium,pt,255,36,Mistral Nemo,59
+analysis-14,analysis,medium,pt,255,36,Grok 1,69
 analysis-14,analysis,medium,en,238,38,OpenAI o200k (GPT-4o/4.1/o-series),43
 analysis-14,analysis,medium,en,238,38,OpenAI cl100k (GPT-4/3.5),44
+analysis-14,analysis,medium,en,238,38,Grok 2,43
 analysis-14,analysis,medium,en,238,38,Llama 3.3,44
 analysis-14,analysis,medium,en,238,38,Gemma 3,42
 analysis-14,analysis,medium,en,238,38,Qwen 3,44
 analysis-14,analysis,medium,en,238,38,DeepSeek V3,44
 analysis-14,analysis,medium,en,238,38,Mistral Nemo,45
+analysis-14,analysis,medium,en,238,38,Grok 1,42
 analysis-15,analysis,medium,pt,209,33,OpenAI o200k (GPT-4o/4.1/o-series),41
 analysis-15,analysis,medium,pt,209,33,OpenAI cl100k (GPT-4/3.5),50
+analysis-15,analysis,medium,pt,209,33,Grok 2,47
 analysis-15,analysis,medium,pt,209,33,Llama 3.3,50
 analysis-15,analysis,medium,pt,209,33,Gemma 3,41
 analysis-15,analysis,medium,pt,209,33,Qwen 3,50
 analysis-15,analysis,medium,pt,209,33,DeepSeek V3,50
 analysis-15,analysis,medium,pt,209,33,Mistral Nemo,47
+analysis-15,analysis,medium,pt,209,33,Grok 1,52
 analysis-15,analysis,medium,en,182,32,OpenAI o200k (GPT-4o/4.1/o-series),35
 analysis-15,analysis,medium,en,182,32,OpenAI cl100k (GPT-4/3.5),35
+analysis-15,analysis,medium,en,182,32,Grok 2,35
 analysis-15,analysis,medium,en,182,32,Llama 3.3,35
 analysis-15,analysis,medium,en,182,32,Gemma 3,34
 analysis-15,analysis,medium,en,182,32,Qwen 3,35
 analysis-15,analysis,medium,en,182,32,DeepSeek V3,35
 analysis-15,analysis,medium,en,182,32,Mistral Nemo,35
+analysis-15,analysis,medium,en,182,32,Grok 1,34
 analysis-16,analysis,long,pt,541,80,OpenAI o200k (GPT-4o/4.1/o-series),104
 analysis-16,analysis,long,pt,541,80,OpenAI cl100k (GPT-4/3.5),137
+analysis-16,analysis,long,pt,541,80,Grok 2,131
 analysis-16,analysis,long,pt,541,80,Llama 3.3,137
 analysis-16,analysis,long,pt,541,80,Gemma 3,113
 analysis-16,analysis,long,pt,541,80,Qwen 3,137
 analysis-16,analysis,long,pt,541,80,DeepSeek V3,132
 analysis-16,analysis,long,pt,541,80,Mistral Nemo,125
+analysis-16,analysis,long,pt,541,80,Grok 1,142
 analysis-16,analysis,long,en,541,77,OpenAI o200k (GPT-4o/4.1/o-series),96
 analysis-16,analysis,long,en,541,77,OpenAI cl100k (GPT-4/3.5),97
+analysis-16,analysis,long,en,541,77,Grok 2,97
 analysis-16,analysis,long,en,541,77,Llama 3.3,97
 analysis-16,analysis,long,en,541,77,Gemma 3,100
 analysis-16,analysis,long,en,541,77,Qwen 3,99
 analysis-16,analysis,long,en,541,77,DeepSeek V3,95
 analysis-16,analysis,long,en,541,77,Mistral Nemo,98
+analysis-16,analysis,long,en,541,77,Grok 1,100
 business-17,business,short,pt,41,6,OpenAI o200k (GPT-4o/4.1/o-series),7
 business-17,business,short,pt,41,6,OpenAI cl100k (GPT-4/3.5),11
+business-17,business,short,pt,41,6,Grok 2,11
 business-17,business,short,pt,41,6,Llama 3.3,11
 business-17,business,short,pt,41,6,Gemma 3,7
 business-17,business,short,pt,41,6,Qwen 3,11
 business-17,business,short,pt,41,6,DeepSeek V3,11
 business-17,business,short,pt,41,6,Mistral Nemo,11
+business-17,business,short,pt,41,6,Grok 1,12
 business-17,business,short,en,32,6,OpenAI o200k (GPT-4o/4.1/o-series),7
 business-17,business,short,en,32,6,OpenAI cl100k (GPT-4/3.5),7
+business-17,business,short,en,32,6,Grok 2,7
 business-17,business,short,en,32,6,Llama 3.3,7
 business-17,business,short,en,32,6,Gemma 3,7
 business-17,business,short,en,32,6,Qwen 3,7
 business-17,business,short,en,32,6,DeepSeek V3,7
 business-17,business,short,en,32,6,Mistral Nemo,7
+business-17,business,short,en,32,6,Grok 1,7
 business-18,business,short,pt,63,11,OpenAI o200k (GPT-4o/4.1/o-series),13
 business-18,business,short,pt,63,11,OpenAI cl100k (GPT-4/3.5),20
+business-18,business,short,pt,63,11,Grok 2,19
 business-18,business,short,pt,63,11,Llama 3.3,20
 business-18,business,short,pt,63,11,Gemma 3,15
 business-18,business,short,pt,63,11,Qwen 3,21
 business-18,business,short,pt,63,11,DeepSeek V3,19
 business-18,business,short,pt,63,11,Mistral Nemo,19
+business-18,business,short,pt,63,11,Grok 1,20
 business-18,business,short,en,56,9,OpenAI o200k (GPT-4o/4.1/o-series),12
 business-18,business,short,en,56,9,OpenAI cl100k (GPT-4/3.5),12
+business-18,business,short,en,56,9,Grok 2,13
 business-18,business,short,en,56,9,Llama 3.3,12
 business-18,business,short,en,56,9,Gemma 3,14
 business-18,business,short,en,56,9,Qwen 3,13
 business-18,business,short,en,56,9,DeepSeek V3,12
 business-18,business,short,en,56,9,Mistral Nemo,13
+business-18,business,short,en,56,9,Grok 1,14
 business-19,business,medium,pt,208,35,OpenAI o200k (GPT-4o/4.1/o-series),44
 business-19,business,medium,pt,208,35,OpenAI cl100k (GPT-4/3.5),61
+business-19,business,medium,pt,208,35,Grok 2,55
 business-19,business,medium,pt,208,35,Llama 3.3,60
 business-19,business,medium,pt,208,35,Gemma 3,43
 business-19,business,medium,pt,208,35,Qwen 3,60
 business-19,business,medium,pt,208,35,DeepSeek V3,57
 business-19,business,medium,pt,208,35,Mistral Nemo,50
+business-19,business,medium,pt,208,35,Grok 1,63
 business-19,business,medium,en,198,36,OpenAI o200k (GPT-4o/4.1/o-series),40
 business-19,business,medium,en,198,36,OpenAI cl100k (GPT-4/3.5),41
+business-19,business,medium,en,198,36,Grok 2,41
 business-19,business,medium,en,198,36,Llama 3.3,41
 business-19,business,medium,en,198,36,Gemma 3,43
 business-19,business,medium,en,198,36,Qwen 3,41
 business-19,business,medium,en,198,36,DeepSeek V3,41
 business-19,business,medium,en,198,36,Mistral Nemo,43
+business-19,business,medium,en,198,36,Grok 1,43
 business-20,business,medium,pt,194,32,OpenAI o200k (GPT-4o/4.1/o-series),43
 business-20,business,medium,pt,194,32,OpenAI cl100k (GPT-4/3.5),51
+business-20,business,medium,pt,194,32,Grok 2,48
 business-20,business,medium,pt,194,32,Llama 3.3,51
 business-20,business,medium,pt,194,32,Gemma 3,43
 business-20,business,medium,pt,194,32,Qwen 3,50
 business-20,business,medium,pt,194,32,DeepSeek V3,50
 business-20,business,medium,pt,194,32,Mistral Nemo,45
+business-20,business,medium,pt,194,32,Grok 1,53
 business-20,business,medium,en,191,32,OpenAI o200k (GPT-4o/4.1/o-series),38
 business-20,business,medium,en,191,32,OpenAI cl100k (GPT-4/3.5),38
+business-20,business,medium,en,191,32,Grok 2,39
 business-20,business,medium,en,191,32,Llama 3.3,38
 business-20,business,medium,en,191,32,Gemma 3,40
 business-20,business,medium,en,191,32,Qwen 3,38
 business-20,business,medium,en,191,32,DeepSeek V3,39
 business-20,business,medium,en,191,32,Mistral Nemo,39
+business-20,business,medium,en,191,32,Grok 1,38
 business-21,business,long,pt,535,88,OpenAI o200k (GPT-4o/4.1/o-series),116
 business-21,business,long,pt,535,88,OpenAI cl100k (GPT-4/3.5),139
+business-21,business,long,pt,535,88,Grok 2,129
 business-21,business,long,pt,535,88,Llama 3.3,138
 business-21,business,long,pt,535,88,Gemma 3,119
 business-21,business,long,pt,535,88,Qwen 3,136
 business-21,business,long,pt,535,88,DeepSeek V3,143
 business-21,business,long,pt,535,88,Mistral Nemo,129
+business-21,business,long,pt,535,88,Grok 1,147
 business-21,business,long,en,560,90,OpenAI o200k (GPT-4o/4.1/o-series),103
 business-21,business,long,en,560,90,OpenAI cl100k (GPT-4/3.5),103
+business-21,business,long,en,560,90,Grok 2,103
 business-21,business,long,en,560,90,Llama 3.3,103
 business-21,business,long,en,560,90,Gemma 3,105
 business-21,business,long,en,560,90,Qwen 3,103
 business-21,business,long,en,560,90,DeepSeek V3,103
 business-21,business,long,en,560,90,Mistral Nemo,103
+business-21,business,long,en,560,90,Grok 1,105
 education-22,education,short,pt,54,11,OpenAI o200k (GPT-4o/4.1/o-series),13
 education-22,education,short,pt,54,11,OpenAI cl100k (GPT-4/3.5),16
+education-22,education,short,pt,54,11,Grok 2,15
 education-22,education,short,pt,54,11,Llama 3.3,16
 education-22,education,short,pt,54,11,Gemma 3,14
 education-22,education,short,pt,54,11,Qwen 3,16
 education-22,education,short,pt,54,11,DeepSeek V3,16
 education-22,education,short,pt,54,11,Mistral Nemo,14
+education-22,education,short,pt,54,11,Grok 1,16
 education-22,education,short,en,53,11,OpenAI o200k (GPT-4o/4.1/o-series),12
 education-22,education,short,en,53,11,OpenAI cl100k (GPT-4/3.5),13
+education-22,education,short,en,53,11,Grok 2,12
 education-22,education,short,en,53,11,Llama 3.3,13
 education-22,education,short,en,53,11,Gemma 3,12
 education-22,education,short,en,53,11,Qwen 3,13
 education-22,education,short,en,53,11,DeepSeek V3,12
 education-22,education,short,en,53,11,Mistral Nemo,13
+education-22,education,short,en,53,11,Grok 1,12
 education-23,education,short,pt,55,8,OpenAI o200k (GPT-4o/4.1/o-series),12
 education-23,education,short,pt,55,8,OpenAI cl100k (GPT-4/3.5),15
+education-23,education,short,pt,55,8,Grok 2,14
 education-23,education,short,pt,55,8,Llama 3.3,15
 education-23,education,short,pt,55,8,Gemma 3,12
 education-23,education,short,pt,55,8,Qwen 3,15
 education-23,education,short,pt,55,8,DeepSeek V3,12
 education-23,education,short,pt,55,8,Mistral Nemo,11
+education-23,education,short,pt,55,8,Grok 1,15
 education-23,education,short,en,51,9,OpenAI o200k (GPT-4o/4.1/o-series),10
 education-23,education,short,en,51,9,OpenAI cl100k (GPT-4/3.5),10
+education-23,education,short,en,51,9,Grok 2,10
 education-23,education,short,en,51,9,Llama 3.3,10
 education-23,education,short,en,51,9,Gemma 3,10
 education-23,education,short,en,51,9,Qwen 3,10
 education-23,education,short,en,51,9,DeepSeek V3,10
 education-23,education,short,en,51,9,Mistral Nemo,10
+education-23,education,short,en,51,9,Grok 1,10
 education-24,education,medium,pt,217,34,OpenAI o200k (GPT-4o/4.1/o-series),43
 education-24,education,medium,pt,217,34,OpenAI cl100k (GPT-4/3.5),57
+education-24,education,medium,pt,217,34,Grok 2,51
 education-24,education,medium,pt,217,34,Llama 3.3,57
 education-24,education,medium,pt,217,34,Gemma 3,44
 education-24,education,medium,pt,217,34,Qwen 3,54
 education-24,education,medium,pt,217,34,DeepSeek V3,51
 education-24,education,medium,pt,217,34,Mistral Nemo,49
+education-24,education,medium,pt,217,34,Grok 1,59
 education-24,education,medium,en,193,31,OpenAI o200k (GPT-4o/4.1/o-series),38
 education-24,education,medium,en,193,31,OpenAI cl100k (GPT-4/3.5),38
+education-24,education,medium,en,193,31,Grok 2,38
 education-24,education,medium,en,193,31,Llama 3.3,38
 education-24,education,medium,en,193,31,Gemma 3,40
 education-24,education,medium,en,193,31,Qwen 3,38
 education-24,education,medium,en,193,31,DeepSeek V3,38
 education-24,education,medium,en,193,31,Mistral Nemo,39
+education-24,education,medium,en,193,31,Grok 1,40
 education-25,education,medium,pt,138,22,OpenAI o200k (GPT-4o/4.1/o-series),35
 education-25,education,medium,pt,138,22,OpenAI cl100k (GPT-4/3.5),41
+education-25,education,medium,pt,138,22,Grok 2,39
 education-25,education,medium,pt,138,22,Llama 3.3,41
 education-25,education,medium,pt,138,22,Gemma 3,34
 education-25,education,medium,pt,138,22,Qwen 3,40
 education-25,education,medium,pt,138,22,DeepSeek V3,38
 education-25,education,medium,pt,138,22,Mistral Nemo,36
+education-25,education,medium,pt,138,22,Grok 1,43
 education-25,education,medium,en,137,20,OpenAI o200k (GPT-4o/4.1/o-series),25
 education-25,education,medium,en,137,20,OpenAI cl100k (GPT-4/3.5),25
+education-25,education,medium,en,137,20,Grok 2,24
 education-25,education,medium,en,137,20,Llama 3.3,25
 education-25,education,medium,en,137,20,Gemma 3,26
 education-25,education,medium,en,137,20,Qwen 3,25
 education-25,education,medium,en,137,20,DeepSeek V3,24
 education-25,education,medium,en,137,20,Mistral Nemo,24
+education-25,education,medium,en,137,20,Grok 1,26
 education-26,education,long,pt,488,86,OpenAI o200k (GPT-4o/4.1/o-series),105
 education-26,education,long,pt,488,86,OpenAI cl100k (GPT-4/3.5),134
+education-26,education,long,pt,488,86,Grok 2,123
 education-26,education,long,pt,488,86,Llama 3.3,134
 education-26,education,long,pt,488,86,Gemma 3,109
 education-26,education,long,pt,488,86,Qwen 3,130
 education-26,education,long,pt,488,86,DeepSeek V3,129
 education-26,education,long,pt,488,86,Mistral Nemo,123
+education-26,education,long,pt,488,86,Grok 1,144
 education-26,education,long,en,476,85,OpenAI o200k (GPT-4o/4.1/o-series),95
 education-26,education,long,en,476,85,OpenAI cl100k (GPT-4/3.5),97
+education-26,education,long,en,476,85,Grok 2,97
 education-26,education,long,en,476,85,Llama 3.3,97
 education-26,education,long,en,476,85,Gemma 3,101
 education-26,education,long,en,476,85,Qwen 3,97
 education-26,education,long,en,476,85,DeepSeek V3,97
 education-26,education,long,en,476,85,Mistral Nemo,97
+education-26,education,long,en,476,85,Grok 1,101
 casual-27,casual,short,pt,54,11,OpenAI o200k (GPT-4o/4.1/o-series),13
 casual-27,casual,short,pt,54,11,OpenAI cl100k (GPT-4/3.5),17
+casual-27,casual,short,pt,54,11,Grok 2,14
 casual-27,casual,short,pt,54,11,Llama 3.3,16
 casual-27,casual,short,pt,54,11,Gemma 3,13
 casual-27,casual,short,pt,54,11,Qwen 3,16
 casual-27,casual,short,pt,54,11,DeepSeek V3,15
 casual-27,casual,short,pt,54,11,Mistral Nemo,15
+casual-27,casual,short,pt,54,11,Grok 1,17
 casual-27,casual,short,en,63,12,OpenAI o200k (GPT-4o/4.1/o-series),13
 casual-27,casual,short,en,63,12,OpenAI cl100k (GPT-4/3.5),13
+casual-27,casual,short,en,63,12,Grok 2,13
 casual-27,casual,short,en,63,12,Llama 3.3,13
 casual-27,casual,short,en,63,12,Gemma 3,13
 casual-27,casual,short,en,63,12,Qwen 3,13
 casual-27,casual,short,en,63,12,DeepSeek V3,13
 casual-27,casual,short,en,63,12,Mistral Nemo,13
+casual-27,casual,short,en,63,12,Grok 1,13
 casual-28,casual,short,pt,67,12,OpenAI o200k (GPT-4o/4.1/o-series),13
 casual-28,casual,short,pt,67,12,OpenAI cl100k (GPT-4/3.5),16
+casual-28,casual,short,pt,67,12,Grok 2,15
 casual-28,casual,short,pt,67,12,Llama 3.3,16
 casual-28,casual,short,pt,67,12,Gemma 3,13
 casual-28,casual,short,pt,67,12,Qwen 3,15
 casual-28,casual,short,pt,67,12,DeepSeek V3,17
 casual-28,casual,short,pt,67,12,Mistral Nemo,15
+casual-28,casual,short,pt,67,12,Grok 1,17
 casual-28,casual,short,en,64,10,OpenAI o200k (GPT-4o/4.1/o-series),11
 casual-28,casual,short,en,64,10,OpenAI cl100k (GPT-4/3.5),11
+casual-28,casual,short,en,64,10,Grok 2,11
 casual-28,casual,short,en,64,10,Llama 3.3,11
 casual-28,casual,short,en,64,10,Gemma 3,11
 casual-28,casual,short,en,64,10,Qwen 3,11
 casual-28,casual,short,en,64,10,DeepSeek V3,11
 casual-28,casual,short,en,64,10,Mistral Nemo,11
+casual-28,casual,short,en,64,10,Grok 1,11
 casual-29,casual,medium,pt,222,38,OpenAI o200k (GPT-4o/4.1/o-series),48
 casual-29,casual,medium,pt,222,38,OpenAI cl100k (GPT-4/3.5),64
+casual-29,casual,medium,pt,222,38,Grok 2,56
 casual-29,casual,medium,pt,222,38,Llama 3.3,64
 casual-29,casual,medium,pt,222,38,Gemma 3,53
 casual-29,casual,medium,pt,222,38,Qwen 3,64
 casual-29,casual,medium,pt,222,38,DeepSeek V3,61
 casual-29,casual,medium,pt,222,38,Mistral Nemo,56
+casual-29,casual,medium,pt,222,38,Grok 1,61
 casual-29,casual,medium,en,243,38,OpenAI o200k (GPT-4o/4.1/o-series),47
 casual-29,casual,medium,en,243,38,OpenAI cl100k (GPT-4/3.5),49
+casual-29,casual,medium,en,243,38,Grok 2,49
 casual-29,casual,medium,en,243,38,Llama 3.3,49
 casual-29,casual,medium,en,243,38,Gemma 3,52
 casual-29,casual,medium,en,243,38,Qwen 3,49
 casual-29,casual,medium,en,243,38,DeepSeek V3,50
 casual-29,casual,medium,en,243,38,Mistral Nemo,51
+casual-29,casual,medium,en,243,38,Grok 1,52
 casual-30,casual,medium,pt,165,31,OpenAI o200k (GPT-4o/4.1/o-series),35
 casual-30,casual,medium,pt,165,31,OpenAI cl100k (GPT-4/3.5),45
+casual-30,casual,medium,pt,165,31,Grok 2,41
 casual-30,casual,medium,pt,165,31,Llama 3.3,45
 casual-30,casual,medium,pt,165,31,Gemma 3,37
 casual-30,casual,medium,pt,165,31,Qwen 3,44
 casual-30,casual,medium,pt,165,31,DeepSeek V3,46
 casual-30,casual,medium,pt,165,31,Mistral Nemo,40
+casual-30,casual,medium,pt,165,31,Grok 1,48
 casual-30,casual,medium,en,138,27,OpenAI o200k (GPT-4o/4.1/o-series),32
 casual-30,casual,medium,en,138,27,OpenAI cl100k (GPT-4/3.5),35
+casual-30,casual,medium,en,138,27,Grok 2,33
 casual-30,casual,medium,en,138,27,Llama 3.3,35
 casual-30,casual,medium,en,138,27,Gemma 3,36
 casual-30,casual,medium,en,138,27,Qwen 3,35
 casual-30,casual,medium,en,138,27,DeepSeek V3,34
 casual-30,casual,medium,en,138,27,Mistral Nemo,34
+casual-30,casual,medium,en,138,27,Grok 1,36
 casual-31,casual,long,pt,471,80,OpenAI o200k (GPT-4o/4.1/o-series),100
 casual-31,casual,long,pt,471,80,OpenAI cl100k (GPT-4/3.5),123
+casual-31,casual,long,pt,471,80,Grok 2,115
 casual-31,casual,long,pt,471,80,Llama 3.3,123
 casual-31,casual,long,pt,471,80,Gemma 3,108
 casual-31,casual,long,pt,471,80,Qwen 3,123
 casual-31,casual,long,pt,471,80,DeepSeek V3,122
 casual-31,casual,long,pt,471,80,Mistral Nemo,114
+casual-31,casual,long,pt,471,80,Grok 1,136
 casual-31,casual,long,en,429,81,OpenAI o200k (GPT-4o/4.1/o-series),96
 casual-31,casual,long,en,429,81,OpenAI cl100k (GPT-4/3.5),101
+casual-31,casual,long,en,429,81,Grok 2,102
 casual-31,casual,long,en,429,81,Llama 3.3,101
 casual-31,casual,long,en,429,81,Gemma 3,110
 casual-31,casual,long,en,429,81,Qwen 3,102
 casual-31,casual,long,en,429,81,DeepSeek V3,101
 casual-31,casual,long,en,429,81,Mistral Nemo,104
+casual-31,casual,long,en,429,81,Grok 1,110

@@ -35,7 +35,32 @@ HF_TOKENIZERS = {
     "Qwen 3": "Qwen/Qwen3-8B",
     "DeepSeek V3": "deepseek-ai/DeepSeek-V3",
     "Mistral Nemo": "mistralai/Mistral-Nemo-Instruct-2407",
+    # conversão comunitária (Xenova) do tokenizador SentencePiece oficial do Grok-1
+    "Grok 1": "Xenova/grok-1-tokenizer",
 }
+
+# Grok 2: a xAI publicou o tokenizador em formato próprio (tokenizer.tok.json:
+# lista de bytes -> id, estilo tiktoken). word_split "V1" = regex do cl100k,
+# como na implementação de referência do SGLang. Verificado: decode(encode(x)) == x.
+GROK2_URL = "https://huggingface.co/xai-org/grok-2/resolve/main/tokenizer.tok.json"
+GROK2_PAT = (r"""(?i:'s|'t|'re|'ve|'m|'ll|'d)|[^\r\n\p{L}\p{N}]?\p{L}+|\p{N}{1,3}|"""
+             r""" ?[^\s\p{L}\p{N}]+[\r\n]*|\s*[\r\n]+|\s+(?!\S)|\s+""")
+
+
+def load_grok2():
+    import requests
+    import tiktoken
+    cache = ROOT / ".cache" / "grok2.tok.json"
+    if not cache.exists():
+        cache.parent.mkdir(exist_ok=True)
+        r = requests.get(GROK2_URL, timeout=120)
+        r.raise_for_status()
+        cache.write_bytes(r.content)
+    d = json.loads(cache.read_text())
+    assert d["word_split"] == "V1"
+    ranks = {bytes(t["bytes"]): t["token"] for t in d["regular_tokens"]}
+    return tiktoken.Encoding(name="grok2", pat_str=GROK2_PAT, mergeable_ranks=ranks,
+                             special_tokens={})
 
 
 def load_tokenizers() -> dict:
@@ -51,6 +76,12 @@ def load_tokenizers() -> dict:
                 print(f"[skip] {name}: {exc}", file=sys.stderr)
     except ImportError:
         print("[skip] tiktoken não instalado", file=sys.stderr)
+
+    try:
+        enc = load_grok2()
+        toks["Grok 2"] = lambda t, e=enc: len(e.encode(t))
+    except Exception as exc:  # noqa: BLE001
+        print(f"[skip] Grok 2: {str(exc)[:100]}", file=sys.stderr)
 
     try:
         from tokenizers import Tokenizer

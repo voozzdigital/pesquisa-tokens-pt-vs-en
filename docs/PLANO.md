@@ -18,26 +18,27 @@ portanto o custo e o uso da janela de contexto)? Quanto, e em quais modelos?
   predominância de inglês), e não do português ser mais verboso.
 - **H3:** tokenizadores mais novos e com vocabulário maior/multilíngue (ex.: o200k,
   Gemma) reduzem essa penalidade.
-- **H4 (fase 3):** respostas geradas em PT também custam mais tokens de saída, que
-  costumam ser 3–5x mais caros que os de entrada.
+
+## Escopo
+
+Pesquisa simples, para o site da MintisLab: **só tokenizadores públicos**, que
+rodam localmente e sem chave de API. Modelos de tokenizador fechado (Claude, Gemini)
+e a medição de tokens de saída ficam fora por enquanto.
 
 ## Método
 
 1. **Corpus paralelo**: 31 pares de prompts (6 categorias × 3 tamanhos: curto,
    médio, longo/system prompt). Cada par é o mesmo pedido escrito de forma
    idiomática nos dois idiomas, sem tradução literal.
-2. **Contagem de tokens de entrada** em tokenizadores abertos (tiktoken o200k e
-   cl100k, Llama 3.3, Gemma 3, Qwen 3, DeepSeek V3, Mistral Nemo), sem tokens
-   especiais (BOS/EOS).
+2. **Contagem de tokens de entrada** em 9 tokenizadores públicos: tiktoken o200k e
+   cl100k, Grok 1 e Grok 2 (xAI), Llama 3.3, Gemma 3, Qwen 3, DeepSeek V3 e Mistral
+   Nemo, sem tokens especiais (BOS/EOS).
 3. **Métrica**: taxa PT/EN por par e taxa agregada (soma PT / soma EN), por
    tokenizador, categoria e tamanho. Também chars/token e diferença de caracteres e
    palavras, para separar "texto maior" de "tokenizador menos eficiente" (H2).
-4. **Fase 2**: modelos com tokenizador fechado (Claude, Gemini) pelos endpoints
-   gratuitos de contagem (`count_tokens` / `countTokens`), descontando o overhead
-   fixo da mensagem.
-5. **Fase 3**: pedir a mesma tarefa em PT e EN para 2–3 modelos e medir os tokens de
-   saída (`usage.output_tokens`), com N repetições por prompt por causa da
-   variabilidade. Opcional: avaliar se a qualidade muda.
+4. **Futuro (fora do escopo atual, precisa de chave de API)**: modelos com
+   tokenizador fechado (Claude, Gemini) via `src/count_api.py`, e tokens de saída
+   (respostas em PT vs EN).
 
 ## Limitações conhecidas
 
@@ -47,6 +48,9 @@ portanto o custo e o uso da janela de contexto)? Quanto, e em quais modelos?
 - O estilo da tradução muda o resultado: um PT mais prolixo infla a taxa. Os pares
   foram escritos para soar naturais nos dois idiomas.
 - Tokenizadores evoluem: vale registrar a versão/data de cada um (ver DIARIO.md).
+- Grok: usamos os tokenizadores publicados pela xAI (Grok 1, via conversão
+  comunitária Xenova, e Grok 2, oficial). Não sabemos se os modelos atuais do Grok
+  usam o mesmo tokenizador.
 - Custo real depende de preço por token, cache e proporção entrada/saída. Aqui
   medimos tokens, não reais.
 
