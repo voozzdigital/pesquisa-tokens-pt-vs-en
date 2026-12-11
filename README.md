@@ -10,7 +10,7 @@ vários tokenizadores de LLMs usados hoje.
 > tokenizador, e não do idioma "ser mais longo".
 > **Recorte de psicologia:** em textos clínicos e científicos da área, o acréscimo
 > sobe para **+15% a +53%** (36 resumos reais do SciELO + 10 pares clínicos/de pesquisa).
-> Detalhes em [`results/summary.md`](results/summary.md) e no rascunho do artigo em [`docs/ARTIGO.md`](docs/ARTIGO.md).
+> Detalhes em [`results/summary.md`](results/summary.md) e no artigo final em [`publicacao/artigo.md`](publicacao/artigo.md).
 
 ![Overhead por tokenizador](results/fig_overhead_by_tokenizer.png)
 
@@ -29,7 +29,7 @@ src/analyze.py            # tabelas + gráficos -> results/
 results/                  # saídas versionadas (CSV, Markdown, PNG)
 docs/PLANO.md             # plano de pesquisa, hipóteses, fases
 docs/DIARIO.md            # diário de bordo (andamento)
-docs/ARTIGO.md            # rascunho do artigo
+publicacao/artigo.md      # artigo final, pronto para o site (imagens em publicacao/img/)
 ```
 
 ## Como reproduzir
@@ -50,4 +50,4 @@ Não precisa de nenhuma chave de API. Hosts usados: `openaipublic.blob.core.wind
 ## Status
 
 Veja [`docs/DIARIO.md`](docs/DIARIO.md). Escopo: só tokenizadores públicos (sem chave de API),
-para publicação no site da MintisLab. Medições concluídas; falta revisar os pares e finalizar o artigo.
+para publicação no site da MintisLab. Pares revisados e artigo final pronto para publicação.

@@ -65,5 +65,5 @@ e a medição de tokens de saída ficam fora por enquanto.
 ## Entregáveis
 
 - Repositório reproduzível (este).
-- Artigo curto para o blog/LinkedIn da MintisLab (`docs/ARTIGO.md`).
+- Artigo para o site da MintisLab (`publicacao/artigo.md`).
 - 2 gráficos prontos para post.

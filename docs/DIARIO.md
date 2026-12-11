@@ -44,12 +44,23 @@
 - Artigo v0.3 com a seção "E para psicólogos?", incluindo o alerta sobre sigilo e LGPD
   no uso clínico. Declaração de uso de IA atualizada.
 
+## 2026-12-11 — Revisão final e versão para publicação
+
+- Oliver revisou os 31 pares gerais e os 10 de psicologia, sem alterações.
+- Revisão final do artigo: todos os números conferidos contra `results/`; corrigida a
+  faixa "10% a 30%" para "10% a 37%" na seção prática; adicionado um resumo no topo;
+  seção de psicologia movida para depois das implicações gerais; tabela de psicologia
+  com os 9 tokenizadores; links trocados por endereços absolutos.
+- Artigo movido para `publicacao/artigo.md`, com as figuras em `publicacao/img/`.
+
 ### Próximos passos
 - [x] Registrar o post de inspiração.
 - [x] Incluir o Grok.
 - [x] Declaração de uso de IA adicionada ao final do artigo.
-- [ ] Revisar os pares com um falante nativo (PT e EN) — em andamento, por Oliver.
-- [ ] Revisar os 10 pares de psicologia (`data/build_prompts_psicologia.py`).
+- [x] Revisar os pares com um falante nativo (PT e EN).
+- [x] Revisar os 10 pares de psicologia.
 - [ ] (Opcional) Ampliar o corpus (ex.: 100+ pares).
-- [ ] Revisão final do artigo e publicação no site da MintisLab.
+- [x] Revisão final do artigo.
+- [ ] Tornar o repositório público (o artigo aponta para ele).
+- [ ] Publicar no site da MintisLab.
 - [ ] Futuro, se houver chave de API: Claude, Gemini e tokens de saída.
