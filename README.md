@@ -1,5 +1,7 @@
 # Prompt em português custa mais tokens que em inglês?
 
+**Artigo publicado:** https://mintislab.com.br/pesquisa/prompts-em-portugues-custam-mais-tokens
+
 Pesquisa rápida da **MintisLab**: medimos quantos tokens a mais um prompt escrito em
 português (PT-BR) consome em relação ao **mesmo pedido** escrito em inglês, em
 vários tokenizadores de LLMs usados hoje.
@@ -30,6 +32,8 @@ results/                  # saídas versionadas (CSV, Markdown, PNG)
 docs/PLANO.md             # plano de pesquisa, hipóteses, fases
 docs/DIARIO.md            # diário de bordo (andamento)
 publicacao/artigo.md      # artigo final, pronto para o site (imagens em publicacao/img/)
+publicacao/*.pdf, og.png   # PDF do artigo e imagem de compartilhamento (gerar_pdf_e_og.py)
+publicacao/posts/          # posts de divulgação (X e LinkedIn)
 ```
 
 ## Como reproduzir

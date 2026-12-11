@@ -53,6 +53,15 @@
   com os 9 tokenizadores; links trocados por endereços absolutos.
 - Artigo movido para `publicacao/artigo.md`, com as figuras em `publicacao/img/`.
 
+## 2026-12-11 — Publicação
+
+- Artigo publicado no site da MintisLab (repositório `mintislab-site`, commit na
+  `main`): https://mintislab.com.br/pesquisa/prompts-em-portugues-custam-mais-tokens
+  — texto completo, bloco "Como citar" (ABNT) e botão de PDF. Resumo aparece na
+  seção Pesquisa da home.
+- PDF e imagem de compartilhamento gerados por `publicacao/gerar_pdf_e_og.py`.
+- Posts de divulgação em `publicacao/posts/` (X: post único ou fio; LinkedIn).
+
 ### Próximos passos
 - [x] Registrar o post de inspiração.
 - [x] Incluir o Grok.
@@ -62,5 +71,6 @@
 - [ ] (Opcional) Ampliar o corpus (ex.: 100+ pares).
 - [x] Revisão final do artigo.
 - [x] Tornar o repositório público (11/12/2026).
-- [ ] Publicar no site da MintisLab.
+- [x] Publicar no site da MintisLab.
+- [ ] Divulgar no X e no LinkedIn (`publicacao/posts/`).
 - [ ] Futuro, se houver chave de API: Claude, Gemini e tokens de saída.
