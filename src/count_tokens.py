@@ -18,7 +18,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "data" / "prompts.jsonl"
+# corpus geral + corpus de psicologia (pares clínicos/pesquisa + resumos SciELO)
+DATA_FILES = [ROOT / "data" / f for f in
+              ("prompts.jsonl", "prompts_psicologia.jsonl", "scielo_psicologia.jsonl")]
 OUT = ROOT / "results" / "token_counts.csv"
 
 TIKTOKEN = {
@@ -98,7 +100,16 @@ def load_tokenizers() -> dict:
 
 
 def main() -> None:
-    rows = [json.loads(l) for l in DATA.read_text(encoding="utf-8").splitlines() if l.strip()]
+    rows = []
+    for path in DATA_FILES:
+        if not path.exists():
+            print(f"[skip] {path.name} não encontrado", file=sys.stderr)
+            continue
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                r = json.loads(line)
+                r.setdefault("corpus", "geral")
+                rows.append(r)
     toks = load_tokenizers()
     if not toks:
         sys.exit("Nenhum tokenizador disponível.")
@@ -107,11 +118,12 @@ def main() -> None:
     OUT.parent.mkdir(exist_ok=True)
     with OUT.open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["pair_id", "category", "size", "lang", "chars", "words", "tokenizer", "tokens"])
+        w.writerow(["pair_id", "corpus", "category", "size", "lang", "chars", "words",
+                    "tokenizer", "tokens"])
         for r in rows:
             text = r["text"]
             for name, fn in toks.items():
-                w.writerow([r["pair_id"], r["category"], r["size"], r["lang"],
+                w.writerow([r["pair_id"], r["corpus"], r["category"], r["size"], r["lang"],
                             len(text), len(text.split()), name, fn(text)])
     print(f"{len(rows)} prompts x {len(toks)} tokenizadores -> {OUT.relative_to(ROOT)}")
 

@@ -8,6 +8,7 @@ Saídas:
   results/summary_by_tokenizer.csv
   results/fig_overhead_by_tokenizer.png
   results/fig_overhead_by_size.png
+  results/fig_psicologia.png        (seção de psicologia)
 
 Uso:  python src/analyze.py
 """
@@ -31,7 +32,9 @@ TEXT, TEXT2, GRID = "#191919", "#666666", "#e6e6e6"
 
 def load() -> pd.DataFrame:
     df = pd.read_csv(RES / "token_counts.csv")
-    wide = df.pivot_table(index=["pair_id", "category", "size", "tokenizer"],
+    if "corpus" not in df:
+        df["corpus"] = "geral"
+    wide = df.pivot_table(index=["pair_id", "corpus", "category", "size", "tokenizer"],
                           columns="lang", values=["tokens", "chars", "words"]).reset_index()
     wide.columns = ["_".join(c).strip("_") for c in wide.columns]
     wide["ratio"] = wide["tokens_pt"] / wide["tokens_en"]
@@ -106,8 +109,51 @@ def fig_by_size(w: pd.DataFrame, order: list[str]) -> None:
     plt.close(fig)
 
 
+PSI_GROUPS = [  # (rótulo, filtro de categoria, cor) — None = corpus geral inteiro
+    ("Geral", None, BLUE),
+    ("Psicologia: clínica", "psi_clinico", ORANGE),
+    ("Psicologia: pedidos de pesquisa", "psi_pesquisa", None),
+    ("Psicologia: resumos científicos (SciELO)", "psi_cientifico", AQUA),
+]
+
+
+def psi_table(wall: pd.DataFrame) -> pd.DataFrame:
+    cols = {}
+    for label, cat, _ in PSI_GROUPS:
+        sub = wall[wall["corpus"] == "geral"] if cat is None else wall[wall["category"] == cat]
+        if sub.empty:
+            continue
+        g = sub.groupby("tokenizer")[["tokens_pt", "tokens_en"]].sum()
+        cols[f"{label} [n={sub['pair_id'].nunique()}]"] = (g["tokens_pt"] / g["tokens_en"] - 1) * 100
+    return pd.DataFrame(cols)
+
+
+def fig_psicologia(t: pd.DataFrame, order: list[str]) -> None:
+    series = [(c, col) for c in t.columns for label, _, col in PSI_GROUPS
+              if c.startswith(label) and col]
+    fig, ax = plt.subplots(figsize=(8, 0.55 * len(order) + 2.0), dpi=200)
+    for i, tk in enumerate(order):
+        vals = [t.loc[tk, c] for c, _ in series]
+        ax.plot([min(vals), max(vals)], [i, i], color=GRID, lw=2, zorder=1)
+    for c, color in series:
+        ax.scatter([t.loc[tk, c] for tk in order], range(len(order)), s=55, color=color,
+                   label=c.split(" [")[0], zorder=2, edgecolors="white", linewidths=1.5)
+    ax.set_yticks(range(len(order)), order)
+    style(ax)
+    ax.set_xlim(0, None)
+    ax.set_xlabel("Tokens a mais em português (%)", color=TEXT2)
+    ax.set_title("Textos de psicologia custam mais tokens em PT do que a média",
+                 loc="left", color=TEXT, fontsize=12, fontweight="bold")
+    ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.4, -0.12), ncol=3,
+              fontsize=8, labelcolor=TEXT2)
+    fig.tight_layout()
+    fig.savefig(RES / "fig_psicologia.png")
+    plt.close(fig)
+
+
 def main() -> None:
-    w = load()
+    wall = load()
+    w = wall[wall["corpus"] == "geral"]
     s = summarize(w)
     s.round(3).to_csv(RES / "summary_by_tokenizer.csv")
 
@@ -136,6 +182,19 @@ def main() -> None:
     one = w[w["tokenizer"] == w["tokenizer"].iloc[0]]
     md += [f"- Caracteres: PT tem {(one['chars_pt'].sum() / one['chars_en'].sum() - 1) * 100:+.0f}% vs EN",
            f"- Palavras: PT tem {(one['words_pt'].sum() / one['words_en'].sum() - 1) * 100:+.0f}% vs EN", ""]
+    psi = psi_table(wall)
+    if psi.shape[1] > 1:
+        order = list(s.sort_values("extra_pt_%").index)
+        md += ["## Psicologia: tokens a mais em PT (%)", "",
+               "Clínica e pedidos de pesquisa: pares escritos para o estudo (anotações fictícias).",
+               "Resumos científicos: resumos reais PT/EN de artigos de psicologia no SciELO Brasil.", "",
+               psi.loc[order[::-1]].round(0).to_markdown(), ""]
+        sci = wall[(wall["category"] == "psi_cientifico") & (wall["tokenizer"] == order[0])]
+        if not sci.empty:
+            md += [f"- Resumos SciELO: PT tem {(sci['chars_pt'].sum() / sci['chars_en'].sum() - 1) * 100:+.0f}% "
+                   f"de caracteres e {(sci['words_pt'].sum() / sci['words_en'].sum() - 1) * 100:+.0f}% de palavras vs EN", ""]
+        psi.round(2).to_csv(RES / "summary_psicologia.csv")
+        fig_psicologia(psi, order)
     (RES / "summary.md").write_text("\n".join(md), encoding="utf-8")
 
     fig_by_tokenizer(s)

@@ -25,6 +25,9 @@ Pesquisa simples, para o site da MintisLab: **só tokenizadores públicos**, que
 rodam localmente e sem chave de API. Modelos de tokenizador fechado (Claude, Gemini)
 e a medição de tokens de saída ficam fora por enquanto.
 
+- **H5 (psicologia):** textos clínicos e científicos de psicologia, com vocabulário
+  técnico, têm penalidade maior que a média.
+
 ## Método
 
 1. **Corpus paralelo**: 31 pares de prompts (6 categorias × 3 tamanhos: curto,
@@ -36,7 +39,12 @@ e a medição de tokens de saída ficam fora por enquanto.
 3. **Métrica**: taxa PT/EN por par e taxa agregada (soma PT / soma EN), por
    tokenizador, categoria e tamanho. Também chars/token e diferença de caracteres e
    palavras, para separar "texto maior" de "tokenizador menos eficiente" (H2).
-4. **Futuro (fora do escopo atual, precisa de chave de API)**: modelos com
+4. **Recorte de psicologia**: 6 pares clínicos (anotações de sessão fictícias +
+   pedidos), 4 pares de pedidos de pesquisa e 36 resumos reais PT/EN de 8 revistas
+   brasileiras de psicologia no SciELO (`src/fetch_scielo.py`: artigos com idioma
+   original PT, resumo nos dois idiomas, ≥ 80 palavras, até 5 por revista, em ordem
+   de PID). Reportado à parte, sem misturar com o corpus geral.
+5. **Futuro (fora do escopo atual, precisa de chave de API)**: modelos com
    tokenizador fechado (Claude, Gemini) via `src/count_api.py`, e tokens de saída
    (respostas em PT vs EN).
 

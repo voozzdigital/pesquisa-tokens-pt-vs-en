@@ -30,11 +30,26 @@
   programação, a maior parte do contexto é código e saídas de ferramentas, que não
   dependem do idioma (inferência, não medida).
 
+## 2026-12-11 — Recorte de psicologia
+
+- Proposta de Oliver: incluir o uso de LLMs por psicólogos (clínica e pesquisa
+  científica), que envolve textos longos e técnicos em PT-BR.
+- Novo corpus, reportado à parte: 6 pares clínicos (anotações fictícias), 4 pares de
+  pedidos de pesquisa e 36 resumos reais PT/EN do SciELO (8 revistas; Paidéia teve
+  só 1 artigo elegível). Os resumos bilíngues são escritos pelos autores: par natural,
+  sem tradução nossa.
+- Resultado: **H5 confirmada**. Psicologia fica acima do corpus geral em todos os 9
+  tokenizadores: clínica de +15% (o200k) a +52% (Grok 1); resumos SciELO de +20%
+  (o200k) a +53% (Grok 1). Nos resumos, PT tem só +5% de caracteres.
+- Artigo v0.3 com a seção "E para psicólogos?", incluindo o alerta sobre sigilo e LGPD
+  no uso clínico. Declaração de uso de IA atualizada.
+
 ### Próximos passos
 - [x] Registrar o post de inspiração.
 - [x] Incluir o Grok.
 - [x] Declaração de uso de IA adicionada ao final do artigo.
 - [ ] Revisar os pares com um falante nativo (PT e EN) — em andamento, por Oliver.
+- [ ] Revisar os 10 pares de psicologia (`data/build_prompts_psicologia.py`).
 - [ ] (Opcional) Ampliar o corpus (ex.: 100+ pares).
 - [ ] Revisão final do artigo e publicação no site da MintisLab.
 - [ ] Futuro, se houver chave de API: Claude, Gemini e tokens de saída.

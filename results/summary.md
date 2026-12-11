@@ -50,3 +50,22 @@ Base: 31 pares de prompts equivalentes (mesmo pedido em PT-BR e EN).
 
 - Caracteres: PT tem +3% vs EN
 - Palavras: PT tem +1% vs EN
+
+## Psicologia: tokens a mais em PT (%)
+
+Clínica e pedidos de pesquisa: pares escritos para o estudo (anotações fictícias).
+Resumos científicos: resumos reais PT/EN de artigos de psicologia no SciELO Brasil.
+
+| tokenizer                          |   Geral [n=31] |   Psicologia: clínica [n=6] |   Psicologia: pedidos de pesquisa [n=4] |   Psicologia: resumos científicos (SciELO) [n=36] |
+|:-----------------------------------|---------------:|----------------------------:|----------------------------------------:|--------------------------------------------------:|
+| Grok 1                             |             37 |                          52 |                                      46 |                                                53 |
+| OpenAI cl100k (GPT-4/3.5)          |             34 |                          46 |                                      41 |                                                49 |
+| Llama 3.3                          |             34 |                          46 |                                      41 |                                                48 |
+| Qwen 3                             |             32 |                          44 |                                      38 |                                                44 |
+| DeepSeek V3                        |             31 |                          44 |                                      35 |                                                39 |
+| Grok 2                             |             26 |                          38 |                                      37 |                                                41 |
+| Mistral Nemo                       |             20 |                          29 |                                      23 |                                                29 |
+| OpenAI o200k (GPT-4o/4.1/o-series) |             11 |                          15 |                                      15 |                                                20 |
+| Gemma 3                            |             10 |                          18 |                                      18 |                                                22 |
+
+- Resumos SciELO: PT tem +5% de caracteres e +3% de palavras vs EN

@@ -1,559 +1,1387 @@
-pair_id,category,size,lang,chars,words,tokenizer,tokens
-code-01,code,short,pt,73,13,OpenAI o200k (GPT-4o/4.1/o-series),20
-code-01,code,short,pt,73,13,OpenAI cl100k (GPT-4/3.5),20
-code-01,code,short,pt,73,13,Grok 2,20
-code-01,code,short,pt,73,13,Llama 3.3,20
-code-01,code,short,pt,73,13,Gemma 3,19
-code-01,code,short,pt,73,13,Qwen 3,20
-code-01,code,short,pt,73,13,DeepSeek V3,20
-code-01,code,short,pt,73,13,Mistral Nemo,19
-code-01,code,short,pt,73,13,Grok 1,20
-code-01,code,short,en,69,12,OpenAI o200k (GPT-4o/4.1/o-series),13
-code-01,code,short,en,69,12,OpenAI cl100k (GPT-4/3.5),13
-code-01,code,short,en,69,12,Grok 2,14
-code-01,code,short,en,69,12,Llama 3.3,13
-code-01,code,short,en,69,12,Gemma 3,13
-code-01,code,short,en,69,12,Qwen 3,13
-code-01,code,short,en,69,12,DeepSeek V3,13
-code-01,code,short,en,69,12,Mistral Nemo,14
-code-01,code,short,en,69,12,Grok 1,14
-code-02,code,short,pt,56,11,OpenAI o200k (GPT-4o/4.1/o-series),12
-code-02,code,short,pt,56,11,OpenAI cl100k (GPT-4/3.5),16
-code-02,code,short,pt,56,11,Grok 2,13
-code-02,code,short,pt,56,11,Llama 3.3,15
-code-02,code,short,pt,56,11,Gemma 3,12
-code-02,code,short,pt,56,11,Qwen 3,13
-code-02,code,short,pt,56,11,DeepSeek V3,12
-code-02,code,short,pt,56,11,Mistral Nemo,13
-code-02,code,short,pt,56,11,Grok 1,15
-code-02,code,short,en,53,11,OpenAI o200k (GPT-4o/4.1/o-series),12
-code-02,code,short,en,53,11,OpenAI cl100k (GPT-4/3.5),12
-code-02,code,short,en,53,11,Grok 2,12
-code-02,code,short,en,53,11,Llama 3.3,12
-code-02,code,short,en,53,11,Gemma 3,12
-code-02,code,short,en,53,11,Qwen 3,12
-code-02,code,short,en,53,11,DeepSeek V3,12
-code-02,code,short,en,53,11,Mistral Nemo,12
-code-02,code,short,en,53,11,Grok 1,12
-code-03,code,medium,pt,249,42,OpenAI o200k (GPT-4o/4.1/o-series),52
-code-03,code,medium,pt,249,42,OpenAI cl100k (GPT-4/3.5),62
-code-03,code,medium,pt,249,42,Grok 2,58
-code-03,code,medium,pt,249,42,Llama 3.3,62
-code-03,code,medium,pt,249,42,Gemma 3,52
-code-03,code,medium,pt,249,42,Qwen 3,62
-code-03,code,medium,pt,249,42,DeepSeek V3,60
-code-03,code,medium,pt,249,42,Mistral Nemo,55
-code-03,code,medium,pt,249,42,Grok 1,62
-code-03,code,medium,en,222,42,OpenAI o200k (GPT-4o/4.1/o-series),48
-code-03,code,medium,en,222,42,OpenAI cl100k (GPT-4/3.5),47
-code-03,code,medium,en,222,42,Grok 2,47
-code-03,code,medium,en,222,42,Llama 3.3,47
-code-03,code,medium,en,222,42,Gemma 3,48
-code-03,code,medium,en,222,42,Qwen 3,47
-code-03,code,medium,en,222,42,DeepSeek V3,47
-code-03,code,medium,en,222,42,Mistral Nemo,48
-code-03,code,medium,en,222,42,Grok 1,48
-code-04,code,medium,pt,151,24,OpenAI o200k (GPT-4o/4.1/o-series),29
-code-04,code,medium,pt,151,24,OpenAI cl100k (GPT-4/3.5),35
-code-04,code,medium,pt,151,24,Grok 2,32
-code-04,code,medium,pt,151,24,Llama 3.3,35
-code-04,code,medium,pt,151,24,Gemma 3,30
-code-04,code,medium,pt,151,24,Qwen 3,34
-code-04,code,medium,pt,151,24,DeepSeek V3,33
-code-04,code,medium,pt,151,24,Mistral Nemo,29
-code-04,code,medium,pt,151,24,Grok 1,37
-code-04,code,medium,en,136,23,OpenAI o200k (GPT-4o/4.1/o-series),27
-code-04,code,medium,en,136,23,OpenAI cl100k (GPT-4/3.5),27
-code-04,code,medium,en,136,23,Grok 2,27
-code-04,code,medium,en,136,23,Llama 3.3,27
-code-04,code,medium,en,136,23,Gemma 3,27
-code-04,code,medium,en,136,23,Qwen 3,27
-code-04,code,medium,en,136,23,DeepSeek V3,27
-code-04,code,medium,en,136,23,Mistral Nemo,27
-code-04,code,medium,en,136,23,Grok 1,26
-code-05,code,long,pt,519,85,OpenAI o200k (GPT-4o/4.1/o-series),117
-code-05,code,long,pt,519,85,OpenAI cl100k (GPT-4/3.5),141
-code-05,code,long,pt,519,85,Grok 2,134
-code-05,code,long,pt,519,85,Llama 3.3,141
-code-05,code,long,pt,519,85,Gemma 3,119
-code-05,code,long,pt,519,85,Qwen 3,139
-code-05,code,long,pt,519,85,DeepSeek V3,139
-code-05,code,long,pt,519,85,Mistral Nemo,124
-code-05,code,long,pt,519,85,Grok 1,145
-code-05,code,long,en,511,85,OpenAI o200k (GPT-4o/4.1/o-series),105
-code-05,code,long,en,511,85,OpenAI cl100k (GPT-4/3.5),107
-code-05,code,long,en,511,85,Grok 2,106
-code-05,code,long,en,511,85,Llama 3.3,107
-code-05,code,long,en,511,85,Gemma 3,109
-code-05,code,long,en,511,85,Qwen 3,107
-code-05,code,long,en,511,85,DeepSeek V3,106
-code-05,code,long,en,511,85,Mistral Nemo,107
-code-05,code,long,en,511,85,Grok 1,108
-code-06,code,long,pt,483,83,OpenAI o200k (GPT-4o/4.1/o-series),114
-code-06,code,long,pt,483,83,OpenAI cl100k (GPT-4/3.5),126
-code-06,code,long,pt,483,83,Grok 2,126
-code-06,code,long,pt,483,83,Llama 3.3,126
-code-06,code,long,pt,483,83,Gemma 3,115
-code-06,code,long,pt,483,83,Qwen 3,126
-code-06,code,long,pt,483,83,DeepSeek V3,129
-code-06,code,long,pt,483,83,Mistral Nemo,122
-code-06,code,long,pt,483,83,Grok 1,130
-code-06,code,long,en,491,86,OpenAI o200k (GPT-4o/4.1/o-series),106
-code-06,code,long,en,491,86,OpenAI cl100k (GPT-4/3.5),106
-code-06,code,long,en,491,86,Grok 2,104
-code-06,code,long,en,491,86,Llama 3.3,106
-code-06,code,long,en,491,86,Gemma 3,107
-code-06,code,long,en,491,86,Qwen 3,106
-code-06,code,long,en,491,86,DeepSeek V3,109
-code-06,code,long,en,491,86,Mistral Nemo,108
-code-06,code,long,en,491,86,Grok 1,106
-writing-07,writing,short,pt,80,13,OpenAI o200k (GPT-4o/4.1/o-series),15
-writing-07,writing,short,pt,80,13,OpenAI cl100k (GPT-4/3.5),20
-writing-07,writing,short,pt,80,13,Grok 2,20
-writing-07,writing,short,pt,80,13,Llama 3.3,20
-writing-07,writing,short,pt,80,13,Gemma 3,16
-writing-07,writing,short,pt,80,13,Qwen 3,20
-writing-07,writing,short,pt,80,13,DeepSeek V3,19
-writing-07,writing,short,pt,80,13,Mistral Nemo,18
-writing-07,writing,short,pt,80,13,Grok 1,19
-writing-07,writing,short,en,84,14,OpenAI o200k (GPT-4o/4.1/o-series),15
-writing-07,writing,short,en,84,14,OpenAI cl100k (GPT-4/3.5),15
-writing-07,writing,short,en,84,14,Grok 2,15
-writing-07,writing,short,en,84,14,Llama 3.3,15
-writing-07,writing,short,en,84,14,Gemma 3,15
-writing-07,writing,short,en,84,14,Qwen 3,15
-writing-07,writing,short,en,84,14,DeepSeek V3,15
-writing-07,writing,short,en,84,14,Mistral Nemo,15
-writing-07,writing,short,en,84,14,Grok 1,15
-writing-08,writing,short,pt,47,8,OpenAI o200k (GPT-4o/4.1/o-series),13
-writing-08,writing,short,pt,47,8,OpenAI cl100k (GPT-4/3.5),15
-writing-08,writing,short,pt,47,8,Grok 2,14
-writing-08,writing,short,pt,47,8,Llama 3.3,15
-writing-08,writing,short,pt,47,8,Gemma 3,13
-writing-08,writing,short,pt,47,8,Qwen 3,15
-writing-08,writing,short,pt,47,8,DeepSeek V3,14
-writing-08,writing,short,pt,47,8,Mistral Nemo,14
-writing-08,writing,short,pt,47,8,Grok 1,13
-writing-08,writing,short,en,45,8,OpenAI o200k (GPT-4o/4.1/o-series),9
-writing-08,writing,short,en,45,8,OpenAI cl100k (GPT-4/3.5),10
-writing-08,writing,short,en,45,8,Grok 2,9
-writing-08,writing,short,en,45,8,Llama 3.3,10
-writing-08,writing,short,en,45,8,Gemma 3,9
-writing-08,writing,short,en,45,8,Qwen 3,10
-writing-08,writing,short,en,45,8,DeepSeek V3,9
-writing-08,writing,short,en,45,8,Mistral Nemo,9
-writing-08,writing,short,en,45,8,Grok 1,9
-writing-09,writing,medium,pt,256,43,OpenAI o200k (GPT-4o/4.1/o-series),55
-writing-09,writing,medium,pt,256,43,OpenAI cl100k (GPT-4/3.5),67
-writing-09,writing,medium,pt,256,43,Grok 2,64
-writing-09,writing,medium,pt,256,43,Llama 3.3,67
-writing-09,writing,medium,pt,256,43,Gemma 3,57
-writing-09,writing,medium,pt,256,43,Qwen 3,67
-writing-09,writing,medium,pt,256,43,DeepSeek V3,68
-writing-09,writing,medium,pt,256,43,Mistral Nemo,62
-writing-09,writing,medium,pt,256,43,Grok 1,73
-writing-09,writing,medium,en,225,43,OpenAI o200k (GPT-4o/4.1/o-series),49
-writing-09,writing,medium,en,225,43,OpenAI cl100k (GPT-4/3.5),50
-writing-09,writing,medium,en,225,43,Grok 2,50
-writing-09,writing,medium,en,225,43,Llama 3.3,50
-writing-09,writing,medium,en,225,43,Gemma 3,51
-writing-09,writing,medium,en,225,43,Qwen 3,50
-writing-09,writing,medium,en,225,43,DeepSeek V3,50
-writing-09,writing,medium,en,225,43,Mistral Nemo,50
-writing-09,writing,medium,en,225,43,Grok 1,50
-writing-10,writing,medium,pt,257,43,OpenAI o200k (GPT-4o/4.1/o-series),52
-writing-10,writing,medium,pt,257,43,OpenAI cl100k (GPT-4/3.5),62
-writing-10,writing,medium,pt,257,43,Grok 2,58
-writing-10,writing,medium,pt,257,43,Llama 3.3,61
-writing-10,writing,medium,pt,257,43,Gemma 3,51
-writing-10,writing,medium,pt,257,43,Qwen 3,62
-writing-10,writing,medium,pt,257,43,DeepSeek V3,61
-writing-10,writing,medium,pt,257,43,Mistral Nemo,55
-writing-10,writing,medium,pt,257,43,Grok 1,66
-writing-10,writing,medium,en,241,41,OpenAI o200k (GPT-4o/4.1/o-series),46
-writing-10,writing,medium,en,241,41,OpenAI cl100k (GPT-4/3.5),46
-writing-10,writing,medium,en,241,41,Grok 2,46
-writing-10,writing,medium,en,241,41,Llama 3.3,46
-writing-10,writing,medium,en,241,41,Gemma 3,46
-writing-10,writing,medium,en,241,41,Qwen 3,46
-writing-10,writing,medium,en,241,41,DeepSeek V3,47
-writing-10,writing,medium,en,241,41,Mistral Nemo,47
-writing-10,writing,medium,en,241,41,Grok 1,46
-writing-11,writing,long,pt,484,85,OpenAI o200k (GPT-4o/4.1/o-series),112
-writing-11,writing,long,pt,484,85,OpenAI cl100k (GPT-4/3.5),133
-writing-11,writing,long,pt,484,85,Grok 2,131
-writing-11,writing,long,pt,484,85,Llama 3.3,133
-writing-11,writing,long,pt,484,85,Gemma 3,121
-writing-11,writing,long,pt,484,85,Qwen 3,137
-writing-11,writing,long,pt,484,85,DeepSeek V3,131
-writing-11,writing,long,pt,484,85,Mistral Nemo,129
-writing-11,writing,long,pt,484,85,Grok 1,141
-writing-11,writing,long,en,476,82,OpenAI o200k (GPT-4o/4.1/o-series),102
-writing-11,writing,long,en,476,82,OpenAI cl100k (GPT-4/3.5),106
-writing-11,writing,long,en,476,82,Grok 2,107
-writing-11,writing,long,en,476,82,Llama 3.3,106
-writing-11,writing,long,en,476,82,Gemma 3,108
-writing-11,writing,long,en,476,82,Qwen 3,110
-writing-11,writing,long,en,476,82,DeepSeek V3,105
-writing-11,writing,long,en,476,82,Mistral Nemo,112
-writing-11,writing,long,en,476,82,Grok 1,107
-analysis-12,analysis,short,pt,55,8,OpenAI o200k (GPT-4o/4.1/o-series),11
-analysis-12,analysis,short,pt,55,8,OpenAI cl100k (GPT-4/3.5),15
-analysis-12,analysis,short,pt,55,8,Grok 2,14
-analysis-12,analysis,short,pt,55,8,Llama 3.3,15
-analysis-12,analysis,short,pt,55,8,Gemma 3,11
-analysis-12,analysis,short,pt,55,8,Qwen 3,15
-analysis-12,analysis,short,pt,55,8,DeepSeek V3,13
-analysis-12,analysis,short,pt,55,8,Mistral Nemo,13
-analysis-12,analysis,short,pt,55,8,Grok 1,17
-analysis-12,analysis,short,en,57,10,OpenAI o200k (GPT-4o/4.1/o-series),13
-analysis-12,analysis,short,en,57,10,OpenAI cl100k (GPT-4/3.5),13
-analysis-12,analysis,short,en,57,10,Grok 2,12
-analysis-12,analysis,short,en,57,10,Llama 3.3,13
-analysis-12,analysis,short,en,57,10,Gemma 3,12
-analysis-12,analysis,short,en,57,10,Qwen 3,13
-analysis-12,analysis,short,en,57,10,DeepSeek V3,12
-analysis-12,analysis,short,en,57,10,Mistral Nemo,13
-analysis-12,analysis,short,en,57,10,Grok 1,12
-analysis-13,analysis,short,pt,65,13,OpenAI o200k (GPT-4o/4.1/o-series),16
-analysis-13,analysis,short,pt,65,13,OpenAI cl100k (GPT-4/3.5),19
-analysis-13,analysis,short,pt,65,13,Grok 2,17
-analysis-13,analysis,short,pt,65,13,Llama 3.3,19
-analysis-13,analysis,short,pt,65,13,Gemma 3,15
-analysis-13,analysis,short,pt,65,13,Qwen 3,17
-analysis-13,analysis,short,pt,65,13,DeepSeek V3,17
-analysis-13,analysis,short,pt,65,13,Mistral Nemo,15
-analysis-13,analysis,short,pt,65,13,Grok 1,18
-analysis-13,analysis,short,en,84,15,OpenAI o200k (GPT-4o/4.1/o-series),17
-analysis-13,analysis,short,en,84,15,OpenAI cl100k (GPT-4/3.5),18
-analysis-13,analysis,short,en,84,15,Grok 2,18
-analysis-13,analysis,short,en,84,15,Llama 3.3,18
-analysis-13,analysis,short,en,84,15,Gemma 3,19
-analysis-13,analysis,short,en,84,15,Qwen 3,18
-analysis-13,analysis,short,en,84,15,DeepSeek V3,18
-analysis-13,analysis,short,en,84,15,Mistral Nemo,18
-analysis-13,analysis,short,en,84,15,Grok 1,19
-analysis-14,analysis,medium,pt,255,36,OpenAI o200k (GPT-4o/4.1/o-series),52
-analysis-14,analysis,medium,pt,255,36,OpenAI cl100k (GPT-4/3.5),66
-analysis-14,analysis,medium,pt,255,36,Grok 2,62
-analysis-14,analysis,medium,pt,255,36,Llama 3.3,66
-analysis-14,analysis,medium,pt,255,36,Gemma 3,56
-analysis-14,analysis,medium,pt,255,36,Qwen 3,66
-analysis-14,analysis,medium,pt,255,36,DeepSeek V3,67
-analysis-14,analysis,medium,pt,255,36,Mistral Nemo,59
-analysis-14,analysis,medium,pt,255,36,Grok 1,69
-analysis-14,analysis,medium,en,238,38,OpenAI o200k (GPT-4o/4.1/o-series),43
-analysis-14,analysis,medium,en,238,38,OpenAI cl100k (GPT-4/3.5),44
-analysis-14,analysis,medium,en,238,38,Grok 2,43
-analysis-14,analysis,medium,en,238,38,Llama 3.3,44
-analysis-14,analysis,medium,en,238,38,Gemma 3,42
-analysis-14,analysis,medium,en,238,38,Qwen 3,44
-analysis-14,analysis,medium,en,238,38,DeepSeek V3,44
-analysis-14,analysis,medium,en,238,38,Mistral Nemo,45
-analysis-14,analysis,medium,en,238,38,Grok 1,42
-analysis-15,analysis,medium,pt,209,33,OpenAI o200k (GPT-4o/4.1/o-series),41
-analysis-15,analysis,medium,pt,209,33,OpenAI cl100k (GPT-4/3.5),50
-analysis-15,analysis,medium,pt,209,33,Grok 2,47
-analysis-15,analysis,medium,pt,209,33,Llama 3.3,50
-analysis-15,analysis,medium,pt,209,33,Gemma 3,41
-analysis-15,analysis,medium,pt,209,33,Qwen 3,50
-analysis-15,analysis,medium,pt,209,33,DeepSeek V3,50
-analysis-15,analysis,medium,pt,209,33,Mistral Nemo,47
-analysis-15,analysis,medium,pt,209,33,Grok 1,52
-analysis-15,analysis,medium,en,182,32,OpenAI o200k (GPT-4o/4.1/o-series),35
-analysis-15,analysis,medium,en,182,32,OpenAI cl100k (GPT-4/3.5),35
-analysis-15,analysis,medium,en,182,32,Grok 2,35
-analysis-15,analysis,medium,en,182,32,Llama 3.3,35
-analysis-15,analysis,medium,en,182,32,Gemma 3,34
-analysis-15,analysis,medium,en,182,32,Qwen 3,35
-analysis-15,analysis,medium,en,182,32,DeepSeek V3,35
-analysis-15,analysis,medium,en,182,32,Mistral Nemo,35
-analysis-15,analysis,medium,en,182,32,Grok 1,34
-analysis-16,analysis,long,pt,541,80,OpenAI o200k (GPT-4o/4.1/o-series),104
-analysis-16,analysis,long,pt,541,80,OpenAI cl100k (GPT-4/3.5),137
-analysis-16,analysis,long,pt,541,80,Grok 2,131
-analysis-16,analysis,long,pt,541,80,Llama 3.3,137
-analysis-16,analysis,long,pt,541,80,Gemma 3,113
-analysis-16,analysis,long,pt,541,80,Qwen 3,137
-analysis-16,analysis,long,pt,541,80,DeepSeek V3,132
-analysis-16,analysis,long,pt,541,80,Mistral Nemo,125
-analysis-16,analysis,long,pt,541,80,Grok 1,142
-analysis-16,analysis,long,en,541,77,OpenAI o200k (GPT-4o/4.1/o-series),96
-analysis-16,analysis,long,en,541,77,OpenAI cl100k (GPT-4/3.5),97
-analysis-16,analysis,long,en,541,77,Grok 2,97
-analysis-16,analysis,long,en,541,77,Llama 3.3,97
-analysis-16,analysis,long,en,541,77,Gemma 3,100
-analysis-16,analysis,long,en,541,77,Qwen 3,99
-analysis-16,analysis,long,en,541,77,DeepSeek V3,95
-analysis-16,analysis,long,en,541,77,Mistral Nemo,98
-analysis-16,analysis,long,en,541,77,Grok 1,100
-business-17,business,short,pt,41,6,OpenAI o200k (GPT-4o/4.1/o-series),7
-business-17,business,short,pt,41,6,OpenAI cl100k (GPT-4/3.5),11
-business-17,business,short,pt,41,6,Grok 2,11
-business-17,business,short,pt,41,6,Llama 3.3,11
-business-17,business,short,pt,41,6,Gemma 3,7
-business-17,business,short,pt,41,6,Qwen 3,11
-business-17,business,short,pt,41,6,DeepSeek V3,11
-business-17,business,short,pt,41,6,Mistral Nemo,11
-business-17,business,short,pt,41,6,Grok 1,12
-business-17,business,short,en,32,6,OpenAI o200k (GPT-4o/4.1/o-series),7
-business-17,business,short,en,32,6,OpenAI cl100k (GPT-4/3.5),7
-business-17,business,short,en,32,6,Grok 2,7
-business-17,business,short,en,32,6,Llama 3.3,7
-business-17,business,short,en,32,6,Gemma 3,7
-business-17,business,short,en,32,6,Qwen 3,7
-business-17,business,short,en,32,6,DeepSeek V3,7
-business-17,business,short,en,32,6,Mistral Nemo,7
-business-17,business,short,en,32,6,Grok 1,7
-business-18,business,short,pt,63,11,OpenAI o200k (GPT-4o/4.1/o-series),13
-business-18,business,short,pt,63,11,OpenAI cl100k (GPT-4/3.5),20
-business-18,business,short,pt,63,11,Grok 2,19
-business-18,business,short,pt,63,11,Llama 3.3,20
-business-18,business,short,pt,63,11,Gemma 3,15
-business-18,business,short,pt,63,11,Qwen 3,21
-business-18,business,short,pt,63,11,DeepSeek V3,19
-business-18,business,short,pt,63,11,Mistral Nemo,19
-business-18,business,short,pt,63,11,Grok 1,20
-business-18,business,short,en,56,9,OpenAI o200k (GPT-4o/4.1/o-series),12
-business-18,business,short,en,56,9,OpenAI cl100k (GPT-4/3.5),12
-business-18,business,short,en,56,9,Grok 2,13
-business-18,business,short,en,56,9,Llama 3.3,12
-business-18,business,short,en,56,9,Gemma 3,14
-business-18,business,short,en,56,9,Qwen 3,13
-business-18,business,short,en,56,9,DeepSeek V3,12
-business-18,business,short,en,56,9,Mistral Nemo,13
-business-18,business,short,en,56,9,Grok 1,14
-business-19,business,medium,pt,208,35,OpenAI o200k (GPT-4o/4.1/o-series),44
-business-19,business,medium,pt,208,35,OpenAI cl100k (GPT-4/3.5),61
-business-19,business,medium,pt,208,35,Grok 2,55
-business-19,business,medium,pt,208,35,Llama 3.3,60
-business-19,business,medium,pt,208,35,Gemma 3,43
-business-19,business,medium,pt,208,35,Qwen 3,60
-business-19,business,medium,pt,208,35,DeepSeek V3,57
-business-19,business,medium,pt,208,35,Mistral Nemo,50
-business-19,business,medium,pt,208,35,Grok 1,63
-business-19,business,medium,en,198,36,OpenAI o200k (GPT-4o/4.1/o-series),40
-business-19,business,medium,en,198,36,OpenAI cl100k (GPT-4/3.5),41
-business-19,business,medium,en,198,36,Grok 2,41
-business-19,business,medium,en,198,36,Llama 3.3,41
-business-19,business,medium,en,198,36,Gemma 3,43
-business-19,business,medium,en,198,36,Qwen 3,41
-business-19,business,medium,en,198,36,DeepSeek V3,41
-business-19,business,medium,en,198,36,Mistral Nemo,43
-business-19,business,medium,en,198,36,Grok 1,43
-business-20,business,medium,pt,194,32,OpenAI o200k (GPT-4o/4.1/o-series),43
-business-20,business,medium,pt,194,32,OpenAI cl100k (GPT-4/3.5),51
-business-20,business,medium,pt,194,32,Grok 2,48
-business-20,business,medium,pt,194,32,Llama 3.3,51
-business-20,business,medium,pt,194,32,Gemma 3,43
-business-20,business,medium,pt,194,32,Qwen 3,50
-business-20,business,medium,pt,194,32,DeepSeek V3,50
-business-20,business,medium,pt,194,32,Mistral Nemo,45
-business-20,business,medium,pt,194,32,Grok 1,53
-business-20,business,medium,en,191,32,OpenAI o200k (GPT-4o/4.1/o-series),38
-business-20,business,medium,en,191,32,OpenAI cl100k (GPT-4/3.5),38
-business-20,business,medium,en,191,32,Grok 2,39
-business-20,business,medium,en,191,32,Llama 3.3,38
-business-20,business,medium,en,191,32,Gemma 3,40
-business-20,business,medium,en,191,32,Qwen 3,38
-business-20,business,medium,en,191,32,DeepSeek V3,39
-business-20,business,medium,en,191,32,Mistral Nemo,39
-business-20,business,medium,en,191,32,Grok 1,38
-business-21,business,long,pt,535,88,OpenAI o200k (GPT-4o/4.1/o-series),116
-business-21,business,long,pt,535,88,OpenAI cl100k (GPT-4/3.5),139
-business-21,business,long,pt,535,88,Grok 2,129
-business-21,business,long,pt,535,88,Llama 3.3,138
-business-21,business,long,pt,535,88,Gemma 3,119
-business-21,business,long,pt,535,88,Qwen 3,136
-business-21,business,long,pt,535,88,DeepSeek V3,143
-business-21,business,long,pt,535,88,Mistral Nemo,129
-business-21,business,long,pt,535,88,Grok 1,147
-business-21,business,long,en,560,90,OpenAI o200k (GPT-4o/4.1/o-series),103
-business-21,business,long,en,560,90,OpenAI cl100k (GPT-4/3.5),103
-business-21,business,long,en,560,90,Grok 2,103
-business-21,business,long,en,560,90,Llama 3.3,103
-business-21,business,long,en,560,90,Gemma 3,105
-business-21,business,long,en,560,90,Qwen 3,103
-business-21,business,long,en,560,90,DeepSeek V3,103
-business-21,business,long,en,560,90,Mistral Nemo,103
-business-21,business,long,en,560,90,Grok 1,105
-education-22,education,short,pt,54,11,OpenAI o200k (GPT-4o/4.1/o-series),13
-education-22,education,short,pt,54,11,OpenAI cl100k (GPT-4/3.5),16
-education-22,education,short,pt,54,11,Grok 2,15
-education-22,education,short,pt,54,11,Llama 3.3,16
-education-22,education,short,pt,54,11,Gemma 3,14
-education-22,education,short,pt,54,11,Qwen 3,16
-education-22,education,short,pt,54,11,DeepSeek V3,16
-education-22,education,short,pt,54,11,Mistral Nemo,14
-education-22,education,short,pt,54,11,Grok 1,16
-education-22,education,short,en,53,11,OpenAI o200k (GPT-4o/4.1/o-series),12
-education-22,education,short,en,53,11,OpenAI cl100k (GPT-4/3.5),13
-education-22,education,short,en,53,11,Grok 2,12
-education-22,education,short,en,53,11,Llama 3.3,13
-education-22,education,short,en,53,11,Gemma 3,12
-education-22,education,short,en,53,11,Qwen 3,13
-education-22,education,short,en,53,11,DeepSeek V3,12
-education-22,education,short,en,53,11,Mistral Nemo,13
-education-22,education,short,en,53,11,Grok 1,12
-education-23,education,short,pt,55,8,OpenAI o200k (GPT-4o/4.1/o-series),12
-education-23,education,short,pt,55,8,OpenAI cl100k (GPT-4/3.5),15
-education-23,education,short,pt,55,8,Grok 2,14
-education-23,education,short,pt,55,8,Llama 3.3,15
-education-23,education,short,pt,55,8,Gemma 3,12
-education-23,education,short,pt,55,8,Qwen 3,15
-education-23,education,short,pt,55,8,DeepSeek V3,12
-education-23,education,short,pt,55,8,Mistral Nemo,11
-education-23,education,short,pt,55,8,Grok 1,15
-education-23,education,short,en,51,9,OpenAI o200k (GPT-4o/4.1/o-series),10
-education-23,education,short,en,51,9,OpenAI cl100k (GPT-4/3.5),10
-education-23,education,short,en,51,9,Grok 2,10
-education-23,education,short,en,51,9,Llama 3.3,10
-education-23,education,short,en,51,9,Gemma 3,10
-education-23,education,short,en,51,9,Qwen 3,10
-education-23,education,short,en,51,9,DeepSeek V3,10
-education-23,education,short,en,51,9,Mistral Nemo,10
-education-23,education,short,en,51,9,Grok 1,10
-education-24,education,medium,pt,217,34,OpenAI o200k (GPT-4o/4.1/o-series),43
-education-24,education,medium,pt,217,34,OpenAI cl100k (GPT-4/3.5),57
-education-24,education,medium,pt,217,34,Grok 2,51
-education-24,education,medium,pt,217,34,Llama 3.3,57
-education-24,education,medium,pt,217,34,Gemma 3,44
-education-24,education,medium,pt,217,34,Qwen 3,54
-education-24,education,medium,pt,217,34,DeepSeek V3,51
-education-24,education,medium,pt,217,34,Mistral Nemo,49
-education-24,education,medium,pt,217,34,Grok 1,59
-education-24,education,medium,en,193,31,OpenAI o200k (GPT-4o/4.1/o-series),38
-education-24,education,medium,en,193,31,OpenAI cl100k (GPT-4/3.5),38
-education-24,education,medium,en,193,31,Grok 2,38
-education-24,education,medium,en,193,31,Llama 3.3,38
-education-24,education,medium,en,193,31,Gemma 3,40
-education-24,education,medium,en,193,31,Qwen 3,38
-education-24,education,medium,en,193,31,DeepSeek V3,38
-education-24,education,medium,en,193,31,Mistral Nemo,39
-education-24,education,medium,en,193,31,Grok 1,40
-education-25,education,medium,pt,138,22,OpenAI o200k (GPT-4o/4.1/o-series),35
-education-25,education,medium,pt,138,22,OpenAI cl100k (GPT-4/3.5),41
-education-25,education,medium,pt,138,22,Grok 2,39
-education-25,education,medium,pt,138,22,Llama 3.3,41
-education-25,education,medium,pt,138,22,Gemma 3,34
-education-25,education,medium,pt,138,22,Qwen 3,40
-education-25,education,medium,pt,138,22,DeepSeek V3,38
-education-25,education,medium,pt,138,22,Mistral Nemo,36
-education-25,education,medium,pt,138,22,Grok 1,43
-education-25,education,medium,en,137,20,OpenAI o200k (GPT-4o/4.1/o-series),25
-education-25,education,medium,en,137,20,OpenAI cl100k (GPT-4/3.5),25
-education-25,education,medium,en,137,20,Grok 2,24
-education-25,education,medium,en,137,20,Llama 3.3,25
-education-25,education,medium,en,137,20,Gemma 3,26
-education-25,education,medium,en,137,20,Qwen 3,25
-education-25,education,medium,en,137,20,DeepSeek V3,24
-education-25,education,medium,en,137,20,Mistral Nemo,24
-education-25,education,medium,en,137,20,Grok 1,26
-education-26,education,long,pt,488,86,OpenAI o200k (GPT-4o/4.1/o-series),105
-education-26,education,long,pt,488,86,OpenAI cl100k (GPT-4/3.5),134
-education-26,education,long,pt,488,86,Grok 2,123
-education-26,education,long,pt,488,86,Llama 3.3,134
-education-26,education,long,pt,488,86,Gemma 3,109
-education-26,education,long,pt,488,86,Qwen 3,130
-education-26,education,long,pt,488,86,DeepSeek V3,129
-education-26,education,long,pt,488,86,Mistral Nemo,123
-education-26,education,long,pt,488,86,Grok 1,144
-education-26,education,long,en,476,85,OpenAI o200k (GPT-4o/4.1/o-series),95
-education-26,education,long,en,476,85,OpenAI cl100k (GPT-4/3.5),97
-education-26,education,long,en,476,85,Grok 2,97
-education-26,education,long,en,476,85,Llama 3.3,97
-education-26,education,long,en,476,85,Gemma 3,101
-education-26,education,long,en,476,85,Qwen 3,97
-education-26,education,long,en,476,85,DeepSeek V3,97
-education-26,education,long,en,476,85,Mistral Nemo,97
-education-26,education,long,en,476,85,Grok 1,101
-casual-27,casual,short,pt,54,11,OpenAI o200k (GPT-4o/4.1/o-series),13
-casual-27,casual,short,pt,54,11,OpenAI cl100k (GPT-4/3.5),17
-casual-27,casual,short,pt,54,11,Grok 2,14
-casual-27,casual,short,pt,54,11,Llama 3.3,16
-casual-27,casual,short,pt,54,11,Gemma 3,13
-casual-27,casual,short,pt,54,11,Qwen 3,16
-casual-27,casual,short,pt,54,11,DeepSeek V3,15
-casual-27,casual,short,pt,54,11,Mistral Nemo,15
-casual-27,casual,short,pt,54,11,Grok 1,17
-casual-27,casual,short,en,63,12,OpenAI o200k (GPT-4o/4.1/o-series),13
-casual-27,casual,short,en,63,12,OpenAI cl100k (GPT-4/3.5),13
-casual-27,casual,short,en,63,12,Grok 2,13
-casual-27,casual,short,en,63,12,Llama 3.3,13
-casual-27,casual,short,en,63,12,Gemma 3,13
-casual-27,casual,short,en,63,12,Qwen 3,13
-casual-27,casual,short,en,63,12,DeepSeek V3,13
-casual-27,casual,short,en,63,12,Mistral Nemo,13
-casual-27,casual,short,en,63,12,Grok 1,13
-casual-28,casual,short,pt,67,12,OpenAI o200k (GPT-4o/4.1/o-series),13
-casual-28,casual,short,pt,67,12,OpenAI cl100k (GPT-4/3.5),16
-casual-28,casual,short,pt,67,12,Grok 2,15
-casual-28,casual,short,pt,67,12,Llama 3.3,16
-casual-28,casual,short,pt,67,12,Gemma 3,13
-casual-28,casual,short,pt,67,12,Qwen 3,15
-casual-28,casual,short,pt,67,12,DeepSeek V3,17
-casual-28,casual,short,pt,67,12,Mistral Nemo,15
-casual-28,casual,short,pt,67,12,Grok 1,17
-casual-28,casual,short,en,64,10,OpenAI o200k (GPT-4o/4.1/o-series),11
-casual-28,casual,short,en,64,10,OpenAI cl100k (GPT-4/3.5),11
-casual-28,casual,short,en,64,10,Grok 2,11
-casual-28,casual,short,en,64,10,Llama 3.3,11
-casual-28,casual,short,en,64,10,Gemma 3,11
-casual-28,casual,short,en,64,10,Qwen 3,11
-casual-28,casual,short,en,64,10,DeepSeek V3,11
-casual-28,casual,short,en,64,10,Mistral Nemo,11
-casual-28,casual,short,en,64,10,Grok 1,11
-casual-29,casual,medium,pt,222,38,OpenAI o200k (GPT-4o/4.1/o-series),48
-casual-29,casual,medium,pt,222,38,OpenAI cl100k (GPT-4/3.5),64
-casual-29,casual,medium,pt,222,38,Grok 2,56
-casual-29,casual,medium,pt,222,38,Llama 3.3,64
-casual-29,casual,medium,pt,222,38,Gemma 3,53
-casual-29,casual,medium,pt,222,38,Qwen 3,64
-casual-29,casual,medium,pt,222,38,DeepSeek V3,61
-casual-29,casual,medium,pt,222,38,Mistral Nemo,56
-casual-29,casual,medium,pt,222,38,Grok 1,61
-casual-29,casual,medium,en,243,38,OpenAI o200k (GPT-4o/4.1/o-series),47
-casual-29,casual,medium,en,243,38,OpenAI cl100k (GPT-4/3.5),49
-casual-29,casual,medium,en,243,38,Grok 2,49
-casual-29,casual,medium,en,243,38,Llama 3.3,49
-casual-29,casual,medium,en,243,38,Gemma 3,52
-casual-29,casual,medium,en,243,38,Qwen 3,49
-casual-29,casual,medium,en,243,38,DeepSeek V3,50
-casual-29,casual,medium,en,243,38,Mistral Nemo,51
-casual-29,casual,medium,en,243,38,Grok 1,52
-casual-30,casual,medium,pt,165,31,OpenAI o200k (GPT-4o/4.1/o-series),35
-casual-30,casual,medium,pt,165,31,OpenAI cl100k (GPT-4/3.5),45
-casual-30,casual,medium,pt,165,31,Grok 2,41
-casual-30,casual,medium,pt,165,31,Llama 3.3,45
-casual-30,casual,medium,pt,165,31,Gemma 3,37
-casual-30,casual,medium,pt,165,31,Qwen 3,44
-casual-30,casual,medium,pt,165,31,DeepSeek V3,46
-casual-30,casual,medium,pt,165,31,Mistral Nemo,40
-casual-30,casual,medium,pt,165,31,Grok 1,48
-casual-30,casual,medium,en,138,27,OpenAI o200k (GPT-4o/4.1/o-series),32
-casual-30,casual,medium,en,138,27,OpenAI cl100k (GPT-4/3.5),35
-casual-30,casual,medium,en,138,27,Grok 2,33
-casual-30,casual,medium,en,138,27,Llama 3.3,35
-casual-30,casual,medium,en,138,27,Gemma 3,36
-casual-30,casual,medium,en,138,27,Qwen 3,35
-casual-30,casual,medium,en,138,27,DeepSeek V3,34
-casual-30,casual,medium,en,138,27,Mistral Nemo,34
-casual-30,casual,medium,en,138,27,Grok 1,36
-casual-31,casual,long,pt,471,80,OpenAI o200k (GPT-4o/4.1/o-series),100
-casual-31,casual,long,pt,471,80,OpenAI cl100k (GPT-4/3.5),123
-casual-31,casual,long,pt,471,80,Grok 2,115
-casual-31,casual,long,pt,471,80,Llama 3.3,123
-casual-31,casual,long,pt,471,80,Gemma 3,108
-casual-31,casual,long,pt,471,80,Qwen 3,123
-casual-31,casual,long,pt,471,80,DeepSeek V3,122
-casual-31,casual,long,pt,471,80,Mistral Nemo,114
-casual-31,casual,long,pt,471,80,Grok 1,136
-casual-31,casual,long,en,429,81,OpenAI o200k (GPT-4o/4.1/o-series),96
-casual-31,casual,long,en,429,81,OpenAI cl100k (GPT-4/3.5),101
-casual-31,casual,long,en,429,81,Grok 2,102
-casual-31,casual,long,en,429,81,Llama 3.3,101
-casual-31,casual,long,en,429,81,Gemma 3,110
-casual-31,casual,long,en,429,81,Qwen 3,102
-casual-31,casual,long,en,429,81,DeepSeek V3,101
-casual-31,casual,long,en,429,81,Mistral Nemo,104
-casual-31,casual,long,en,429,81,Grok 1,110
+pair_id,corpus,category,size,lang,chars,words,tokenizer,tokens
+code-01,geral,code,short,pt,73,13,OpenAI o200k (GPT-4o/4.1/o-series),20
+code-01,geral,code,short,pt,73,13,OpenAI cl100k (GPT-4/3.5),20
+code-01,geral,code,short,pt,73,13,Grok 2,20
+code-01,geral,code,short,pt,73,13,Llama 3.3,20
+code-01,geral,code,short,pt,73,13,Gemma 3,19
+code-01,geral,code,short,pt,73,13,Qwen 3,20
+code-01,geral,code,short,pt,73,13,DeepSeek V3,20
+code-01,geral,code,short,pt,73,13,Mistral Nemo,19
+code-01,geral,code,short,pt,73,13,Grok 1,20
+code-01,geral,code,short,en,69,12,OpenAI o200k (GPT-4o/4.1/o-series),13
+code-01,geral,code,short,en,69,12,OpenAI cl100k (GPT-4/3.5),13
+code-01,geral,code,short,en,69,12,Grok 2,14
+code-01,geral,code,short,en,69,12,Llama 3.3,13
+code-01,geral,code,short,en,69,12,Gemma 3,13
+code-01,geral,code,short,en,69,12,Qwen 3,13
+code-01,geral,code,short,en,69,12,DeepSeek V3,13
+code-01,geral,code,short,en,69,12,Mistral Nemo,14
+code-01,geral,code,short,en,69,12,Grok 1,14
+code-02,geral,code,short,pt,56,11,OpenAI o200k (GPT-4o/4.1/o-series),12
+code-02,geral,code,short,pt,56,11,OpenAI cl100k (GPT-4/3.5),16
+code-02,geral,code,short,pt,56,11,Grok 2,13
+code-02,geral,code,short,pt,56,11,Llama 3.3,15
+code-02,geral,code,short,pt,56,11,Gemma 3,12
+code-02,geral,code,short,pt,56,11,Qwen 3,13
+code-02,geral,code,short,pt,56,11,DeepSeek V3,12
+code-02,geral,code,short,pt,56,11,Mistral Nemo,13
+code-02,geral,code,short,pt,56,11,Grok 1,15
+code-02,geral,code,short,en,53,11,OpenAI o200k (GPT-4o/4.1/o-series),12
+code-02,geral,code,short,en,53,11,OpenAI cl100k (GPT-4/3.5),12
+code-02,geral,code,short,en,53,11,Grok 2,12
+code-02,geral,code,short,en,53,11,Llama 3.3,12
+code-02,geral,code,short,en,53,11,Gemma 3,12
+code-02,geral,code,short,en,53,11,Qwen 3,12
+code-02,geral,code,short,en,53,11,DeepSeek V3,12
+code-02,geral,code,short,en,53,11,Mistral Nemo,12
+code-02,geral,code,short,en,53,11,Grok 1,12
+code-03,geral,code,medium,pt,249,42,OpenAI o200k (GPT-4o/4.1/o-series),52
+code-03,geral,code,medium,pt,249,42,OpenAI cl100k (GPT-4/3.5),62
+code-03,geral,code,medium,pt,249,42,Grok 2,58
+code-03,geral,code,medium,pt,249,42,Llama 3.3,62
+code-03,geral,code,medium,pt,249,42,Gemma 3,52
+code-03,geral,code,medium,pt,249,42,Qwen 3,62
+code-03,geral,code,medium,pt,249,42,DeepSeek V3,60
+code-03,geral,code,medium,pt,249,42,Mistral Nemo,55
+code-03,geral,code,medium,pt,249,42,Grok 1,62
+code-03,geral,code,medium,en,222,42,OpenAI o200k (GPT-4o/4.1/o-series),48
+code-03,geral,code,medium,en,222,42,OpenAI cl100k (GPT-4/3.5),47
+code-03,geral,code,medium,en,222,42,Grok 2,47
+code-03,geral,code,medium,en,222,42,Llama 3.3,47
+code-03,geral,code,medium,en,222,42,Gemma 3,48
+code-03,geral,code,medium,en,222,42,Qwen 3,47
+code-03,geral,code,medium,en,222,42,DeepSeek V3,47
+code-03,geral,code,medium,en,222,42,Mistral Nemo,48
+code-03,geral,code,medium,en,222,42,Grok 1,48
+code-04,geral,code,medium,pt,151,24,OpenAI o200k (GPT-4o/4.1/o-series),29
+code-04,geral,code,medium,pt,151,24,OpenAI cl100k (GPT-4/3.5),35
+code-04,geral,code,medium,pt,151,24,Grok 2,32
+code-04,geral,code,medium,pt,151,24,Llama 3.3,35
+code-04,geral,code,medium,pt,151,24,Gemma 3,30
+code-04,geral,code,medium,pt,151,24,Qwen 3,34
+code-04,geral,code,medium,pt,151,24,DeepSeek V3,33
+code-04,geral,code,medium,pt,151,24,Mistral Nemo,29
+code-04,geral,code,medium,pt,151,24,Grok 1,37
+code-04,geral,code,medium,en,136,23,OpenAI o200k (GPT-4o/4.1/o-series),27
+code-04,geral,code,medium,en,136,23,OpenAI cl100k (GPT-4/3.5),27
+code-04,geral,code,medium,en,136,23,Grok 2,27
+code-04,geral,code,medium,en,136,23,Llama 3.3,27
+code-04,geral,code,medium,en,136,23,Gemma 3,27
+code-04,geral,code,medium,en,136,23,Qwen 3,27
+code-04,geral,code,medium,en,136,23,DeepSeek V3,27
+code-04,geral,code,medium,en,136,23,Mistral Nemo,27
+code-04,geral,code,medium,en,136,23,Grok 1,26
+code-05,geral,code,long,pt,519,85,OpenAI o200k (GPT-4o/4.1/o-series),117
+code-05,geral,code,long,pt,519,85,OpenAI cl100k (GPT-4/3.5),141
+code-05,geral,code,long,pt,519,85,Grok 2,134
+code-05,geral,code,long,pt,519,85,Llama 3.3,141
+code-05,geral,code,long,pt,519,85,Gemma 3,119
+code-05,geral,code,long,pt,519,85,Qwen 3,139
+code-05,geral,code,long,pt,519,85,DeepSeek V3,139
+code-05,geral,code,long,pt,519,85,Mistral Nemo,124
+code-05,geral,code,long,pt,519,85,Grok 1,145
+code-05,geral,code,long,en,511,85,OpenAI o200k (GPT-4o/4.1/o-series),105
+code-05,geral,code,long,en,511,85,OpenAI cl100k (GPT-4/3.5),107
+code-05,geral,code,long,en,511,85,Grok 2,106
+code-05,geral,code,long,en,511,85,Llama 3.3,107
+code-05,geral,code,long,en,511,85,Gemma 3,109
+code-05,geral,code,long,en,511,85,Qwen 3,107
+code-05,geral,code,long,en,511,85,DeepSeek V3,106
+code-05,geral,code,long,en,511,85,Mistral Nemo,107
+code-05,geral,code,long,en,511,85,Grok 1,108
+code-06,geral,code,long,pt,483,83,OpenAI o200k (GPT-4o/4.1/o-series),114
+code-06,geral,code,long,pt,483,83,OpenAI cl100k (GPT-4/3.5),126
+code-06,geral,code,long,pt,483,83,Grok 2,126
+code-06,geral,code,long,pt,483,83,Llama 3.3,126
+code-06,geral,code,long,pt,483,83,Gemma 3,115
+code-06,geral,code,long,pt,483,83,Qwen 3,126
+code-06,geral,code,long,pt,483,83,DeepSeek V3,129
+code-06,geral,code,long,pt,483,83,Mistral Nemo,122
+code-06,geral,code,long,pt,483,83,Grok 1,130
+code-06,geral,code,long,en,491,86,OpenAI o200k (GPT-4o/4.1/o-series),106
+code-06,geral,code,long,en,491,86,OpenAI cl100k (GPT-4/3.5),106
+code-06,geral,code,long,en,491,86,Grok 2,104
+code-06,geral,code,long,en,491,86,Llama 3.3,106
+code-06,geral,code,long,en,491,86,Gemma 3,107
+code-06,geral,code,long,en,491,86,Qwen 3,106
+code-06,geral,code,long,en,491,86,DeepSeek V3,109
+code-06,geral,code,long,en,491,86,Mistral Nemo,108
+code-06,geral,code,long,en,491,86,Grok 1,106
+writing-07,geral,writing,short,pt,80,13,OpenAI o200k (GPT-4o/4.1/o-series),15
+writing-07,geral,writing,short,pt,80,13,OpenAI cl100k (GPT-4/3.5),20
+writing-07,geral,writing,short,pt,80,13,Grok 2,20
+writing-07,geral,writing,short,pt,80,13,Llama 3.3,20
+writing-07,geral,writing,short,pt,80,13,Gemma 3,16
+writing-07,geral,writing,short,pt,80,13,Qwen 3,20
+writing-07,geral,writing,short,pt,80,13,DeepSeek V3,19
+writing-07,geral,writing,short,pt,80,13,Mistral Nemo,18
+writing-07,geral,writing,short,pt,80,13,Grok 1,19
+writing-07,geral,writing,short,en,84,14,OpenAI o200k (GPT-4o/4.1/o-series),15
+writing-07,geral,writing,short,en,84,14,OpenAI cl100k (GPT-4/3.5),15
+writing-07,geral,writing,short,en,84,14,Grok 2,15
+writing-07,geral,writing,short,en,84,14,Llama 3.3,15
+writing-07,geral,writing,short,en,84,14,Gemma 3,15
+writing-07,geral,writing,short,en,84,14,Qwen 3,15
+writing-07,geral,writing,short,en,84,14,DeepSeek V3,15
+writing-07,geral,writing,short,en,84,14,Mistral Nemo,15
+writing-07,geral,writing,short,en,84,14,Grok 1,15
+writing-08,geral,writing,short,pt,47,8,OpenAI o200k (GPT-4o/4.1/o-series),13
+writing-08,geral,writing,short,pt,47,8,OpenAI cl100k (GPT-4/3.5),15
+writing-08,geral,writing,short,pt,47,8,Grok 2,14
+writing-08,geral,writing,short,pt,47,8,Llama 3.3,15
+writing-08,geral,writing,short,pt,47,8,Gemma 3,13
+writing-08,geral,writing,short,pt,47,8,Qwen 3,15
+writing-08,geral,writing,short,pt,47,8,DeepSeek V3,14
+writing-08,geral,writing,short,pt,47,8,Mistral Nemo,14
+writing-08,geral,writing,short,pt,47,8,Grok 1,13
+writing-08,geral,writing,short,en,45,8,OpenAI o200k (GPT-4o/4.1/o-series),9
+writing-08,geral,writing,short,en,45,8,OpenAI cl100k (GPT-4/3.5),10
+writing-08,geral,writing,short,en,45,8,Grok 2,9
+writing-08,geral,writing,short,en,45,8,Llama 3.3,10
+writing-08,geral,writing,short,en,45,8,Gemma 3,9
+writing-08,geral,writing,short,en,45,8,Qwen 3,10
+writing-08,geral,writing,short,en,45,8,DeepSeek V3,9
+writing-08,geral,writing,short,en,45,8,Mistral Nemo,9
+writing-08,geral,writing,short,en,45,8,Grok 1,9
+writing-09,geral,writing,medium,pt,256,43,OpenAI o200k (GPT-4o/4.1/o-series),55
+writing-09,geral,writing,medium,pt,256,43,OpenAI cl100k (GPT-4/3.5),67
+writing-09,geral,writing,medium,pt,256,43,Grok 2,64
+writing-09,geral,writing,medium,pt,256,43,Llama 3.3,67
+writing-09,geral,writing,medium,pt,256,43,Gemma 3,57
+writing-09,geral,writing,medium,pt,256,43,Qwen 3,67
+writing-09,geral,writing,medium,pt,256,43,DeepSeek V3,68
+writing-09,geral,writing,medium,pt,256,43,Mistral Nemo,62
+writing-09,geral,writing,medium,pt,256,43,Grok 1,73
+writing-09,geral,writing,medium,en,225,43,OpenAI o200k (GPT-4o/4.1/o-series),49
+writing-09,geral,writing,medium,en,225,43,OpenAI cl100k (GPT-4/3.5),50
+writing-09,geral,writing,medium,en,225,43,Grok 2,50
+writing-09,geral,writing,medium,en,225,43,Llama 3.3,50
+writing-09,geral,writing,medium,en,225,43,Gemma 3,51
+writing-09,geral,writing,medium,en,225,43,Qwen 3,50
+writing-09,geral,writing,medium,en,225,43,DeepSeek V3,50
+writing-09,geral,writing,medium,en,225,43,Mistral Nemo,50
+writing-09,geral,writing,medium,en,225,43,Grok 1,50
+writing-10,geral,writing,medium,pt,257,43,OpenAI o200k (GPT-4o/4.1/o-series),52
+writing-10,geral,writing,medium,pt,257,43,OpenAI cl100k (GPT-4/3.5),62
+writing-10,geral,writing,medium,pt,257,43,Grok 2,58
+writing-10,geral,writing,medium,pt,257,43,Llama 3.3,61
+writing-10,geral,writing,medium,pt,257,43,Gemma 3,51
+writing-10,geral,writing,medium,pt,257,43,Qwen 3,62
+writing-10,geral,writing,medium,pt,257,43,DeepSeek V3,61
+writing-10,geral,writing,medium,pt,257,43,Mistral Nemo,55
+writing-10,geral,writing,medium,pt,257,43,Grok 1,66
+writing-10,geral,writing,medium,en,241,41,OpenAI o200k (GPT-4o/4.1/o-series),46
+writing-10,geral,writing,medium,en,241,41,OpenAI cl100k (GPT-4/3.5),46
+writing-10,geral,writing,medium,en,241,41,Grok 2,46
+writing-10,geral,writing,medium,en,241,41,Llama 3.3,46
+writing-10,geral,writing,medium,en,241,41,Gemma 3,46
+writing-10,geral,writing,medium,en,241,41,Qwen 3,46
+writing-10,geral,writing,medium,en,241,41,DeepSeek V3,47
+writing-10,geral,writing,medium,en,241,41,Mistral Nemo,47
+writing-10,geral,writing,medium,en,241,41,Grok 1,46
+writing-11,geral,writing,long,pt,484,85,OpenAI o200k (GPT-4o/4.1/o-series),112
+writing-11,geral,writing,long,pt,484,85,OpenAI cl100k (GPT-4/3.5),133
+writing-11,geral,writing,long,pt,484,85,Grok 2,131
+writing-11,geral,writing,long,pt,484,85,Llama 3.3,133
+writing-11,geral,writing,long,pt,484,85,Gemma 3,121
+writing-11,geral,writing,long,pt,484,85,Qwen 3,137
+writing-11,geral,writing,long,pt,484,85,DeepSeek V3,131
+writing-11,geral,writing,long,pt,484,85,Mistral Nemo,129
+writing-11,geral,writing,long,pt,484,85,Grok 1,141
+writing-11,geral,writing,long,en,476,82,OpenAI o200k (GPT-4o/4.1/o-series),102
+writing-11,geral,writing,long,en,476,82,OpenAI cl100k (GPT-4/3.5),106
+writing-11,geral,writing,long,en,476,82,Grok 2,107
+writing-11,geral,writing,long,en,476,82,Llama 3.3,106
+writing-11,geral,writing,long,en,476,82,Gemma 3,108
+writing-11,geral,writing,long,en,476,82,Qwen 3,110
+writing-11,geral,writing,long,en,476,82,DeepSeek V3,105
+writing-11,geral,writing,long,en,476,82,Mistral Nemo,112
+writing-11,geral,writing,long,en,476,82,Grok 1,107
+analysis-12,geral,analysis,short,pt,55,8,OpenAI o200k (GPT-4o/4.1/o-series),11
+analysis-12,geral,analysis,short,pt,55,8,OpenAI cl100k (GPT-4/3.5),15
+analysis-12,geral,analysis,short,pt,55,8,Grok 2,14
+analysis-12,geral,analysis,short,pt,55,8,Llama 3.3,15
+analysis-12,geral,analysis,short,pt,55,8,Gemma 3,11
+analysis-12,geral,analysis,short,pt,55,8,Qwen 3,15
+analysis-12,geral,analysis,short,pt,55,8,DeepSeek V3,13
+analysis-12,geral,analysis,short,pt,55,8,Mistral Nemo,13
+analysis-12,geral,analysis,short,pt,55,8,Grok 1,17
+analysis-12,geral,analysis,short,en,57,10,OpenAI o200k (GPT-4o/4.1/o-series),13
+analysis-12,geral,analysis,short,en,57,10,OpenAI cl100k (GPT-4/3.5),13
+analysis-12,geral,analysis,short,en,57,10,Grok 2,12
+analysis-12,geral,analysis,short,en,57,10,Llama 3.3,13
+analysis-12,geral,analysis,short,en,57,10,Gemma 3,12
+analysis-12,geral,analysis,short,en,57,10,Qwen 3,13
+analysis-12,geral,analysis,short,en,57,10,DeepSeek V3,12
+analysis-12,geral,analysis,short,en,57,10,Mistral Nemo,13
+analysis-12,geral,analysis,short,en,57,10,Grok 1,12
+analysis-13,geral,analysis,short,pt,65,13,OpenAI o200k (GPT-4o/4.1/o-series),16
+analysis-13,geral,analysis,short,pt,65,13,OpenAI cl100k (GPT-4/3.5),19
+analysis-13,geral,analysis,short,pt,65,13,Grok 2,17
+analysis-13,geral,analysis,short,pt,65,13,Llama 3.3,19
+analysis-13,geral,analysis,short,pt,65,13,Gemma 3,15
+analysis-13,geral,analysis,short,pt,65,13,Qwen 3,17
+analysis-13,geral,analysis,short,pt,65,13,DeepSeek V3,17
+analysis-13,geral,analysis,short,pt,65,13,Mistral Nemo,15
+analysis-13,geral,analysis,short,pt,65,13,Grok 1,18
+analysis-13,geral,analysis,short,en,84,15,OpenAI o200k (GPT-4o/4.1/o-series),17
+analysis-13,geral,analysis,short,en,84,15,OpenAI cl100k (GPT-4/3.5),18
+analysis-13,geral,analysis,short,en,84,15,Grok 2,18
+analysis-13,geral,analysis,short,en,84,15,Llama 3.3,18
+analysis-13,geral,analysis,short,en,84,15,Gemma 3,19
+analysis-13,geral,analysis,short,en,84,15,Qwen 3,18
+analysis-13,geral,analysis,short,en,84,15,DeepSeek V3,18
+analysis-13,geral,analysis,short,en,84,15,Mistral Nemo,18
+analysis-13,geral,analysis,short,en,84,15,Grok 1,19
+analysis-14,geral,analysis,medium,pt,255,36,OpenAI o200k (GPT-4o/4.1/o-series),52
+analysis-14,geral,analysis,medium,pt,255,36,OpenAI cl100k (GPT-4/3.5),66
+analysis-14,geral,analysis,medium,pt,255,36,Grok 2,62
+analysis-14,geral,analysis,medium,pt,255,36,Llama 3.3,66
+analysis-14,geral,analysis,medium,pt,255,36,Gemma 3,56
+analysis-14,geral,analysis,medium,pt,255,36,Qwen 3,66
+analysis-14,geral,analysis,medium,pt,255,36,DeepSeek V3,67
+analysis-14,geral,analysis,medium,pt,255,36,Mistral Nemo,59
+analysis-14,geral,analysis,medium,pt,255,36,Grok 1,69
+analysis-14,geral,analysis,medium,en,238,38,OpenAI o200k (GPT-4o/4.1/o-series),43
+analysis-14,geral,analysis,medium,en,238,38,OpenAI cl100k (GPT-4/3.5),44
+analysis-14,geral,analysis,medium,en,238,38,Grok 2,43
+analysis-14,geral,analysis,medium,en,238,38,Llama 3.3,44
+analysis-14,geral,analysis,medium,en,238,38,Gemma 3,42
+analysis-14,geral,analysis,medium,en,238,38,Qwen 3,44
+analysis-14,geral,analysis,medium,en,238,38,DeepSeek V3,44
+analysis-14,geral,analysis,medium,en,238,38,Mistral Nemo,45
+analysis-14,geral,analysis,medium,en,238,38,Grok 1,42
+analysis-15,geral,analysis,medium,pt,209,33,OpenAI o200k (GPT-4o/4.1/o-series),41
+analysis-15,geral,analysis,medium,pt,209,33,OpenAI cl100k (GPT-4/3.5),50
+analysis-15,geral,analysis,medium,pt,209,33,Grok 2,47
+analysis-15,geral,analysis,medium,pt,209,33,Llama 3.3,50
+analysis-15,geral,analysis,medium,pt,209,33,Gemma 3,41
+analysis-15,geral,analysis,medium,pt,209,33,Qwen 3,50
+analysis-15,geral,analysis,medium,pt,209,33,DeepSeek V3,50
+analysis-15,geral,analysis,medium,pt,209,33,Mistral Nemo,47
+analysis-15,geral,analysis,medium,pt,209,33,Grok 1,52
+analysis-15,geral,analysis,medium,en,182,32,OpenAI o200k (GPT-4o/4.1/o-series),35
+analysis-15,geral,analysis,medium,en,182,32,OpenAI cl100k (GPT-4/3.5),35
+analysis-15,geral,analysis,medium,en,182,32,Grok 2,35
+analysis-15,geral,analysis,medium,en,182,32,Llama 3.3,35
+analysis-15,geral,analysis,medium,en,182,32,Gemma 3,34
+analysis-15,geral,analysis,medium,en,182,32,Qwen 3,35
+analysis-15,geral,analysis,medium,en,182,32,DeepSeek V3,35
+analysis-15,geral,analysis,medium,en,182,32,Mistral Nemo,35
+analysis-15,geral,analysis,medium,en,182,32,Grok 1,34
+analysis-16,geral,analysis,long,pt,541,80,OpenAI o200k (GPT-4o/4.1/o-series),104
+analysis-16,geral,analysis,long,pt,541,80,OpenAI cl100k (GPT-4/3.5),137
+analysis-16,geral,analysis,long,pt,541,80,Grok 2,131
+analysis-16,geral,analysis,long,pt,541,80,Llama 3.3,137
+analysis-16,geral,analysis,long,pt,541,80,Gemma 3,113
+analysis-16,geral,analysis,long,pt,541,80,Qwen 3,137
+analysis-16,geral,analysis,long,pt,541,80,DeepSeek V3,132
+analysis-16,geral,analysis,long,pt,541,80,Mistral Nemo,125
+analysis-16,geral,analysis,long,pt,541,80,Grok 1,142
+analysis-16,geral,analysis,long,en,541,77,OpenAI o200k (GPT-4o/4.1/o-series),96
+analysis-16,geral,analysis,long,en,541,77,OpenAI cl100k (GPT-4/3.5),97
+analysis-16,geral,analysis,long,en,541,77,Grok 2,97
+analysis-16,geral,analysis,long,en,541,77,Llama 3.3,97
+analysis-16,geral,analysis,long,en,541,77,Gemma 3,100
+analysis-16,geral,analysis,long,en,541,77,Qwen 3,99
+analysis-16,geral,analysis,long,en,541,77,DeepSeek V3,95
+analysis-16,geral,analysis,long,en,541,77,Mistral Nemo,98
+analysis-16,geral,analysis,long,en,541,77,Grok 1,100
+business-17,geral,business,short,pt,41,6,OpenAI o200k (GPT-4o/4.1/o-series),7
+business-17,geral,business,short,pt,41,6,OpenAI cl100k (GPT-4/3.5),11
+business-17,geral,business,short,pt,41,6,Grok 2,11
+business-17,geral,business,short,pt,41,6,Llama 3.3,11
+business-17,geral,business,short,pt,41,6,Gemma 3,7
+business-17,geral,business,short,pt,41,6,Qwen 3,11
+business-17,geral,business,short,pt,41,6,DeepSeek V3,11
+business-17,geral,business,short,pt,41,6,Mistral Nemo,11
+business-17,geral,business,short,pt,41,6,Grok 1,12
+business-17,geral,business,short,en,32,6,OpenAI o200k (GPT-4o/4.1/o-series),7
+business-17,geral,business,short,en,32,6,OpenAI cl100k (GPT-4/3.5),7
+business-17,geral,business,short,en,32,6,Grok 2,7
+business-17,geral,business,short,en,32,6,Llama 3.3,7
+business-17,geral,business,short,en,32,6,Gemma 3,7
+business-17,geral,business,short,en,32,6,Qwen 3,7
+business-17,geral,business,short,en,32,6,DeepSeek V3,7
+business-17,geral,business,short,en,32,6,Mistral Nemo,7
+business-17,geral,business,short,en,32,6,Grok 1,7
+business-18,geral,business,short,pt,63,11,OpenAI o200k (GPT-4o/4.1/o-series),13
+business-18,geral,business,short,pt,63,11,OpenAI cl100k (GPT-4/3.5),20
+business-18,geral,business,short,pt,63,11,Grok 2,19
+business-18,geral,business,short,pt,63,11,Llama 3.3,20
+business-18,geral,business,short,pt,63,11,Gemma 3,15
+business-18,geral,business,short,pt,63,11,Qwen 3,21
+business-18,geral,business,short,pt,63,11,DeepSeek V3,19
+business-18,geral,business,short,pt,63,11,Mistral Nemo,19
+business-18,geral,business,short,pt,63,11,Grok 1,20
+business-18,geral,business,short,en,56,9,OpenAI o200k (GPT-4o/4.1/o-series),12
+business-18,geral,business,short,en,56,9,OpenAI cl100k (GPT-4/3.5),12
+business-18,geral,business,short,en,56,9,Grok 2,13
+business-18,geral,business,short,en,56,9,Llama 3.3,12
+business-18,geral,business,short,en,56,9,Gemma 3,14
+business-18,geral,business,short,en,56,9,Qwen 3,13
+business-18,geral,business,short,en,56,9,DeepSeek V3,12
+business-18,geral,business,short,en,56,9,Mistral Nemo,13
+business-18,geral,business,short,en,56,9,Grok 1,14
+business-19,geral,business,medium,pt,208,35,OpenAI o200k (GPT-4o/4.1/o-series),44
+business-19,geral,business,medium,pt,208,35,OpenAI cl100k (GPT-4/3.5),61
+business-19,geral,business,medium,pt,208,35,Grok 2,55
+business-19,geral,business,medium,pt,208,35,Llama 3.3,60
+business-19,geral,business,medium,pt,208,35,Gemma 3,43
+business-19,geral,business,medium,pt,208,35,Qwen 3,60
+business-19,geral,business,medium,pt,208,35,DeepSeek V3,57
+business-19,geral,business,medium,pt,208,35,Mistral Nemo,50
+business-19,geral,business,medium,pt,208,35,Grok 1,63
+business-19,geral,business,medium,en,198,36,OpenAI o200k (GPT-4o/4.1/o-series),40
+business-19,geral,business,medium,en,198,36,OpenAI cl100k (GPT-4/3.5),41
+business-19,geral,business,medium,en,198,36,Grok 2,41
+business-19,geral,business,medium,en,198,36,Llama 3.3,41
+business-19,geral,business,medium,en,198,36,Gemma 3,43
+business-19,geral,business,medium,en,198,36,Qwen 3,41
+business-19,geral,business,medium,en,198,36,DeepSeek V3,41
+business-19,geral,business,medium,en,198,36,Mistral Nemo,43
+business-19,geral,business,medium,en,198,36,Grok 1,43
+business-20,geral,business,medium,pt,194,32,OpenAI o200k (GPT-4o/4.1/o-series),43
+business-20,geral,business,medium,pt,194,32,OpenAI cl100k (GPT-4/3.5),51
+business-20,geral,business,medium,pt,194,32,Grok 2,48
+business-20,geral,business,medium,pt,194,32,Llama 3.3,51
+business-20,geral,business,medium,pt,194,32,Gemma 3,43
+business-20,geral,business,medium,pt,194,32,Qwen 3,50
+business-20,geral,business,medium,pt,194,32,DeepSeek V3,50
+business-20,geral,business,medium,pt,194,32,Mistral Nemo,45
+business-20,geral,business,medium,pt,194,32,Grok 1,53
+business-20,geral,business,medium,en,191,32,OpenAI o200k (GPT-4o/4.1/o-series),38
+business-20,geral,business,medium,en,191,32,OpenAI cl100k (GPT-4/3.5),38
+business-20,geral,business,medium,en,191,32,Grok 2,39
+business-20,geral,business,medium,en,191,32,Llama 3.3,38
+business-20,geral,business,medium,en,191,32,Gemma 3,40
+business-20,geral,business,medium,en,191,32,Qwen 3,38
+business-20,geral,business,medium,en,191,32,DeepSeek V3,39
+business-20,geral,business,medium,en,191,32,Mistral Nemo,39
+business-20,geral,business,medium,en,191,32,Grok 1,38
+business-21,geral,business,long,pt,535,88,OpenAI o200k (GPT-4o/4.1/o-series),116
+business-21,geral,business,long,pt,535,88,OpenAI cl100k (GPT-4/3.5),139
+business-21,geral,business,long,pt,535,88,Grok 2,129
+business-21,geral,business,long,pt,535,88,Llama 3.3,138
+business-21,geral,business,long,pt,535,88,Gemma 3,119
+business-21,geral,business,long,pt,535,88,Qwen 3,136
+business-21,geral,business,long,pt,535,88,DeepSeek V3,143
+business-21,geral,business,long,pt,535,88,Mistral Nemo,129
+business-21,geral,business,long,pt,535,88,Grok 1,147
+business-21,geral,business,long,en,560,90,OpenAI o200k (GPT-4o/4.1/o-series),103
+business-21,geral,business,long,en,560,90,OpenAI cl100k (GPT-4/3.5),103
+business-21,geral,business,long,en,560,90,Grok 2,103
+business-21,geral,business,long,en,560,90,Llama 3.3,103
+business-21,geral,business,long,en,560,90,Gemma 3,105
+business-21,geral,business,long,en,560,90,Qwen 3,103
+business-21,geral,business,long,en,560,90,DeepSeek V3,103
+business-21,geral,business,long,en,560,90,Mistral Nemo,103
+business-21,geral,business,long,en,560,90,Grok 1,105
+education-22,geral,education,short,pt,54,11,OpenAI o200k (GPT-4o/4.1/o-series),13
+education-22,geral,education,short,pt,54,11,OpenAI cl100k (GPT-4/3.5),16
+education-22,geral,education,short,pt,54,11,Grok 2,15
+education-22,geral,education,short,pt,54,11,Llama 3.3,16
+education-22,geral,education,short,pt,54,11,Gemma 3,14
+education-22,geral,education,short,pt,54,11,Qwen 3,16
+education-22,geral,education,short,pt,54,11,DeepSeek V3,16
+education-22,geral,education,short,pt,54,11,Mistral Nemo,14
+education-22,geral,education,short,pt,54,11,Grok 1,16
+education-22,geral,education,short,en,53,11,OpenAI o200k (GPT-4o/4.1/o-series),12
+education-22,geral,education,short,en,53,11,OpenAI cl100k (GPT-4/3.5),13
+education-22,geral,education,short,en,53,11,Grok 2,12
+education-22,geral,education,short,en,53,11,Llama 3.3,13
+education-22,geral,education,short,en,53,11,Gemma 3,12
+education-22,geral,education,short,en,53,11,Qwen 3,13
+education-22,geral,education,short,en,53,11,DeepSeek V3,12
+education-22,geral,education,short,en,53,11,Mistral Nemo,13
+education-22,geral,education,short,en,53,11,Grok 1,12
+education-23,geral,education,short,pt,55,8,OpenAI o200k (GPT-4o/4.1/o-series),12
+education-23,geral,education,short,pt,55,8,OpenAI cl100k (GPT-4/3.5),15
+education-23,geral,education,short,pt,55,8,Grok 2,14
+education-23,geral,education,short,pt,55,8,Llama 3.3,15
+education-23,geral,education,short,pt,55,8,Gemma 3,12
+education-23,geral,education,short,pt,55,8,Qwen 3,15
+education-23,geral,education,short,pt,55,8,DeepSeek V3,12
+education-23,geral,education,short,pt,55,8,Mistral Nemo,11
+education-23,geral,education,short,pt,55,8,Grok 1,15
+education-23,geral,education,short,en,51,9,OpenAI o200k (GPT-4o/4.1/o-series),10
+education-23,geral,education,short,en,51,9,OpenAI cl100k (GPT-4/3.5),10
+education-23,geral,education,short,en,51,9,Grok 2,10
+education-23,geral,education,short,en,51,9,Llama 3.3,10
+education-23,geral,education,short,en,51,9,Gemma 3,10
+education-23,geral,education,short,en,51,9,Qwen 3,10
+education-23,geral,education,short,en,51,9,DeepSeek V3,10
+education-23,geral,education,short,en,51,9,Mistral Nemo,10
+education-23,geral,education,short,en,51,9,Grok 1,10
+education-24,geral,education,medium,pt,217,34,OpenAI o200k (GPT-4o/4.1/o-series),43
+education-24,geral,education,medium,pt,217,34,OpenAI cl100k (GPT-4/3.5),57
+education-24,geral,education,medium,pt,217,34,Grok 2,51
+education-24,geral,education,medium,pt,217,34,Llama 3.3,57
+education-24,geral,education,medium,pt,217,34,Gemma 3,44
+education-24,geral,education,medium,pt,217,34,Qwen 3,54
+education-24,geral,education,medium,pt,217,34,DeepSeek V3,51
+education-24,geral,education,medium,pt,217,34,Mistral Nemo,49
+education-24,geral,education,medium,pt,217,34,Grok 1,59
+education-24,geral,education,medium,en,193,31,OpenAI o200k (GPT-4o/4.1/o-series),38
+education-24,geral,education,medium,en,193,31,OpenAI cl100k (GPT-4/3.5),38
+education-24,geral,education,medium,en,193,31,Grok 2,38
+education-24,geral,education,medium,en,193,31,Llama 3.3,38
+education-24,geral,education,medium,en,193,31,Gemma 3,40
+education-24,geral,education,medium,en,193,31,Qwen 3,38
+education-24,geral,education,medium,en,193,31,DeepSeek V3,38
+education-24,geral,education,medium,en,193,31,Mistral Nemo,39
+education-24,geral,education,medium,en,193,31,Grok 1,40
+education-25,geral,education,medium,pt,138,22,OpenAI o200k (GPT-4o/4.1/o-series),35
+education-25,geral,education,medium,pt,138,22,OpenAI cl100k (GPT-4/3.5),41
+education-25,geral,education,medium,pt,138,22,Grok 2,39
+education-25,geral,education,medium,pt,138,22,Llama 3.3,41
+education-25,geral,education,medium,pt,138,22,Gemma 3,34
+education-25,geral,education,medium,pt,138,22,Qwen 3,40
+education-25,geral,education,medium,pt,138,22,DeepSeek V3,38
+education-25,geral,education,medium,pt,138,22,Mistral Nemo,36
+education-25,geral,education,medium,pt,138,22,Grok 1,43
+education-25,geral,education,medium,en,137,20,OpenAI o200k (GPT-4o/4.1/o-series),25
+education-25,geral,education,medium,en,137,20,OpenAI cl100k (GPT-4/3.5),25
+education-25,geral,education,medium,en,137,20,Grok 2,24
+education-25,geral,education,medium,en,137,20,Llama 3.3,25
+education-25,geral,education,medium,en,137,20,Gemma 3,26
+education-25,geral,education,medium,en,137,20,Qwen 3,25
+education-25,geral,education,medium,en,137,20,DeepSeek V3,24
+education-25,geral,education,medium,en,137,20,Mistral Nemo,24
+education-25,geral,education,medium,en,137,20,Grok 1,26
+education-26,geral,education,long,pt,488,86,OpenAI o200k (GPT-4o/4.1/o-series),105
+education-26,geral,education,long,pt,488,86,OpenAI cl100k (GPT-4/3.5),134
+education-26,geral,education,long,pt,488,86,Grok 2,123
+education-26,geral,education,long,pt,488,86,Llama 3.3,134
+education-26,geral,education,long,pt,488,86,Gemma 3,109
+education-26,geral,education,long,pt,488,86,Qwen 3,130
+education-26,geral,education,long,pt,488,86,DeepSeek V3,129
+education-26,geral,education,long,pt,488,86,Mistral Nemo,123
+education-26,geral,education,long,pt,488,86,Grok 1,144
+education-26,geral,education,long,en,476,85,OpenAI o200k (GPT-4o/4.1/o-series),95
+education-26,geral,education,long,en,476,85,OpenAI cl100k (GPT-4/3.5),97
+education-26,geral,education,long,en,476,85,Grok 2,97
+education-26,geral,education,long,en,476,85,Llama 3.3,97
+education-26,geral,education,long,en,476,85,Gemma 3,101
+education-26,geral,education,long,en,476,85,Qwen 3,97
+education-26,geral,education,long,en,476,85,DeepSeek V3,97
+education-26,geral,education,long,en,476,85,Mistral Nemo,97
+education-26,geral,education,long,en,476,85,Grok 1,101
+casual-27,geral,casual,short,pt,54,11,OpenAI o200k (GPT-4o/4.1/o-series),13
+casual-27,geral,casual,short,pt,54,11,OpenAI cl100k (GPT-4/3.5),17
+casual-27,geral,casual,short,pt,54,11,Grok 2,14
+casual-27,geral,casual,short,pt,54,11,Llama 3.3,16
+casual-27,geral,casual,short,pt,54,11,Gemma 3,13
+casual-27,geral,casual,short,pt,54,11,Qwen 3,16
+casual-27,geral,casual,short,pt,54,11,DeepSeek V3,15
+casual-27,geral,casual,short,pt,54,11,Mistral Nemo,15
+casual-27,geral,casual,short,pt,54,11,Grok 1,17
+casual-27,geral,casual,short,en,63,12,OpenAI o200k (GPT-4o/4.1/o-series),13
+casual-27,geral,casual,short,en,63,12,OpenAI cl100k (GPT-4/3.5),13
+casual-27,geral,casual,short,en,63,12,Grok 2,13
+casual-27,geral,casual,short,en,63,12,Llama 3.3,13
+casual-27,geral,casual,short,en,63,12,Gemma 3,13
+casual-27,geral,casual,short,en,63,12,Qwen 3,13
+casual-27,geral,casual,short,en,63,12,DeepSeek V3,13
+casual-27,geral,casual,short,en,63,12,Mistral Nemo,13
+casual-27,geral,casual,short,en,63,12,Grok 1,13
+casual-28,geral,casual,short,pt,67,12,OpenAI o200k (GPT-4o/4.1/o-series),13
+casual-28,geral,casual,short,pt,67,12,OpenAI cl100k (GPT-4/3.5),16
+casual-28,geral,casual,short,pt,67,12,Grok 2,15
+casual-28,geral,casual,short,pt,67,12,Llama 3.3,16
+casual-28,geral,casual,short,pt,67,12,Gemma 3,13
+casual-28,geral,casual,short,pt,67,12,Qwen 3,15
+casual-28,geral,casual,short,pt,67,12,DeepSeek V3,17
+casual-28,geral,casual,short,pt,67,12,Mistral Nemo,15
+casual-28,geral,casual,short,pt,67,12,Grok 1,17
+casual-28,geral,casual,short,en,64,10,OpenAI o200k (GPT-4o/4.1/o-series),11
+casual-28,geral,casual,short,en,64,10,OpenAI cl100k (GPT-4/3.5),11
+casual-28,geral,casual,short,en,64,10,Grok 2,11
+casual-28,geral,casual,short,en,64,10,Llama 3.3,11
+casual-28,geral,casual,short,en,64,10,Gemma 3,11
+casual-28,geral,casual,short,en,64,10,Qwen 3,11
+casual-28,geral,casual,short,en,64,10,DeepSeek V3,11
+casual-28,geral,casual,short,en,64,10,Mistral Nemo,11
+casual-28,geral,casual,short,en,64,10,Grok 1,11
+casual-29,geral,casual,medium,pt,222,38,OpenAI o200k (GPT-4o/4.1/o-series),48
+casual-29,geral,casual,medium,pt,222,38,OpenAI cl100k (GPT-4/3.5),64
+casual-29,geral,casual,medium,pt,222,38,Grok 2,56
+casual-29,geral,casual,medium,pt,222,38,Llama 3.3,64
+casual-29,geral,casual,medium,pt,222,38,Gemma 3,53
+casual-29,geral,casual,medium,pt,222,38,Qwen 3,64
+casual-29,geral,casual,medium,pt,222,38,DeepSeek V3,61
+casual-29,geral,casual,medium,pt,222,38,Mistral Nemo,56
+casual-29,geral,casual,medium,pt,222,38,Grok 1,61
+casual-29,geral,casual,medium,en,243,38,OpenAI o200k (GPT-4o/4.1/o-series),47
+casual-29,geral,casual,medium,en,243,38,OpenAI cl100k (GPT-4/3.5),49
+casual-29,geral,casual,medium,en,243,38,Grok 2,49
+casual-29,geral,casual,medium,en,243,38,Llama 3.3,49
+casual-29,geral,casual,medium,en,243,38,Gemma 3,52
+casual-29,geral,casual,medium,en,243,38,Qwen 3,49
+casual-29,geral,casual,medium,en,243,38,DeepSeek V3,50
+casual-29,geral,casual,medium,en,243,38,Mistral Nemo,51
+casual-29,geral,casual,medium,en,243,38,Grok 1,52
+casual-30,geral,casual,medium,pt,165,31,OpenAI o200k (GPT-4o/4.1/o-series),35
+casual-30,geral,casual,medium,pt,165,31,OpenAI cl100k (GPT-4/3.5),45
+casual-30,geral,casual,medium,pt,165,31,Grok 2,41
+casual-30,geral,casual,medium,pt,165,31,Llama 3.3,45
+casual-30,geral,casual,medium,pt,165,31,Gemma 3,37
+casual-30,geral,casual,medium,pt,165,31,Qwen 3,44
+casual-30,geral,casual,medium,pt,165,31,DeepSeek V3,46
+casual-30,geral,casual,medium,pt,165,31,Mistral Nemo,40
+casual-30,geral,casual,medium,pt,165,31,Grok 1,48
+casual-30,geral,casual,medium,en,138,27,OpenAI o200k (GPT-4o/4.1/o-series),32
+casual-30,geral,casual,medium,en,138,27,OpenAI cl100k (GPT-4/3.5),35
+casual-30,geral,casual,medium,en,138,27,Grok 2,33
+casual-30,geral,casual,medium,en,138,27,Llama 3.3,35
+casual-30,geral,casual,medium,en,138,27,Gemma 3,36
+casual-30,geral,casual,medium,en,138,27,Qwen 3,35
+casual-30,geral,casual,medium,en,138,27,DeepSeek V3,34
+casual-30,geral,casual,medium,en,138,27,Mistral Nemo,34
+casual-30,geral,casual,medium,en,138,27,Grok 1,36
+casual-31,geral,casual,long,pt,471,80,OpenAI o200k (GPT-4o/4.1/o-series),100
+casual-31,geral,casual,long,pt,471,80,OpenAI cl100k (GPT-4/3.5),123
+casual-31,geral,casual,long,pt,471,80,Grok 2,115
+casual-31,geral,casual,long,pt,471,80,Llama 3.3,123
+casual-31,geral,casual,long,pt,471,80,Gemma 3,108
+casual-31,geral,casual,long,pt,471,80,Qwen 3,123
+casual-31,geral,casual,long,pt,471,80,DeepSeek V3,122
+casual-31,geral,casual,long,pt,471,80,Mistral Nemo,114
+casual-31,geral,casual,long,pt,471,80,Grok 1,136
+casual-31,geral,casual,long,en,429,81,OpenAI o200k (GPT-4o/4.1/o-series),96
+casual-31,geral,casual,long,en,429,81,OpenAI cl100k (GPT-4/3.5),101
+casual-31,geral,casual,long,en,429,81,Grok 2,102
+casual-31,geral,casual,long,en,429,81,Llama 3.3,101
+casual-31,geral,casual,long,en,429,81,Gemma 3,110
+casual-31,geral,casual,long,en,429,81,Qwen 3,102
+casual-31,geral,casual,long,en,429,81,DeepSeek V3,101
+casual-31,geral,casual,long,en,429,81,Mistral Nemo,104
+casual-31,geral,casual,long,en,429,81,Grok 1,110
+psi_clinico-01,psicologia,psi_clinico,short,pt,99,16,OpenAI o200k (GPT-4o/4.1/o-series),23
+psi_clinico-01,psicologia,psi_clinico,short,pt,99,16,OpenAI cl100k (GPT-4/3.5),29
+psi_clinico-01,psicologia,psi_clinico,short,pt,99,16,Grok 2,28
+psi_clinico-01,psicologia,psi_clinico,short,pt,99,16,Llama 3.3,29
+psi_clinico-01,psicologia,psi_clinico,short,pt,99,16,Gemma 3,25
+psi_clinico-01,psicologia,psi_clinico,short,pt,99,16,Qwen 3,29
+psi_clinico-01,psicologia,psi_clinico,short,pt,99,16,DeepSeek V3,28
+psi_clinico-01,psicologia,psi_clinico,short,pt,99,16,Mistral Nemo,27
+psi_clinico-01,psicologia,psi_clinico,short,pt,99,16,Grok 1,30
+psi_clinico-01,psicologia,psi_clinico,short,en,125,20,OpenAI o200k (GPT-4o/4.1/o-series),24
+psi_clinico-01,psicologia,psi_clinico,short,en,125,20,OpenAI cl100k (GPT-4/3.5),24
+psi_clinico-01,psicologia,psi_clinico,short,en,125,20,Grok 2,23
+psi_clinico-01,psicologia,psi_clinico,short,en,125,20,Llama 3.3,24
+psi_clinico-01,psicologia,psi_clinico,short,en,125,20,Gemma 3,23
+psi_clinico-01,psicologia,psi_clinico,short,en,125,20,Qwen 3,24
+psi_clinico-01,psicologia,psi_clinico,short,en,125,20,DeepSeek V3,23
+psi_clinico-01,psicologia,psi_clinico,short,en,125,20,Mistral Nemo,24
+psi_clinico-01,psicologia,psi_clinico,short,en,125,20,Grok 1,23
+psi_clinico-02,psicologia,psi_clinico,short,pt,109,13,OpenAI o200k (GPT-4o/4.1/o-series),22
+psi_clinico-02,psicologia,psi_clinico,short,pt,109,13,OpenAI cl100k (GPT-4/3.5),27
+psi_clinico-02,psicologia,psi_clinico,short,pt,109,13,Grok 2,26
+psi_clinico-02,psicologia,psi_clinico,short,pt,109,13,Llama 3.3,27
+psi_clinico-02,psicologia,psi_clinico,short,pt,109,13,Gemma 3,24
+psi_clinico-02,psicologia,psi_clinico,short,pt,109,13,Qwen 3,27
+psi_clinico-02,psicologia,psi_clinico,short,pt,109,13,DeepSeek V3,24
+psi_clinico-02,psicologia,psi_clinico,short,pt,109,13,Mistral Nemo,24
+psi_clinico-02,psicologia,psi_clinico,short,pt,109,13,Grok 1,30
+psi_clinico-02,psicologia,psi_clinico,short,en,95,11,OpenAI o200k (GPT-4o/4.1/o-series),12
+psi_clinico-02,psicologia,psi_clinico,short,en,95,11,OpenAI cl100k (GPT-4/3.5),12
+psi_clinico-02,psicologia,psi_clinico,short,en,95,11,Grok 2,12
+psi_clinico-02,psicologia,psi_clinico,short,en,95,11,Llama 3.3,12
+psi_clinico-02,psicologia,psi_clinico,short,en,95,11,Gemma 3,12
+psi_clinico-02,psicologia,psi_clinico,short,en,95,11,Qwen 3,12
+psi_clinico-02,psicologia,psi_clinico,short,en,95,11,DeepSeek V3,12
+psi_clinico-02,psicologia,psi_clinico,short,en,95,11,Mistral Nemo,12
+psi_clinico-02,psicologia,psi_clinico,short,en,95,11,Grok 1,12
+psi_clinico-03,psicologia,psi_clinico,medium,pt,236,33,OpenAI o200k (GPT-4o/4.1/o-series),48
+psi_clinico-03,psicologia,psi_clinico,medium,pt,236,33,OpenAI cl100k (GPT-4/3.5),60
+psi_clinico-03,psicologia,psi_clinico,medium,pt,236,33,Grok 2,56
+psi_clinico-03,psicologia,psi_clinico,medium,pt,236,33,Llama 3.3,60
+psi_clinico-03,psicologia,psi_clinico,medium,pt,236,33,Gemma 3,50
+psi_clinico-03,psicologia,psi_clinico,medium,pt,236,33,Qwen 3,59
+psi_clinico-03,psicologia,psi_clinico,medium,pt,236,33,DeepSeek V3,57
+psi_clinico-03,psicologia,psi_clinico,medium,pt,236,33,Mistral Nemo,54
+psi_clinico-03,psicologia,psi_clinico,medium,pt,236,33,Grok 1,61
+psi_clinico-03,psicologia,psi_clinico,medium,en,209,28,OpenAI o200k (GPT-4o/4.1/o-series),36
+psi_clinico-03,psicologia,psi_clinico,medium,en,209,28,OpenAI cl100k (GPT-4/3.5),36
+psi_clinico-03,psicologia,psi_clinico,medium,en,209,28,Grok 2,36
+psi_clinico-03,psicologia,psi_clinico,medium,en,209,28,Llama 3.3,36
+psi_clinico-03,psicologia,psi_clinico,medium,en,209,28,Gemma 3,36
+psi_clinico-03,psicologia,psi_clinico,medium,en,209,28,Qwen 3,36
+psi_clinico-03,psicologia,psi_clinico,medium,en,209,28,DeepSeek V3,36
+psi_clinico-03,psicologia,psi_clinico,medium,en,209,28,Mistral Nemo,37
+psi_clinico-03,psicologia,psi_clinico,medium,en,209,28,Grok 1,35
+psi_clinico-04,psicologia,psi_clinico,medium,pt,238,36,OpenAI o200k (GPT-4o/4.1/o-series),53
+psi_clinico-04,psicologia,psi_clinico,medium,pt,238,36,OpenAI cl100k (GPT-4/3.5),67
+psi_clinico-04,psicologia,psi_clinico,medium,pt,238,36,Grok 2,65
+psi_clinico-04,psicologia,psi_clinico,medium,pt,238,36,Llama 3.3,67
+psi_clinico-04,psicologia,psi_clinico,medium,pt,238,36,Gemma 3,51
+psi_clinico-04,psicologia,psi_clinico,medium,pt,238,36,Qwen 3,67
+psi_clinico-04,psicologia,psi_clinico,medium,pt,238,36,DeepSeek V3,63
+psi_clinico-04,psicologia,psi_clinico,medium,pt,238,36,Mistral Nemo,59
+psi_clinico-04,psicologia,psi_clinico,medium,pt,238,36,Grok 1,69
+psi_clinico-04,psicologia,psi_clinico,medium,en,216,29,OpenAI o200k (GPT-4o/4.1/o-series),37
+psi_clinico-04,psicologia,psi_clinico,medium,en,216,29,OpenAI cl100k (GPT-4/3.5),37
+psi_clinico-04,psicologia,psi_clinico,medium,en,216,29,Grok 2,37
+psi_clinico-04,psicologia,psi_clinico,medium,en,216,29,Llama 3.3,37
+psi_clinico-04,psicologia,psi_clinico,medium,en,216,29,Gemma 3,36
+psi_clinico-04,psicologia,psi_clinico,medium,en,216,29,Qwen 3,37
+psi_clinico-04,psicologia,psi_clinico,medium,en,216,29,DeepSeek V3,35
+psi_clinico-04,psicologia,psi_clinico,medium,en,216,29,Mistral Nemo,37
+psi_clinico-04,psicologia,psi_clinico,medium,en,216,29,Grok 1,36
+psi_clinico-05,psicologia,psi_clinico,long,pt,1486,219,OpenAI o200k (GPT-4o/4.1/o-series),318
+psi_clinico-05,psicologia,psi_clinico,long,pt,1486,219,OpenAI cl100k (GPT-4/3.5),413
+psi_clinico-05,psicologia,psi_clinico,long,pt,1486,219,Grok 2,388
+psi_clinico-05,psicologia,psi_clinico,long,pt,1486,219,Llama 3.3,411
+psi_clinico-05,psicologia,psi_clinico,long,pt,1486,219,Gemma 3,338
+psi_clinico-05,psicologia,psi_clinico,long,pt,1486,219,Qwen 3,408
+psi_clinico-05,psicologia,psi_clinico,long,pt,1486,219,DeepSeek V3,407
+psi_clinico-05,psicologia,psi_clinico,long,pt,1486,219,Mistral Nemo,369
+psi_clinico-05,psicologia,psi_clinico,long,pt,1486,219,Grok 1,435
+psi_clinico-05,psicologia,psi_clinico,long,en,1521,236,OpenAI o200k (GPT-4o/4.1/o-series),280
+psi_clinico-05,psicologia,psi_clinico,long,en,1521,236,OpenAI cl100k (GPT-4/3.5),283
+psi_clinico-05,psicologia,psi_clinico,long,en,1521,236,Grok 2,284
+psi_clinico-05,psicologia,psi_clinico,long,en,1521,236,Llama 3.3,283
+psi_clinico-05,psicologia,psi_clinico,long,en,1521,236,Gemma 3,292
+psi_clinico-05,psicologia,psi_clinico,long,en,1521,236,Qwen 3,285
+psi_clinico-05,psicologia,psi_clinico,long,en,1521,236,DeepSeek V3,282
+psi_clinico-05,psicologia,psi_clinico,long,en,1521,236,Mistral Nemo,287
+psi_clinico-05,psicologia,psi_clinico,long,en,1521,236,Grok 1,289
+psi_clinico-06,psicologia,psi_clinico,long,pt,1282,202,OpenAI o200k (GPT-4o/4.1/o-series),285
+psi_clinico-06,psicologia,psi_clinico,long,pt,1282,202,OpenAI cl100k (GPT-4/3.5),362
+psi_clinico-06,psicologia,psi_clinico,long,pt,1282,202,Grok 2,341
+psi_clinico-06,psicologia,psi_clinico,long,pt,1282,202,Llama 3.3,362
+psi_clinico-06,psicologia,psi_clinico,long,pt,1282,202,Gemma 3,308
+psi_clinico-06,psicologia,psi_clinico,long,pt,1282,202,Qwen 3,358
+psi_clinico-06,psicologia,psi_clinico,long,pt,1282,202,DeepSeek V3,358
+psi_clinico-06,psicologia,psi_clinico,long,pt,1282,202,Mistral Nemo,323
+psi_clinico-06,psicologia,psi_clinico,long,pt,1282,202,Grok 1,386
+psi_clinico-06,psicologia,psi_clinico,long,en,1276,216,OpenAI o200k (GPT-4o/4.1/o-series),264
+psi_clinico-06,psicologia,psi_clinico,long,en,1276,216,OpenAI cl100k (GPT-4/3.5),265
+psi_clinico-06,psicologia,psi_clinico,long,en,1276,216,Grok 2,265
+psi_clinico-06,psicologia,psi_clinico,long,en,1276,216,Llama 3.3,265
+psi_clinico-06,psicologia,psi_clinico,long,en,1276,216,Gemma 3,273
+psi_clinico-06,psicologia,psi_clinico,long,en,1276,216,Qwen 3,266
+psi_clinico-06,psicologia,psi_clinico,long,en,1276,216,DeepSeek V3,264
+psi_clinico-06,psicologia,psi_clinico,long,en,1276,216,Mistral Nemo,269
+psi_clinico-06,psicologia,psi_clinico,long,en,1276,216,Grok 1,272
+psi_pesquisa-07,psicologia,psi_pesquisa,short,pt,102,14,OpenAI o200k (GPT-4o/4.1/o-series),20
+psi_pesquisa-07,psicologia,psi_pesquisa,short,pt,102,14,OpenAI cl100k (GPT-4/3.5),28
+psi_pesquisa-07,psicologia,psi_pesquisa,short,pt,102,14,Grok 2,25
+psi_pesquisa-07,psicologia,psi_pesquisa,short,pt,102,14,Llama 3.3,28
+psi_pesquisa-07,psicologia,psi_pesquisa,short,pt,102,14,Gemma 3,23
+psi_pesquisa-07,psicologia,psi_pesquisa,short,pt,102,14,Qwen 3,24
+psi_pesquisa-07,psicologia,psi_pesquisa,short,pt,102,14,DeepSeek V3,25
+psi_pesquisa-07,psicologia,psi_pesquisa,short,pt,102,14,Mistral Nemo,23
+psi_pesquisa-07,psicologia,psi_pesquisa,short,pt,102,14,Grok 1,27
+psi_pesquisa-07,psicologia,psi_pesquisa,short,en,101,12,OpenAI o200k (GPT-4o/4.1/o-series),14
+psi_pesquisa-07,psicologia,psi_pesquisa,short,en,101,12,OpenAI cl100k (GPT-4/3.5),15
+psi_pesquisa-07,psicologia,psi_pesquisa,short,en,101,12,Grok 2,14
+psi_pesquisa-07,psicologia,psi_pesquisa,short,en,101,12,Llama 3.3,15
+psi_pesquisa-07,psicologia,psi_pesquisa,short,en,101,12,Gemma 3,14
+psi_pesquisa-07,psicologia,psi_pesquisa,short,en,101,12,Qwen 3,15
+psi_pesquisa-07,psicologia,psi_pesquisa,short,en,101,12,DeepSeek V3,14
+psi_pesquisa-07,psicologia,psi_pesquisa,short,en,101,12,Mistral Nemo,15
+psi_pesquisa-07,psicologia,psi_pesquisa,short,en,101,12,Grok 1,13
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,pt,250,32,OpenAI o200k (GPT-4o/4.1/o-series),45
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,pt,250,32,OpenAI cl100k (GPT-4/3.5),56
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,pt,250,32,Grok 2,56
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,pt,250,32,Llama 3.3,56
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,pt,250,32,Gemma 3,46
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,pt,250,32,Qwen 3,55
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,pt,250,32,DeepSeek V3,53
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,pt,250,32,Mistral Nemo,48
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,pt,250,32,Grok 1,61
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,en,228,30,OpenAI o200k (GPT-4o/4.1/o-series),39
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,en,228,30,OpenAI cl100k (GPT-4/3.5),39
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,en,228,30,Grok 2,39
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,en,228,30,Llama 3.3,39
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,en,228,30,Gemma 3,38
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,en,228,30,Qwen 3,39
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,en,228,30,DeepSeek V3,39
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,en,228,30,Mistral Nemo,39
+psi_pesquisa-08,psicologia,psi_pesquisa,medium,en,228,30,Grok 1,37
+psi_pesquisa-09,psicologia,psi_pesquisa,long,pt,846,135,OpenAI o200k (GPT-4o/4.1/o-series),189
+psi_pesquisa-09,psicologia,psi_pesquisa,long,pt,846,135,OpenAI cl100k (GPT-4/3.5),236
+psi_pesquisa-09,psicologia,psi_pesquisa,long,pt,846,135,Grok 2,225
+psi_pesquisa-09,psicologia,psi_pesquisa,long,pt,846,135,Llama 3.3,236
+psi_pesquisa-09,psicologia,psi_pesquisa,long,pt,846,135,Gemma 3,203
+psi_pesquisa-09,psicologia,psi_pesquisa,long,pt,846,135,Qwen 3,233
+psi_pesquisa-09,psicologia,psi_pesquisa,long,pt,846,135,DeepSeek V3,223
+psi_pesquisa-09,psicologia,psi_pesquisa,long,pt,846,135,Mistral Nemo,208
+psi_pesquisa-09,psicologia,psi_pesquisa,long,pt,846,135,Grok 1,252
+psi_pesquisa-09,psicologia,psi_pesquisa,long,en,828,137,OpenAI o200k (GPT-4o/4.1/o-series),173
+psi_pesquisa-09,psicologia,psi_pesquisa,long,en,828,137,OpenAI cl100k (GPT-4/3.5),177
+psi_pesquisa-09,psicologia,psi_pesquisa,long,en,828,137,Grok 2,174
+psi_pesquisa-09,psicologia,psi_pesquisa,long,en,828,137,Llama 3.3,177
+psi_pesquisa-09,psicologia,psi_pesquisa,long,en,828,137,Gemma 3,182
+psi_pesquisa-09,psicologia,psi_pesquisa,long,en,828,137,Qwen 3,177
+psi_pesquisa-09,psicologia,psi_pesquisa,long,en,828,137,DeepSeek V3,175
+psi_pesquisa-09,psicologia,psi_pesquisa,long,en,828,137,Mistral Nemo,183
+psi_pesquisa-09,psicologia,psi_pesquisa,long,en,828,137,Grok 1,181
+psi_pesquisa-10,psicologia,psi_pesquisa,long,pt,508,79,OpenAI o200k (GPT-4o/4.1/o-series),116
+psi_pesquisa-10,psicologia,psi_pesquisa,long,pt,508,79,OpenAI cl100k (GPT-4/3.5),139
+psi_pesquisa-10,psicologia,psi_pesquisa,long,pt,508,79,Grok 2,134
+psi_pesquisa-10,psicologia,psi_pesquisa,long,pt,508,79,Llama 3.3,139
+psi_pesquisa-10,psicologia,psi_pesquisa,long,pt,508,79,Gemma 3,119
+psi_pesquisa-10,psicologia,psi_pesquisa,long,pt,508,79,Qwen 3,139
+psi_pesquisa-10,psicologia,psi_pesquisa,long,pt,508,79,DeepSeek V3,136
+psi_pesquisa-10,psicologia,psi_pesquisa,long,pt,508,79,Mistral Nemo,130
+psi_pesquisa-10,psicologia,psi_pesquisa,long,pt,508,79,Grok 1,143
+psi_pesquisa-10,psicologia,psi_pesquisa,long,en,502,74,OpenAI o200k (GPT-4o/4.1/o-series),95
+psi_pesquisa-10,psicologia,psi_pesquisa,long,en,502,74,OpenAI cl100k (GPT-4/3.5),95
+psi_pesquisa-10,psicologia,psi_pesquisa,long,en,502,74,Grok 2,95
+psi_pesquisa-10,psicologia,psi_pesquisa,long,en,502,74,Llama 3.3,95
+psi_pesquisa-10,psicologia,psi_pesquisa,long,en,502,74,Gemma 3,98
+psi_pesquisa-10,psicologia,psi_pesquisa,long,en,502,74,Qwen 3,95
+psi_pesquisa-10,psicologia,psi_pesquisa,long,en,502,74,DeepSeek V3,95
+psi_pesquisa-10,psicologia,psi_pesquisa,long,en,502,74,Mistral Nemo,96
+psi_pesquisa-10,psicologia,psi_pesquisa,long,en,502,74,Grok 1,99
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,pt,1141,170,OpenAI o200k (GPT-4o/4.1/o-series),234
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,pt,1141,170,OpenAI cl100k (GPT-4/3.5),287
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,pt,1141,170,Grok 2,276
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,pt,1141,170,Llama 3.3,287
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,pt,1141,170,Gemma 3,247
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,pt,1141,170,Qwen 3,285
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,pt,1141,170,DeepSeek V3,269
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,pt,1141,170,Mistral Nemo,260
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,pt,1141,170,Grok 1,291
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,en,1108,175,OpenAI o200k (GPT-4o/4.1/o-series),206
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,en,1108,175,OpenAI cl100k (GPT-4/3.5),207
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,en,1108,175,Grok 2,205
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,en,1108,175,Llama 3.3,207
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,en,1108,175,Gemma 3,205
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,en,1108,175,Qwen 3,207
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,en,1108,175,DeepSeek V3,207
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,en,1108,175,Mistral Nemo,210
+scielo-S1414-98932019000700313,psicologia,psi_cientifico,abstract,en,1108,175,Grok 1,205
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,pt,1245,192,OpenAI o200k (GPT-4o/4.1/o-series),237
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,pt,1245,192,OpenAI cl100k (GPT-4/3.5),313
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,pt,1245,192,Grok 2,302
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,pt,1245,192,Llama 3.3,313
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,pt,1245,192,Gemma 3,244
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,pt,1245,192,Qwen 3,305
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,pt,1245,192,DeepSeek V3,287
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,pt,1245,192,Mistral Nemo,270
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,pt,1245,192,Grok 1,327
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,en,1050,155,OpenAI o200k (GPT-4o/4.1/o-series),172
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,en,1050,155,OpenAI cl100k (GPT-4/3.5),172
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,en,1050,155,Grok 2,173
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,en,1050,155,Llama 3.3,172
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,en,1050,155,Gemma 3,173
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,en,1050,155,Qwen 3,173
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,en,1050,155,DeepSeek V3,172
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,en,1050,155,Mistral Nemo,174
+scielo-S1414-98932021000500900,psicologia,psi_cientifico,abstract,en,1050,155,Grok 1,173
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,pt,1319,189,OpenAI o200k (GPT-4o/4.1/o-series),292
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,pt,1319,189,OpenAI cl100k (GPT-4/3.5),362
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,pt,1319,189,Grok 2,341
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,pt,1319,189,Llama 3.3,361
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,pt,1319,189,Gemma 3,304
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,pt,1319,189,Qwen 3,355
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,pt,1319,189,DeepSeek V3,332
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,pt,1319,189,Mistral Nemo,318
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,pt,1319,189,Grok 1,377
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,en,1261,179,OpenAI o200k (GPT-4o/4.1/o-series),230
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,en,1261,179,OpenAI cl100k (GPT-4/3.5),230
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,en,1261,179,Grok 2,229
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,en,1261,179,Llama 3.3,230
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,en,1261,179,Gemma 3,230
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,en,1261,179,Qwen 3,232
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,en,1261,179,DeepSeek V3,227
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,en,1261,179,Mistral Nemo,234
+scielo-S1414-98932022000100200,psicologia,psi_cientifico,abstract,en,1261,179,Grok 1,229
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,pt,1566,225,OpenAI o200k (GPT-4o/4.1/o-series),328
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,pt,1566,225,OpenAI cl100k (GPT-4/3.5),411
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,pt,1566,225,Grok 2,392
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,pt,1566,225,Llama 3.3,411
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,pt,1566,225,Gemma 3,339
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,pt,1566,225,Qwen 3,411
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,pt,1566,225,DeepSeek V3,378
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,pt,1566,225,Mistral Nemo,364
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,pt,1566,225,Grok 1,418
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,en,1541,236,OpenAI o200k (GPT-4o/4.1/o-series),272
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,en,1541,236,OpenAI cl100k (GPT-4/3.5),275
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,en,1541,236,Grok 2,273
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,en,1541,236,Llama 3.3,275
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,en,1541,236,Gemma 3,272
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,en,1541,236,Qwen 3,277
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,en,1541,236,DeepSeek V3,274
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,en,1541,236,Mistral Nemo,276
+scielo-S1414-98932022000100201,psicologia,psi_cientifico,abstract,en,1541,236,Grok 1,271
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,pt,1544,216,OpenAI o200k (GPT-4o/4.1/o-series),314
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,pt,1544,216,OpenAI cl100k (GPT-4/3.5),376
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,pt,1544,216,Grok 2,358
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,pt,1544,216,Llama 3.3,376
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,pt,1544,216,Gemma 3,315
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,pt,1544,216,Qwen 3,371
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,pt,1544,216,DeepSeek V3,354
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,pt,1544,216,Mistral Nemo,327
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,pt,1544,216,Grok 1,386
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,en,1512,209,OpenAI o200k (GPT-4o/4.1/o-series),262
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,en,1512,209,OpenAI cl100k (GPT-4/3.5),263
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,en,1512,209,Grok 2,264
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,en,1512,209,Llama 3.3,263
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,en,1512,209,Gemma 3,269
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,en,1512,209,Qwen 3,265
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,en,1512,209,DeepSeek V3,263
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,en,1512,209,Mistral Nemo,268
+scielo-S1414-98932022000100202,psicologia,psi_cientifico,abstract,en,1512,209,Grok 1,265
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,pt,997,147,OpenAI o200k (GPT-4o/4.1/o-series),204
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,pt,997,147,OpenAI cl100k (GPT-4/3.5),254
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,pt,997,147,Grok 2,237
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,pt,997,147,Llama 3.3,254
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,pt,997,147,Gemma 3,210
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,pt,997,147,Qwen 3,249
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,pt,997,147,DeepSeek V3,228
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,pt,997,147,Mistral Nemo,224
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,pt,997,147,Grok 1,269
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,en,960,139,OpenAI o200k (GPT-4o/4.1/o-series),176
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,en,960,139,OpenAI cl100k (GPT-4/3.5),181
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,en,960,139,Grok 2,179
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,en,960,139,Llama 3.3,181
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,en,960,139,Gemma 3,180
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,en,960,139,Qwen 3,183
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,en,960,139,DeepSeek V3,177
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,en,960,139,Mistral Nemo,180
+scielo-S0102-37722008000400003,psicologia,psi_cientifico,abstract,en,960,139,Grok 1,177
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,pt,873,113,OpenAI o200k (GPT-4o/4.1/o-series),190
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,pt,873,113,OpenAI cl100k (GPT-4/3.5),226
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,pt,873,113,Grok 2,209
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,pt,873,113,Llama 3.3,225
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,pt,873,113,Gemma 3,184
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,pt,873,113,Qwen 3,218
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,pt,873,113,DeepSeek V3,201
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,pt,873,113,Mistral Nemo,195
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,pt,873,113,Grok 1,228
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,en,829,113,OpenAI o200k (GPT-4o/4.1/o-series),159
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,en,829,113,OpenAI cl100k (GPT-4/3.5),157
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,en,829,113,Grok 2,153
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,en,829,113,Llama 3.3,157
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,en,829,113,Gemma 3,155
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,en,829,113,Qwen 3,157
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,en,829,113,DeepSeek V3,155
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,en,829,113,Mistral Nemo,155
+scielo-S0102-37722022000100302,psicologia,psi_cientifico,abstract,en,829,113,Grok 1,154
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,pt,825,119,OpenAI o200k (GPT-4o/4.1/o-series),179
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,pt,825,119,OpenAI cl100k (GPT-4/3.5),224
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,pt,825,119,Grok 2,232
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,pt,825,119,Llama 3.3,224
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,pt,825,119,Gemma 3,190
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,pt,825,119,Qwen 3,230
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,pt,825,119,DeepSeek V3,220
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,pt,825,119,Mistral Nemo,208
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,pt,825,119,Grok 1,239
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,en,733,106,OpenAI o200k (GPT-4o/4.1/o-series),136
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,en,733,106,OpenAI cl100k (GPT-4/3.5),137
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,en,733,106,Grok 2,140
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,en,733,106,Llama 3.3,137
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,en,733,106,Gemma 3,139
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,en,733,106,Qwen 3,144
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,en,733,106,DeepSeek V3,132
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,en,733,106,Mistral Nemo,141
+scielo-S0102-37722022000100305,psicologia,psi_cientifico,abstract,en,733,106,Grok 1,138
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,pt,820,119,OpenAI o200k (GPT-4o/4.1/o-series),223
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,pt,820,119,OpenAI cl100k (GPT-4/3.5),257
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,pt,820,119,Grok 2,272
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,pt,820,119,Llama 3.3,257
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,pt,820,119,Gemma 3,251
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,pt,820,119,Qwen 3,281
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,pt,820,119,DeepSeek V3,243
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,pt,820,119,Mistral Nemo,265
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,pt,820,119,Grok 1,285
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,en,834,118,OpenAI o200k (GPT-4o/4.1/o-series),194
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,en,834,118,OpenAI cl100k (GPT-4/3.5),194
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,en,834,118,Grok 2,214
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,en,834,118,Llama 3.3,194
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,en,834,118,Gemma 3,217
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,en,834,118,Qwen 3,218
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,en,834,118,DeepSeek V3,192
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,en,834,118,Mistral Nemo,219
+scielo-S0102-37722022000100307,psicologia,psi_cientifico,abstract,en,834,118,Grok 1,216
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,pt,772,117,OpenAI o200k (GPT-4o/4.1/o-series),158
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,pt,772,117,OpenAI cl100k (GPT-4/3.5),198
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,pt,772,117,Grok 2,195
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,pt,772,117,Llama 3.3,198
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,pt,772,117,Gemma 3,168
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,pt,772,117,Qwen 3,201
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,pt,772,117,DeepSeek V3,191
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,pt,772,117,Mistral Nemo,184
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,pt,772,117,Grok 1,210
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,en,731,116,OpenAI o200k (GPT-4o/4.1/o-series),129
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,en,731,116,OpenAI cl100k (GPT-4/3.5),129
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,en,731,116,Grok 2,131
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,en,731,116,Llama 3.3,129
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,en,731,116,Gemma 3,131
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,en,731,116,Qwen 3,131
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,en,731,116,DeepSeek V3,129
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,en,731,116,Mistral Nemo,131
+scielo-S0102-37722022000100401,psicologia,psi_cientifico,abstract,en,731,116,Grok 1,131
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,pt,776,133,OpenAI o200k (GPT-4o/4.1/o-series),188
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,pt,776,133,OpenAI cl100k (GPT-4/3.5),225
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,pt,776,133,Grok 2,210
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,pt,776,133,Llama 3.3,224
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,pt,776,133,Gemma 3,186
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,pt,776,133,Qwen 3,224
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,pt,776,133,DeepSeek V3,213
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,pt,776,133,Mistral Nemo,196
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,pt,776,133,Grok 1,230
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,en,817,139,OpenAI o200k (GPT-4o/4.1/o-series),170
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,en,817,139,OpenAI cl100k (GPT-4/3.5),174
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,en,817,139,Grok 2,170
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,en,817,139,Llama 3.3,174
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,en,817,139,Gemma 3,171
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,en,817,139,Qwen 3,174
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,en,817,139,DeepSeek V3,171
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,en,817,139,Mistral Nemo,174
+scielo-S0103-65642021000100223,psicologia,psi_cientifico,abstract,en,817,139,Grok 1,169
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,pt,849,129,OpenAI o200k (GPT-4o/4.1/o-series),173
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,pt,849,129,OpenAI cl100k (GPT-4/3.5),218
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,pt,849,129,Grok 2,198
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,pt,849,129,Llama 3.3,217
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,pt,849,129,Gemma 3,171
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,pt,849,129,Qwen 3,216
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,pt,849,129,DeepSeek V3,197
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,pt,849,129,Mistral Nemo,187
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,pt,849,129,Grok 1,212
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,en,764,117,OpenAI o200k (GPT-4o/4.1/o-series),142
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,en,764,117,OpenAI cl100k (GPT-4/3.5),142
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,en,764,117,Grok 2,142
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,en,764,117,Llama 3.3,142
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,en,764,117,Gemma 3,144
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,en,764,117,Qwen 3,146
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,en,764,117,DeepSeek V3,139
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,en,764,117,Mistral Nemo,147
+scielo-S0103-65642022000100201,psicologia,psi_cientifico,abstract,en,764,117,Grok 1,143
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,pt,979,142,OpenAI o200k (GPT-4o/4.1/o-series),216
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,pt,979,142,OpenAI cl100k (GPT-4/3.5),257
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,pt,979,142,Grok 2,254
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,pt,979,142,Llama 3.3,257
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,pt,979,142,Gemma 3,227
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,pt,979,142,Qwen 3,268
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,pt,979,142,DeepSeek V3,246
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,pt,979,142,Mistral Nemo,245
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,pt,979,142,Grok 1,267
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,en,792,110,OpenAI o200k (GPT-4o/4.1/o-series),168
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,en,792,110,OpenAI cl100k (GPT-4/3.5),170
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,en,792,110,Grok 2,183
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,en,792,110,Llama 3.3,170
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,en,792,110,Gemma 3,185
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,en,792,110,Qwen 3,186
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,en,792,110,DeepSeek V3,169
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,en,792,110,Mistral Nemo,186
+scielo-S0103-65642022000100202,psicologia,psi_cientifico,abstract,en,792,110,Grok 1,186
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,pt,534,81,OpenAI o200k (GPT-4o/4.1/o-series),122
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,pt,534,81,OpenAI cl100k (GPT-4/3.5),147
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,pt,534,81,Grok 2,139
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,pt,534,81,Llama 3.3,147
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,pt,534,81,Gemma 3,122
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,pt,534,81,Qwen 3,146
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,pt,534,81,DeepSeek V3,138
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,pt,534,81,Mistral Nemo,127
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,pt,534,81,Grok 1,147
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,en,521,78,OpenAI o200k (GPT-4o/4.1/o-series),100
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,en,521,78,OpenAI cl100k (GPT-4/3.5),100
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,en,521,78,Grok 2,100
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,en,521,78,Llama 3.3,100
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,en,521,78,Gemma 3,98
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,en,521,78,Qwen 3,100
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,en,521,78,DeepSeek V3,100
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,en,521,78,Mistral Nemo,98
+scielo-S0103-65642022000100203,psicologia,psi_cientifico,abstract,en,521,78,Grok 1,97
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,pt,1069,156,OpenAI o200k (GPT-4o/4.1/o-series),234
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,pt,1069,156,OpenAI cl100k (GPT-4/3.5),304
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,pt,1069,156,Grok 2,278
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,pt,1069,156,Llama 3.3,303
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,pt,1069,156,Gemma 3,239
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,pt,1069,156,Qwen 3,304
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,pt,1069,156,DeepSeek V3,272
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,pt,1069,156,Mistral Nemo,261
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,pt,1069,156,Grok 1,307
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,en,1061,154,OpenAI o200k (GPT-4o/4.1/o-series),209
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,en,1061,154,OpenAI cl100k (GPT-4/3.5),210
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,en,1061,154,Grok 2,217
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,en,1061,154,Llama 3.3,210
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,en,1061,154,Gemma 3,215
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,en,1061,154,Qwen 3,220
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,en,1061,154,DeepSeek V3,209
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,en,1061,154,Mistral Nemo,219
+scielo-S0103-65642022000100204,psicologia,psi_cientifico,abstract,en,1061,154,Grok 1,213
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,pt,483,83,OpenAI o200k (GPT-4o/4.1/o-series),102
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,pt,483,83,OpenAI cl100k (GPT-4/3.5),122
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,pt,483,83,Grok 2,114
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,pt,483,83,Llama 3.3,122
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,pt,483,83,Gemma 3,104
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,pt,483,83,Qwen 3,121
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,pt,483,83,DeepSeek V3,114
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,pt,483,83,Mistral Nemo,110
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,pt,483,83,Grok 1,122
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,en,483,79,OpenAI o200k (GPT-4o/4.1/o-series),86
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,en,483,79,OpenAI cl100k (GPT-4/3.5),88
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,en,483,79,Grok 2,89
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,en,483,79,Llama 3.3,88
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,en,483,79,Gemma 3,91
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,en,483,79,Qwen 3,88
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,en,483,79,DeepSeek V3,89
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,en,483,79,Mistral Nemo,88
+scielo-S0103-166X2006000100002,psicologia,psi_cientifico,abstract,en,483,79,Grok 1,90
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,pt,801,123,OpenAI o200k (GPT-4o/4.1/o-series),160
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,pt,801,123,OpenAI cl100k (GPT-4/3.5),208
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,pt,801,123,Grok 2,193
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,pt,801,123,Llama 3.3,208
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,pt,801,123,Gemma 3,163
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,pt,801,123,Qwen 3,206
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,pt,801,123,DeepSeek V3,187
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,pt,801,123,Mistral Nemo,175
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,pt,801,123,Grok 1,215
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,en,757,114,OpenAI o200k (GPT-4o/4.1/o-series),139
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,en,757,114,OpenAI cl100k (GPT-4/3.5),139
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,en,757,114,Grok 2,143
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,en,757,114,Llama 3.3,139
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,en,757,114,Gemma 3,143
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,en,757,114,Qwen 3,143
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,en,757,114,DeepSeek V3,139
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,en,757,114,Mistral Nemo,143
+scielo-S0103-166X2022000100300,psicologia,psi_cientifico,abstract,en,757,114,Grok 1,143
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,pt,1002,148,OpenAI o200k (GPT-4o/4.1/o-series),205
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,pt,1002,148,OpenAI cl100k (GPT-4/3.5),265
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,pt,1002,148,Grok 2,261
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,pt,1002,148,Llama 3.3,265
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,pt,1002,148,Gemma 3,214
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,pt,1002,148,Qwen 3,264
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,pt,1002,148,DeepSeek V3,250
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,pt,1002,148,Mistral Nemo,236
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,pt,1002,148,Grok 1,279
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,en,1001,146,OpenAI o200k (GPT-4o/4.1/o-series),170
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,en,1001,146,OpenAI cl100k (GPT-4/3.5),171
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,en,1001,146,Grok 2,171
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,en,1001,146,Llama 3.3,171
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,en,1001,146,Gemma 3,172
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,en,1001,146,Qwen 3,175
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,en,1001,146,DeepSeek V3,167
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,en,1001,146,Mistral Nemo,172
+scielo-S0103-166X2022000100301,psicologia,psi_cientifico,abstract,en,1001,146,Grok 1,173
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,pt,1070,151,OpenAI o200k (GPT-4o/4.1/o-series),209
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,pt,1070,151,OpenAI cl100k (GPT-4/3.5),292
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,pt,1070,151,Grok 2,269
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,pt,1070,151,Llama 3.3,292
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,pt,1070,151,Gemma 3,216
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,pt,1070,151,Qwen 3,289
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,pt,1070,151,DeepSeek V3,249
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,pt,1070,151,Mistral Nemo,242
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,pt,1070,151,Grok 1,293
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,en,950,140,OpenAI o200k (GPT-4o/4.1/o-series),175
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,en,950,140,OpenAI cl100k (GPT-4/3.5),175
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,en,950,140,Grok 2,172
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,en,950,140,Llama 3.3,175
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,en,950,140,Gemma 3,172
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,en,950,140,Qwen 3,177
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,en,950,140,DeepSeek V3,171
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,en,950,140,Mistral Nemo,177
+scielo-S0103-166X2022000100302,psicologia,psi_cientifico,abstract,en,950,140,Grok 1,171
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,pt,1016,164,OpenAI o200k (GPT-4o/4.1/o-series),227
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,pt,1016,164,OpenAI cl100k (GPT-4/3.5),281
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,pt,1016,164,Grok 2,263
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,pt,1016,164,Llama 3.3,281
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,pt,1016,164,Gemma 3,240
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,pt,1016,164,Qwen 3,283
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,pt,1016,164,DeepSeek V3,258
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,pt,1016,164,Mistral Nemo,249
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,pt,1016,164,Grok 1,295
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,en,1082,177,OpenAI o200k (GPT-4o/4.1/o-series),237
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,en,1082,177,OpenAI cl100k (GPT-4/3.5),241
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,en,1082,177,Grok 2,252
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,en,1082,177,Llama 3.3,241
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,en,1082,177,Gemma 3,253
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,en,1082,177,Qwen 3,257
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,en,1082,177,DeepSeek V3,236
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,en,1082,177,Mistral Nemo,256
+scielo-S0103-166X2022000100303,psicologia,psi_cientifico,abstract,en,1082,177,Grok 1,252
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,pt,1049,147,OpenAI o200k (GPT-4o/4.1/o-series),218
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,pt,1049,147,OpenAI cl100k (GPT-4/3.5),271
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,pt,1049,147,Grok 2,263
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,pt,1049,147,Llama 3.3,270
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,pt,1049,147,Gemma 3,227
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,pt,1049,147,Qwen 3,265
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,pt,1049,147,DeepSeek V3,250
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,pt,1049,147,Mistral Nemo,245
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,pt,1049,147,Grok 1,278
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,en,1022,154,OpenAI o200k (GPT-4o/4.1/o-series),184
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,en,1022,154,OpenAI cl100k (GPT-4/3.5),187
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,en,1022,154,Grok 2,185
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,en,1022,154,Llama 3.3,187
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,en,1022,154,Gemma 3,184
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,en,1022,154,Qwen 3,187
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,en,1022,154,DeepSeek V3,188
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,en,1022,154,Mistral Nemo,190
+scielo-S0102-71822022000100200,psicologia,psi_cientifico,abstract,en,1022,154,Grok 1,185
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,pt,743,113,OpenAI o200k (GPT-4o/4.1/o-series),166
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,pt,743,113,OpenAI cl100k (GPT-4/3.5),208
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,pt,743,113,Grok 2,197
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,pt,743,113,Llama 3.3,208
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,pt,743,113,Gemma 3,170
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,pt,743,113,Qwen 3,202
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,pt,743,113,DeepSeek V3,188
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,pt,743,113,Mistral Nemo,175
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,pt,743,113,Grok 1,213
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,en,761,112,OpenAI o200k (GPT-4o/4.1/o-series),141
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,en,761,112,OpenAI cl100k (GPT-4/3.5),141
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,en,761,112,Grok 2,138
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,en,761,112,Llama 3.3,141
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,en,761,112,Gemma 3,138
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,en,761,112,Qwen 3,141
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,en,761,112,DeepSeek V3,138
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,en,761,112,Mistral Nemo,141
+scielo-S0102-71822022000100201,psicologia,psi_cientifico,abstract,en,761,112,Grok 1,138
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,pt,1012,137,OpenAI o200k (GPT-4o/4.1/o-series),215
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,pt,1012,137,OpenAI cl100k (GPT-4/3.5),268
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,pt,1012,137,Grok 2,250
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,pt,1012,137,Llama 3.3,268
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,pt,1012,137,Gemma 3,215
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,pt,1012,137,Qwen 3,264
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,pt,1012,137,DeepSeek V3,247
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,pt,1012,137,Mistral Nemo,237
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,pt,1012,137,Grok 1,275
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,en,974,138,OpenAI o200k (GPT-4o/4.1/o-series),166
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,en,974,138,OpenAI cl100k (GPT-4/3.5),170
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,en,974,138,Grok 2,164
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,en,974,138,Llama 3.3,170
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,en,974,138,Gemma 3,166
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,en,974,138,Qwen 3,170
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,en,974,138,DeepSeek V3,165
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,en,974,138,Mistral Nemo,176
+scielo-S0102-71822022000100202,psicologia,psi_cientifico,abstract,en,974,138,Grok 1,164
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,pt,821,125,OpenAI o200k (GPT-4o/4.1/o-series),195
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,pt,821,125,OpenAI cl100k (GPT-4/3.5),245
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,pt,821,125,Grok 2,240
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,pt,821,125,Llama 3.3,242
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,pt,821,125,Gemma 3,212
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,pt,821,125,Qwen 3,250
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,pt,821,125,DeepSeek V3,230
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,pt,821,125,Mistral Nemo,232
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,pt,821,125,Grok 1,257
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,en,812,129,OpenAI o200k (GPT-4o/4.1/o-series),172
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,en,812,129,OpenAI cl100k (GPT-4/3.5),182
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,en,812,129,Grok 2,188
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,en,812,129,Llama 3.3,180
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,en,812,129,Gemma 3,183
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,en,812,129,Qwen 3,190
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,en,812,129,DeepSeek V3,176
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,en,812,129,Mistral Nemo,191
+scielo-S0102-71822022000100203,psicologia,psi_cientifico,abstract,en,812,129,Grok 1,188
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,pt,1053,140,OpenAI o200k (GPT-4o/4.1/o-series),203
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,pt,1053,140,OpenAI cl100k (GPT-4/3.5),262
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,pt,1053,140,Grok 2,252
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,pt,1053,140,Llama 3.3,262
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,pt,1053,140,Gemma 3,220
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,pt,1053,140,Qwen 3,260
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,pt,1053,140,DeepSeek V3,246
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,pt,1053,140,Mistral Nemo,228
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,pt,1053,140,Grok 1,271
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,en,925,139,OpenAI o200k (GPT-4o/4.1/o-series),161
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,en,925,139,OpenAI cl100k (GPT-4/3.5),162
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,en,925,139,Grok 2,162
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,en,925,139,Llama 3.3,162
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,en,925,139,Gemma 3,159
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,en,925,139,Qwen 3,163
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,en,925,139,DeepSeek V3,162
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,en,925,139,Mistral Nemo,165
+scielo-S0102-71822022000100204,psicologia,psi_cientifico,abstract,en,925,139,Grok 1,158
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,pt,975,148,OpenAI o200k (GPT-4o/4.1/o-series),223
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,pt,975,148,OpenAI cl100k (GPT-4/3.5),276
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,pt,975,148,Grok 2,265
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,pt,975,148,Llama 3.3,276
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,pt,975,148,Gemma 3,236
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,pt,975,148,Qwen 3,277
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,pt,975,148,DeepSeek V3,256
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,pt,975,148,Mistral Nemo,249
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,pt,975,148,Grok 1,280
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,en,971,146,OpenAI o200k (GPT-4o/4.1/o-series),197
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,en,971,146,OpenAI cl100k (GPT-4/3.5),203
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,en,971,146,Grok 2,204
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,en,971,146,Llama 3.3,203
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,en,971,146,Gemma 3,208
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,en,971,146,Qwen 3,210
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,en,971,146,DeepSeek V3,203
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,en,971,146,Mistral Nemo,212
+scielo-S0103-863X2023000100401,psicologia,psi_cientifico,abstract,en,971,146,Grok 1,205
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,pt,1105,147,OpenAI o200k (GPT-4o/4.1/o-series),225
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,pt,1105,147,OpenAI cl100k (GPT-4/3.5),292
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,pt,1105,147,Grok 2,287
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,pt,1105,147,Llama 3.3,292
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,pt,1105,147,Gemma 3,237
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,pt,1105,147,Qwen 3,297
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,pt,1105,147,DeepSeek V3,270
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,pt,1105,147,Mistral Nemo,254
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,pt,1105,147,Grok 1,302
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,en,1030,152,OpenAI o200k (GPT-4o/4.1/o-series),209
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,en,1030,152,OpenAI cl100k (GPT-4/3.5),210
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,en,1030,152,Grok 2,216
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,en,1030,152,Llama 3.3,210
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,en,1030,152,Gemma 3,212
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,en,1030,152,Qwen 3,219
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,en,1030,152,DeepSeek V3,206
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,en,1030,152,Mistral Nemo,216
+scielo-S1413-82712021000400603,psicologia,psi_cientifico,abstract,en,1030,152,Grok 1,212
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,pt,828,134,OpenAI o200k (GPT-4o/4.1/o-series),222
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,pt,828,134,OpenAI cl100k (GPT-4/3.5),260
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,pt,828,134,Grok 2,277
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,pt,828,134,Llama 3.3,260
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,pt,828,134,Gemma 3,253
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,pt,828,134,Qwen 3,281
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,pt,828,134,DeepSeek V3,243
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,pt,828,134,Mistral Nemo,263
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,pt,828,134,Grok 1,292
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,en,794,128,OpenAI o200k (GPT-4o/4.1/o-series),194
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,en,794,128,OpenAI cl100k (GPT-4/3.5),193
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,en,794,128,Grok 2,220
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,en,794,128,Llama 3.3,193
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,en,794,128,Gemma 3,222
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,en,794,128,Qwen 3,221
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,en,794,128,DeepSeek V3,192
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,en,794,128,Mistral Nemo,223
+scielo-S1413-82712021000400617,psicologia,psi_cientifico,abstract,en,794,128,Grok 1,221
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,pt,1062,149,OpenAI o200k (GPT-4o/4.1/o-series),245
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,pt,1062,149,OpenAI cl100k (GPT-4/3.5),289
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,pt,1062,149,Grok 2,290
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,pt,1062,149,Llama 3.3,289
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,pt,1062,149,Gemma 3,260
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,pt,1062,149,Qwen 3,296
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,pt,1062,149,DeepSeek V3,271
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,pt,1062,149,Mistral Nemo,276
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,pt,1062,149,Grok 1,312
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,en,1041,150,OpenAI o200k (GPT-4o/4.1/o-series),192
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,en,1041,150,OpenAI cl100k (GPT-4/3.5),192
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,en,1041,150,Grok 2,201
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,en,1041,150,Llama 3.3,192
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,en,1041,150,Gemma 3,200
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,en,1041,150,Qwen 3,204
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,en,1041,150,DeepSeek V3,190
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,en,1041,150,Mistral Nemo,206
+scielo-S1413-82712021000400631,psicologia,psi_cientifico,abstract,en,1041,150,Grok 1,200
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,pt,832,130,OpenAI o200k (GPT-4o/4.1/o-series),200
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,pt,832,130,OpenAI cl100k (GPT-4/3.5),248
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,pt,832,130,Grok 2,248
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,pt,832,130,Llama 3.3,248
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,pt,832,130,Gemma 3,202
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,pt,832,130,Qwen 3,252
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,pt,832,130,DeepSeek V3,234
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,pt,832,130,Mistral Nemo,230
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,pt,832,130,Grok 1,252
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,en,875,134,OpenAI o200k (GPT-4o/4.1/o-series),164
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,en,875,134,OpenAI cl100k (GPT-4/3.5),166
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,en,875,134,Grok 2,168
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,en,875,134,Llama 3.3,166
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,en,875,134,Gemma 3,165
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,en,875,134,Qwen 3,170
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,en,875,134,DeepSeek V3,164
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,en,875,134,Mistral Nemo,169
+scielo-S1413-82712021000400645,psicologia,psi_cientifico,abstract,en,875,134,Grok 1,166
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,pt,625,93,OpenAI o200k (GPT-4o/4.1/o-series),133
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,pt,625,93,OpenAI cl100k (GPT-4/3.5),171
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,pt,625,93,Grok 2,161
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,pt,625,93,Llama 3.3,170
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,pt,625,93,Gemma 3,143
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,pt,625,93,Qwen 3,173
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,pt,625,93,DeepSeek V3,148
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,pt,625,93,Mistral Nemo,148
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,pt,625,93,Grok 1,177
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,en,617,88,OpenAI o200k (GPT-4o/4.1/o-series),105
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,en,617,88,OpenAI cl100k (GPT-4/3.5),106
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,en,617,88,Grok 2,107
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,en,617,88,Llama 3.3,106
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,en,617,88,Gemma 3,109
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,en,617,88,Qwen 3,108
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,en,617,88,DeepSeek V3,105
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,en,617,88,Mistral Nemo,107
+scielo-S1413-82712021000500002,psicologia,psi_cientifico,abstract,en,617,88,Grok 1,109
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,pt,1382,193,OpenAI o200k (GPT-4o/4.1/o-series),293
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,pt,1382,193,OpenAI cl100k (GPT-4/3.5),369
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,pt,1382,193,Grok 2,349
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,pt,1382,193,Llama 3.3,368
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,pt,1382,193,Gemma 3,305
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,pt,1382,193,Qwen 3,365
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,pt,1382,193,DeepSeek V3,342
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,pt,1382,193,Mistral Nemo,327
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,pt,1382,193,Grok 1,377
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,en,1280,194,OpenAI o200k (GPT-4o/4.1/o-series),231
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,en,1280,194,OpenAI cl100k (GPT-4/3.5),235
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,en,1280,194,Grok 2,226
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,en,1280,194,Llama 3.3,235
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,en,1280,194,Gemma 3,223
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,en,1280,194,Qwen 3,235
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,en,1280,194,DeepSeek V3,228
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,en,1280,194,Mistral Nemo,229
+scielo-S1413-73722022000100201,psicologia,psi_cientifico,abstract,en,1280,194,Grok 1,224
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,pt,1250,190,OpenAI o200k (GPT-4o/4.1/o-series),241
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,pt,1250,190,OpenAI cl100k (GPT-4/3.5),305
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,pt,1250,190,Grok 2,275
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,pt,1250,190,Llama 3.3,305
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,pt,1250,190,Gemma 3,247
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,pt,1250,190,Qwen 3,286
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,pt,1250,190,DeepSeek V3,282
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,pt,1250,190,Mistral Nemo,258
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,pt,1250,190,Grok 1,311
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,en,1192,186,OpenAI o200k (GPT-4o/4.1/o-series),204
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,en,1192,186,OpenAI cl100k (GPT-4/3.5),205
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,en,1192,186,Grok 2,203
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,en,1192,186,Llama 3.3,205
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,en,1192,186,Gemma 3,204
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,en,1192,186,Qwen 3,205
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,en,1192,186,DeepSeek V3,203
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,en,1192,186,Mistral Nemo,204
+scielo-S1413-73722022000100202,psicologia,psi_cientifico,abstract,en,1192,186,Grok 1,203
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,pt,1629,242,OpenAI o200k (GPT-4o/4.1/o-series),313
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,pt,1629,242,OpenAI cl100k (GPT-4/3.5),423
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,pt,1629,242,Grok 2,403
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,pt,1629,242,Llama 3.3,423
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,pt,1629,242,Gemma 3,328
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,pt,1629,242,Qwen 3,405
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,pt,1629,242,DeepSeek V3,382
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,pt,1629,242,Mistral Nemo,372
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,pt,1629,242,Grok 1,439
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,en,1384,199,OpenAI o200k (GPT-4o/4.1/o-series),239
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,en,1384,199,OpenAI cl100k (GPT-4/3.5),244
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,en,1384,199,Grok 2,240
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,en,1384,199,Llama 3.3,244
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,en,1384,199,Gemma 3,240
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,en,1384,199,Qwen 3,247
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,en,1384,199,DeepSeek V3,237
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,en,1384,199,Mistral Nemo,242
+scielo-S1413-73722022000100203,psicologia,psi_cientifico,abstract,en,1384,199,Grok 1,240
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,pt,1311,186,OpenAI o200k (GPT-4o/4.1/o-series),254
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,pt,1311,186,OpenAI cl100k (GPT-4/3.5),321
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,pt,1311,186,Grok 2,314
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,pt,1311,186,Llama 3.3,320
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,pt,1311,186,Gemma 3,269
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,pt,1311,186,Qwen 3,316
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,pt,1311,186,DeepSeek V3,297
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,pt,1311,186,Mistral Nemo,290
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,pt,1311,186,Grok 1,342
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,en,1200,168,OpenAI o200k (GPT-4o/4.1/o-series),194
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,en,1200,168,OpenAI cl100k (GPT-4/3.5),194
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,en,1200,168,Grok 2,195
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,en,1200,168,Llama 3.3,194
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,en,1200,168,Gemma 3,194
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,en,1200,168,Qwen 3,196
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,en,1200,168,DeepSeek V3,193
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,en,1200,168,Mistral Nemo,197
+scielo-S1413-73722022000100204,psicologia,psi_cientifico,abstract,en,1200,168,Grok 1,194
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,pt,987,154,OpenAI o200k (GPT-4o/4.1/o-series),205
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,pt,987,154,OpenAI cl100k (GPT-4/3.5),258
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,pt,987,154,Grok 2,233
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,pt,987,154,Llama 3.3,257
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,pt,987,154,Gemma 3,206
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,pt,987,154,Qwen 3,257
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,pt,987,154,DeepSeek V3,230
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,pt,987,154,Mistral Nemo,218
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,pt,987,154,Grok 1,266
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,en,997,151,OpenAI o200k (GPT-4o/4.1/o-series),179
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,en,997,151,OpenAI cl100k (GPT-4/3.5),181
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,en,997,151,Grok 2,179
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,en,997,151,Llama 3.3,181
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,en,997,151,Gemma 3,178
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,en,997,151,Qwen 3,181
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,en,997,151,DeepSeek V3,178
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,en,997,151,Mistral Nemo,180
+scielo-S1413-73722022000100205,psicologia,psi_cientifico,abstract,en,997,151,Grok 1,177
