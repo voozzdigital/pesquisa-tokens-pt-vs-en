@@ -61,6 +61,6 @@
 - [x] Revisar os 10 pares de psicologia.
 - [ ] (Opcional) Ampliar o corpus (ex.: 100+ pares).
 - [x] Revisão final do artigo.
-- [ ] Tornar o repositório público (o artigo aponta para ele).
+- [x] Tornar o repositório público (11/12/2026).
 - [ ] Publicar no site da MintisLab.
 - [ ] Futuro, se houver chave de API: Claude, Gemini e tokens de saída.
