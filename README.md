@@ -1,6 +1,7 @@
 # Prompt em português custa mais tokens que em inglês?
 
-**Artigo publicado:** https://mintislab.com.br/pesquisa/prompts-em-portugues-custam-mais-tokens
+**Artigo publicado:** https://mintislab.com.br/pesquisa/prompts-em-portugues-custam-mais-tokens  
+**DOI:** [10.5281/zenodo.25077421](https://doi.org/10.5281/zenodo.25077421)
 
 Pesquisa rápida da **MintisLab**: medimos quantos tokens a mais um prompt escrito em
 português (PT-BR) consome em relação ao **mesmo pedido** escrito em inglês, em

@@ -27,6 +27,8 @@ AUTHOR = "Oliver Reinis"
 ORCID = "0000-0002-7212-3195"
 DATE_LONG = "11 de dezembro de 2026"
 DATE_ABNT = "11 dez. 2026"
+DOI = "10.5281/zenodo.25077421"
+DOI_URL = f"https://doi.org/{DOI}"
 
 
 def font_css(nm: Path) -> str:
@@ -106,6 +108,7 @@ def build_pdf_html(md_text: str, fonts: str, img_dir: Path) -> str:
     html = markdown.markdown(body_md, extensions=["tables"])
     html = re.sub(r'src="img/([^"]+)"', lambda m: f'src="{(img_dir / m.group(1)).as_uri()}"', html)
     cite = (f'REINIS, Oliver. <b>{TITLE}</b>. <i>[S. l.]</i>: MintisLab, {DATE_ABNT}. '
+            f'DOI: <a href="{DOI_URL}">{DOI_URL}</a>. '
             f'Disponível em: <a href="{URL}">{URL}</a>. Acesso em: [data de acesso].')
     return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{TITLE}</title>
 <style>{fonts}{BASE_CSS}{PDF_CSS}</style></head><body>
@@ -113,7 +116,7 @@ def build_pdf_html(md_text: str, fonts: str, img_dir: Path) -> str:
   <div class="brand"><span class="name">Mintis<b>Lab</b></span><span class="label">Artigo · {DATE_LONG}</span></div>
   <h1>{TITLE}</h1>
   <div class="byline">{AUTHOR} · <span class="orcid">ORCID {ORCID}</span> · MintisLab<br>
-  <span class="label" style="text-transform:none;letter-spacing:0;font-size:8pt">{URL}</span></div>
+  <span class="label" style="text-transform:none;letter-spacing:0;font-size:8pt">DOI <a href="{DOI_URL}">{DOI}</a><br>{URL}</span></div>
 </div>
 {html}
 <div class="cite"><span class="label">Como citar (ABNT NBR 6023:2018)</span>{cite}</div>

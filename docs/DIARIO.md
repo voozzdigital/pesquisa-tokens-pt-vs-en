@@ -62,6 +62,13 @@
 - PDF e imagem de compartilhamento gerados por `publicacao/gerar_pdf_e_og.py`.
 - Posts de divulgação em `publicacao/posts/` (X: post único ou fio; LinkedIn).
 
+## 2026-12-11 — DOI
+
+- Oliver registrou o artigo no Zenodo: DOI 10.5281/zenodo.25077421
+  (https://doi.org/10.5281/zenodo.25077421).
+- DOI incluído na página do site (lateral, metadados de citação e referência ABNT)
+  e no PDF (cabeçalho e "Como citar"). PDF regenerado e atualizado no site.
+
 ### Próximos passos
 - [x] Registrar o post de inspiração.
 - [x] Incluir o Grok.
